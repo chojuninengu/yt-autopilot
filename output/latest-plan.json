@@ -1,78 +1,80 @@
 {
-  "picked_trend": "First images of the impact of DART asteroid deflection experiment / European spacecraft finds chaotic scene after asteroid deflection experiment",
-  "why_viral": "This story showcases a real-life planetary defense test straight out of science fiction. Humanity intentionally crashed a spacecraft into an asteroid to change its orbit, and now newly revealed images show the dramatic, chaotic aftermath. It's a monumental scientific achievement with high stakes (protecting Earth) and visually stunning implications.",
-  "core_idea": "The DART mission successfully impacted an asteroid to alter its path, and new images from the Hera mission reveal the dramatic, chaotic results of humanity's first successful planetary defense test.",
-  "video_title": "We HIT an ASTEROID! See the CHAOS!",
-  "script": "Imagine hitting a target the size of a football stadium, moving thousands of miles an hour, with a tiny spacecraft... from 7 million miles away! That's a cosmic bullseye. That's precisely what NASA's DART mission accomplished in 2022. This wasn't an accident, but humanity's audacious first-ever planetary defense test, deliberately crashing a probe into the asteroid Dimorphos to shift its path. Now, two years later, Europe's Hera mission has finally arrived to survey the damage up close. And what it found was a truly chaotic scene of radical transformation. Dimorphos is no longer the same. The impact created an enormous debris plume, dramatically changed Dimorphos' shape, and crucially, altered its orbit. This groundbreaking mission proves we now have the ability to nudge cosmic threats away from Earth, securing our future among the stars.",
+  "picked_trend": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+  "why_viral": "The James Webb Space Telescope always generates high public interest due to its stunning visuals and groundbreaking discoveries. A 'nearly pristine galaxy' discovered just after the Big Bang is mind-bending, offering a direct glimpse into the universe's infancy and challenging existing scientific models. This taps into fundamental human curiosity about our cosmic origins.",
+  "core_idea": "The James Webb Space Telescope has found a surprisingly pure galaxy from 13 billion years ago, forcing scientists to rethink how the universe's first structures formed.",
+  "video_title": "Untouched Cosmos: Webb Finds Pristine Galaxy from Dawn of Time",
+  "script": "Imagine looking back almost to the very beginning of time itself. That's exactly what the James Webb Space Telescope just did, uncovering a galaxy so ancient and pure, it's like a cosmic time capsule! Discovered existing just 500 million years after the Big Bang, this galaxy is nearly 'pristine.' It's almost entirely made of hydrogen and helium, the universe's original building blocks. Unlike our Milky Way, it hasn't been enriched by generations of dying stars. This discovery is mind-bending! Most current models suggest early galaxies should already show signs of heavier elements. Finding one so pure forces scientists to rethink how the very first stars and galaxies formed in the universe. It’s a direct window into the infancy of our cosmos, showing us what the universe was like before complex elements existed. The James Webb continues to unlock incredible secrets, promising even deeper insights into where we all came from.",
   "scenes": [
     {
-      "narration": "Imagine hitting a target the size of a football stadium, moving thousands of miles an hour, with a tiny spacecraft... from 7 million miles away! That's a cosmic bullseye.",
+      "narration": "Imagine looking back almost to the very beginning of time itself. That's exactly what the James Webb Space Telescope just did, uncovering a galaxy so ancient and pure, it's like a cosmic time capsule!",
       "visual_keywords": [
-        "Spacecraft",
-        "asteroid",
+        "Space telescope",
+        "early galaxy",
         "deep space"
       ],
-      "image_prompt": "A sleek, advanced DART spacecraft, bathed in the cold light of deep space, approaches a rocky, irregular asteroid (Dimorphos) against a backdrop of distant stars. The asteroid is shown as a small, non-threatening object, yet the focus is on the precision of the approaching probe. Vertical 9:16 cinematic view.",
+      "image_prompt": "A breathtaking 3D cinematic shot of the James Webb Space Telescope, its golden mirrors reflecting a vast, star-studded deep space background with a faint, distant, reddish-tinged galaxy, bathed in cosmic light. Vertical 9:16.",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "Discovered existing just 500 million years after the Big Bang, this galaxy is nearly 'pristine.' It's almost entirely made of hydrogen and helium, the universe's original building blocks. Unlike our Milky Way, it hasn't been enriched by generations of dying stars.",
+      "visual_keywords": [
+        "Hydrogen",
+        "Helium",
+        "stellar nursery"
+      ],
+      "image_prompt": "A vibrant 3D cinematic depiction of a young, glowing galaxy, dominated by swirling clouds of pink and blue hydrogen and helium gas, with massive, bright blue hot stars forming within stellar nurseries. Vertical 9:16.",
+      "motion": "pan_left"
+    },
+    {
+      "narration": "This discovery is mind-bending! Most current models suggest early galaxies should already show signs of heavier elements. Finding one so pure forces scientists to rethink how the very first stars and galaxies formed in the universe.",
+      "visual_keywords": [
+        "Cosmic evolution",
+        "theoretical model",
+        "early universe"
+      ],
+      "image_prompt": "A visually stunning 3D cinematic representation of a cosmic timeline, showing the Big Bang expanding outwards into a nascent universe, with swirling nebulae and nascent galaxies, emphasizing theoretical models. Vertical 9:16.",
       "motion": "zoom_in"
     },
     {
-      "narration": "That's precisely what NASA's DART mission accomplished in 2022. This wasn't an accident, but humanity's audacious first-ever planetary defense test, deliberately crashing a probe into the asteroid Dimorphos to shift its path.",
+      "narration": "It’s a direct window into the infancy of our cosmos, showing us what the universe was like before complex elements existed. The James Webb continues to unlock incredible secrets, promising even deeper insights into where we all came from.",
       "visual_keywords": [
-        "Asteroid impact",
-        "debris cloud",
-        "explosion"
+        "Cosmic origins",
+        "scientific research",
+        "future discoveries"
       ],
-      "image_prompt": "A dramatic, high-energy moment of impact on the asteroid Dimorphos. The DART spacecraft has just slammed into the asteroid's surface, sending a massive, bright plume of dust, rocks, and debris outward into space. The scene is illuminated by the intense collision, showing fragments hurtling away. Vertical 9:16 cinematic view.",
-      "motion": "shake"
-    },
-    {
-      "narration": "Now, two years later, Europe's Hera mission has finally arrived to survey the damage up close. And what it found was a truly chaotic scene of radical transformation. Dimorphos is no longer the same.",
-      "visual_keywords": [
-        "Hera spacecraft",
-        "altered asteroid",
-        "cosmic dust"
-      ],
-      "image_prompt": "The Hera spacecraft orbits the heavily scarred and altered asteroid Dimorphos. The asteroid's surface is now deeply cratered and surrounded by a turbulent, glowing cloud of ejected material, forming a new, comet-like tail. The scale of the change is evident, showcasing a drastically reshaped celestial body. Vertical 9:16 cinematic view.",
+      "image_prompt": "A dramatic 3D cinematic view from inside a futuristic, sleek observatory control room, with scientists intently studying holographic displays of distant galaxies and cosmic data, bathed in soft blue light. Vertical 9:16.",
       "motion": "pan_right"
-    },
-    {
-      "narration": "The impact created an enormous debris plume, dramatically changed Dimorphos' shape, and crucially, altered its orbit. This groundbreaking mission proves we now have the ability to nudge cosmic threats away from Earth, securing our future among the stars.",
-      "visual_keywords": [
-        "Earth",
-        "protective shield",
-        "future technology"
-      ],
-      "image_prompt": "A beautiful, vibrant Earth seen from space, with a subtle, almost ethereal, shimmering energy field around it, symbolizing successful planetary defense. In the foreground, stylized, advanced spacecraft designs hint at humanity's expanding capabilities to defend its home and explore the cosmos. Vertical 9:16 cinematic view.",
-      "motion": "zoom_out"
     }
   ],
   "youtube": {
-    "title": "We HIT an ASTEROID! See the CHAOS! | Humanity's First Planetary Defense Test",
-    "description": "Remember when NASA deliberately crashed a spacecraft into an asteroid? New images from the Hera mission reveal the incredible aftermath of the DART impact! Witness the chaos and discover what this groundbreaking planetary defense test means for Earth's future.\n\nVisuals generated with AI.",
+    "title": "JWST's Time Capsule Galaxy: Untouched Universe from 13 Billion Years Ago!",
+    "description": "The James Webb Space Telescope has done it again! Discover how scientists uncovered a 'pristine' galaxy existing just 500 million years after the Big Bang. This incredible find, made almost entirely of hydrogen and helium, is challenging everything we thought we knew about the early universe and the formation of its first stars and galaxies. Get ready to have your mind blown by this cosmic time capsule!\n\nVisuals generated with AI.",
     "hashtags": [
-      "DARTMission",
-      "AsteroidImpact",
-      "PlanetaryDefense",
-      "NASA",
-      "HeraMission",
-      "SpaceExploration",
+      "JWST",
+      "JamesWebb",
+      "SpaceDiscovery",
+      "EarlyUniverse",
+      "BigBang",
+      "Galaxy",
+      "CosmicSecrets",
+      "Astronomy",
       "ScienceBreakthrough",
-      "CosmicCuriosity",
-      "EarthProtection"
+      "CuriosityExplainer"
     ]
   },
   "tiktok": {
-    "caption": "We actually HIT an asteroid! 🤯 New images reveal the INSANE aftermath of NASA's DART mission. This is how humanity protects Earth from cosmic threats! #DARTMission #AsteroidImpact #SpaceNews #ScienceFacts #PlanetaryDefense #MindBlown (Visuals generated with AI.)",
+    "caption": "The James Webb Space Telescope just found a galaxy so ancient and pure, it's like a cosmic time capsule from 13 billion years ago! 🤯 This pristine discovery is rewriting history on how the universe's first stars and galaxies were formed. Prepare to have your mind blown! #JWST #JamesWebb #SpaceDiscovery #EarlyUniverse #BigBang #Galaxy #CosmicSecrets #Astronomy #ScienceBreakthrough #MindBlown (Visuals generated with AI.)",
     "hashtags": [
-      "DARTMission",
-      "AsteroidImpact",
-      "SpaceNews",
-      "ScienceFacts",
-      "PlanetaryDefense",
-      "MindBlown",
-      "NASA",
-      "HeraMission",
-      "CosmicCuriosity"
+      "JWST",
+      "JamesWebb",
+      "SpaceDiscovery",
+      "EarlyUniverse",
+      "BigBang",
+      "Galaxy",
+      "CosmicSecrets",
+      "Astronomy",
+      "ScienceBreakthrough",
+      "MindBlown"
     ]
   }
 }

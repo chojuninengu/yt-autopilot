@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "score": 257,
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Audible removes download option for purchased audiobooks",
+      "score": 738,
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+    },
+    {
+      "source": "hackernews",
+      "title": "Computer Disease",
+      "score": 104,
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "score": 733,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "5.0 Earthquake West of LA",
+      "score": 42,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
+    },
+    {
+      "source": "hackernews",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "score": 301,
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    },
+    {
+      "source": "hackernews",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "score": 195,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Physics Breakthrough Simulator",
+      "score": 120,
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough"
+    },
+    {
+      "source": "hackernews",
+      "title": "The race is not inevitable",
+      "score": 101,
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "score": 7,
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive"
+    },
+    {
+      "source": "hackernews",
+      "title": "ML compiler eng, your job is NP-hard",
+      "score": 16,
+      "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Farewell",
+      "score": 888,
+      "url": "https://github.com/p-e-w/heretic/issues/601"
+    },
+    {
+      "source": "hackernews",
+      "title": "Patrick Collison you are WRONG about street furniture!!!",
+      "score": 75,
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
+    },
+    {
+      "source": "hackernews",
+      "title": "Knuth: Moratorium on Error Reports",
+      "score": 468,
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "score": 29,
+      "url": "https://how-old-pinball-machines-work.mattmakai.com/"
+    },
+    {
+      "source": "science_daily",
+      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This 345-million-year-old fossil had scientists fooled for decades",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The surprising reason women seem better at multitasking than men",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "For decades, scientists may have misunderstood how brain cells work",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The best Black Friday deals Ars could find",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Draining peatlands is responsible for a few percent of our global warming",
+      "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "From minimalist to maximalist: Ars staffers show off their home offices",
+      "url": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Google search alternative Kagi launches Gmail rival",
+      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is Alice Huang a spy or not?",
+      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "X finally gets parental controls after 20 years",
+      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "A month with the iPhone Duo has changed how I use my phone",
+      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "FCC approves SpaceX plan to put AI data centers in space",
+      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "georgia tech vs georgia",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "penn state vs maryland",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cincinnati vs byu",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "western il vs weber state",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "real madrid vs alavés",
+      "traffic": "50000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "psg - lorient",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "troy vs ar state",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "james harrison",
+      "traffic": "20000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "denver weather",
+      "traffic": "20000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "andrej karpathy",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
