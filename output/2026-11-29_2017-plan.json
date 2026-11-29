@@ -1,0 +1,82 @@
+{
+  "picked_trend": "LSD and psilocybin leave surprisingly different marks on the brain",
+  "why_viral": "The enduring public fascination with psychedelics, especially concerning their therapeutic potential, makes this story highly engaging. A scientific discovery that challenges existing assumptions about these powerful substances and reveals distinct brain mechanisms is mind-bending and opens new avenues for mental health research, driving significant curiosity and shareability.",
+  "core_idea": "New research shows that LSD and psilocybin, though both psychedelics, create distinctly different neurological 'fingerprints' in the brain, suggesting unique mechanisms of action with profound implications for future mental health treatments.",
+  "video_title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?!",
+  "script": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought? New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different. Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer. Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
+  "scenes": [
+    {
+      "narration": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought?",
+      "visual_keywords": [
+        "Abstract mind",
+        "neural pathways",
+        "swirling colors"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human brain, glowing with abstract, swirling patterns of light representing complex thought. The patterns are fluid, blending vibrant colors of blue, purple, and green. The background is a deep, dark void, emphasizing the brain's internal activity.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different.",
+      "visual_keywords": [
+        "Brain scan",
+        "neural networks",
+        "distinct patterns"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering depicting two glowing, abstract brain hemispheres. The left hemisphere pulses with intricate, organized blue light patterns, while the right hemisphere exhibits sprawling, interconnected red and orange light patterns, clearly showcasing two different types of neural activation. Dark, high-tech lab environment in background.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer.",
+      "visual_keywords": [
+        "Brain connectivity",
+        "contrasting effects",
+        "network visualization"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering showing two transparent, glowing brain models side-by-side. On the left, a concentrated network of bright yellow lines illuminates specific, dense connections within the brain. On the right, a wider, less dense web of bright magenta lines connects more distant and diverse brain regions. Subtle, futuristic data streams flow around the models.",
+      "motion": "zoom_out",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
+      "visual_keywords": [
+        "Therapeutic potential",
+        "brain rewiring",
+        "future medicine"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human head in profile, surrounded by a gentle, healing aura of soft, warm light. Abstract, organic lines representing neural pathways are subtly reorganizing and glowing within the brain area, suggesting repair and improved function. A serene, futuristic laboratory or clinic background.",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?! (New Science Discovery)",
+    "description": "🤯 Forget what you thought about psychedelics! New research reveals that LSD and psilocybin, while both powerful, leave surprisingly distinct 'fingerprints' on our brain activity. This isn't just a scientific detail; it's a game-changer for understanding how these substances work and could unlock a new era of highly targeted mental health treatments. Dive into the mind-bending science behind how these compounds uniquely rewire the brain!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#LSD",
+      "#Psilocybin",
+      "#Psychedelics",
+      "#BrainScience",
+      "#Neuroscience",
+      "#MentalHealth",
+      "#ScientificDiscovery",
+      "#Curiosity",
+      "#MindBlown",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "🤯 LSD & Psilocybin? Not as similar as you think! New brain science reveals these psychedelics leave DIFFERENT marks on your neural activity. This could revolutionize mental health treatments! #LSD #Psilocybin #BrainScience #Neuroscience #Psychedelics #MentalHealth #ScienceFacts #MindBlown (Visuals generated with AI.)",
+    "hashtags": [
+      "#LSD",
+      "#Psilocybin",
+      "#BrainScience",
+      "#Neuroscience",
+      "#Psychedelics",
+      "#MentalHealth",
+      "#ScienceFacts",
+      "#MindBlown"
+    ]
+  }
+}

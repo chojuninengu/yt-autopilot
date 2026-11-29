@@ -1,78 +1,78 @@
 {
-  "picked_trend": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-  "why_viral": "This story taps into a universal desire for extended youth and improved health, offering a 'shortcut' to the well-known benefits of caloric restriction without the difficulty of strict dieting. The 'anti-aging' aspect makes it incredibly appealing and shareable.",
-  "core_idea": "Scientists at Yale have identified a molecular pathway that, when activated, can mimic the anti-aging and metabolic health benefits typically achieved through severe caloric restriction, potentially offering a therapeutic approach to longevity.",
-  "video_title": "The Anti-Aging Shortcut? Yale Scientists Uncover a Game-Changer!",
-  "script": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease. But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required. They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity. This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
+  "picked_trend": "LSD and psilocybin leave surprisingly different marks on the brain",
+  "why_viral": "The enduring public fascination with psychedelics, especially concerning their therapeutic potential, makes this story highly engaging. A scientific discovery that challenges existing assumptions about these powerful substances and reveals distinct brain mechanisms is mind-bending and opens new avenues for mental health research, driving significant curiosity and shareability.",
+  "core_idea": "New research shows that LSD and psilocybin, though both psychedelics, create distinctly different neurological 'fingerprints' in the brain, suggesting unique mechanisms of action with profound implications for future mental health treatments.",
+  "video_title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?!",
+  "script": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought? New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different. Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer. Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
   "scenes": [
     {
-      "narration": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease.",
+      "narration": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought?",
       "visual_keywords": [
-        "healthy eating",
-        "longevity",
-        "vibrant seniors"
+        "Abstract mind",
+        "neural pathways",
+        "swirling colors"
       ],
-      "image_prompt": "A diverse group of healthy, energetic individuals of various ages, from young adults to active seniors, laughing and enjoying a vibrant, sunlit outdoor picnic with fresh, colorful food. The scene should be vertical 9:16, 3D cinematic, with a soft, warm glow. No text or brands.",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required.",
-      "visual_keywords": [
-        "scientific lab",
-        "molecular discovery",
-        "glowing data"
-      ],
-      "image_prompt": "A high-tech, futuristic laboratory bathed in cool blue and white light. A focused scientist, wearing a clean lab coat, is intently observing a glowing 3D holographic projection of intricate molecular structures, with data flowing around them. Vertical 9:16, 3D cinematic, no text or brands.",
-      "motion": "pan_right"
-    },
-    {
-      "narration": "They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity.",
-      "visual_keywords": [
-        "cellular activation",
-        "molecular pathways",
-        "biological process"
-      ],
-      "image_prompt": "An abstract, glowing representation of a complex biological pathway inside a stylized cell. Tiny, luminous particles are flowing along interconnected paths, with one central pathway pulsing brightly with an electric blue light, indicating activation. The background is a soft, dark blur of intricate cellular structures. Vertical 9:16, 3D cinematic, no text or brands.",
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human brain, glowing with abstract, swirling patterns of light representing complex thought. The patterns are fluid, blending vibrant colors of blue, purple, and green. The background is a deep, dark void, emphasizing the brain's internal activity.",
       "motion": "zoom_in"
     },
     {
-      "narration": "This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
+      "narration": "New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different.",
       "visual_keywords": [
-        "future health",
-        "active elderly",
-        "joyful living"
+        "Brain scan",
+        "neural networks",
+        "distinct patterns"
       ],
-      "image_prompt": "A diverse group of elderly people, looking incredibly vibrant and active, engaged in joyful activities in a futuristic, green urban park. They are laughing, practicing tai chi, and interacting with smart garden technology. The scene is bathed in bright, natural light, conveying a sense of health and freedom. Vertical 9:16, 3D cinematic, no text or brands.",
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering depicting two glowing, abstract brain hemispheres. The left hemisphere pulses with intricate, organized blue light patterns, while the right hemisphere exhibits sprawling, interconnected red and orange light patterns, clearly showcasing two different types of neural activation. Dark, high-tech lab environment in background.",
       "motion": "pan_left"
+    },
+    {
+      "narration": "Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer.",
+      "visual_keywords": [
+        "Brain connectivity",
+        "contrasting effects",
+        "network visualization"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering showing two transparent, glowing brain models side-by-side. On the left, a concentrated network of bright yellow lines illuminates specific, dense connections within the brain. On the right, a wider, less dense web of bright magenta lines connects more distant and diverse brain regions. Subtle, futuristic data streams flow around the models.",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
+      "visual_keywords": [
+        "Therapeutic potential",
+        "brain rewiring",
+        "future medicine"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human head in profile, surrounded by a gentle, healing aura of soft, warm light. Abstract, organic lines representing neural pathways are subtly reorganizing and glowing within the brain area, suggesting repair and improved function. A serene, futuristic laboratory or clinic background.",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "Anti-Aging Breakthrough: Yale Scientists Find a Surprising Shortcut!",
-    "description": "Imagine unlocking the secrets to a longer, healthier life without the constant struggle of strict diets! Yale scientists have made a groundbreaking discovery, identifying a molecular pathway that can mimic the anti-aging benefits of caloric restriction. This revolutionary research could change how we combat age-related diseases and make vitality more accessible. Dive into the science behind this incredible breakthrough!\n\nVisuals generated with AI.",
+    "title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?! (New Science Discovery)",
+    "description": "🤯 Forget what you thought about psychedelics! New research reveals that LSD and psilocybin, while both powerful, leave surprisingly distinct 'fingerprints' on our brain activity. This isn't just a scientific detail; it's a game-changer for understanding how these substances work and could unlock a new era of highly targeted mental health treatments. Dive into the mind-bending science behind how these compounds uniquely rewire the brain!\n\nVisuals generated with AI.",
     "hashtags": [
-      "#AntiAging",
-      "#Longevity",
-      "#YaleScience",
-      "#HealthTech",
-      "#ScienceBreakthrough",
-      "#FutureOfMedicine",
-      "#CaloricRestriction",
-      "#Biohacking",
+      "#LSD",
+      "#Psilocybin",
+      "#Psychedelics",
+      "#BrainScience",
+      "#Neuroscience",
+      "#MentalHealth",
+      "#ScientificDiscovery",
       "#Curiosity",
-      "#ScienceExplained"
+      "#MindBlown",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "🤯 What if anti-aging didn't mean extreme dieting? Yale scientists just found a molecular shortcut that could change EVERYTHING! #AntiAging #ScienceBreakthrough #LongevityHack (Visuals generated with AI.)",
+    "caption": "🤯 LSD & Psilocybin? Not as similar as you think! New brain science reveals these psychedelics leave DIFFERENT marks on your neural activity. This could revolutionize mental health treatments! #LSD #Psilocybin #BrainScience #Neuroscience #Psychedelics #MentalHealth #ScienceFacts #MindBlown (Visuals generated with AI.)",
     "hashtags": [
-      "#AntiAging",
-      "#ScienceBreakthrough",
-      "#LongevityHack",
-      "#Yale",
-      "#FutureIsNow",
-      "#HealthTips",
-      "#Curiosity",
-      "#ViralScience"
+      "#LSD",
+      "#Psilocybin",
+      "#BrainScience",
+      "#Neuroscience",
+      "#Psychedelics",
+      "#MentalHealth",
+      "#ScienceFacts",
+      "#MindBlown"
     ]
   }
 }
