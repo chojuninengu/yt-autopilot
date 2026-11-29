@@ -1,0 +1,82 @@
+{
+  "picked_trend": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+  "why_viral": "This story taps into a universal desire for extended youth and improved health, offering a 'shortcut' to the well-known benefits of caloric restriction without the difficulty of strict dieting. The 'anti-aging' aspect makes it incredibly appealing and shareable.",
+  "core_idea": "Scientists at Yale have identified a molecular pathway that, when activated, can mimic the anti-aging and metabolic health benefits typically achieved through severe caloric restriction, potentially offering a therapeutic approach to longevity.",
+  "video_title": "The Anti-Aging Shortcut? Yale Scientists Uncover a Game-Changer!",
+  "script": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease. But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required. They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity. This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
+  "scenes": [
+    {
+      "narration": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease.",
+      "visual_keywords": [
+        "healthy eating",
+        "longevity",
+        "vibrant seniors"
+      ],
+      "image_prompt": "A diverse group of healthy, energetic individuals of various ages, from young adults to active seniors, laughing and enjoying a vibrant, sunlit outdoor picnic with fresh, colorful food. The scene should be vertical 9:16, 3D cinematic, with a soft, warm glow. No text or brands.",
+      "motion": "zoom_out",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required.",
+      "visual_keywords": [
+        "scientific lab",
+        "molecular discovery",
+        "glowing data"
+      ],
+      "image_prompt": "A high-tech, futuristic laboratory bathed in cool blue and white light. A focused scientist, wearing a clean lab coat, is intently observing a glowing 3D holographic projection of intricate molecular structures, with data flowing around them. Vertical 9:16, 3D cinematic, no text or brands.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity.",
+      "visual_keywords": [
+        "cellular activation",
+        "molecular pathways",
+        "biological process"
+      ],
+      "image_prompt": "An abstract, glowing representation of a complex biological pathway inside a stylized cell. Tiny, luminous particles are flowing along interconnected paths, with one central pathway pulsing brightly with an electric blue light, indicating activation. The background is a soft, dark blur of intricate cellular structures. Vertical 9:16, 3D cinematic, no text or brands.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
+      "visual_keywords": [
+        "future health",
+        "active elderly",
+        "joyful living"
+      ],
+      "image_prompt": "A diverse group of elderly people, looking incredibly vibrant and active, engaged in joyful activities in a futuristic, green urban park. They are laughing, practicing tai chi, and interacting with smart garden technology. The scene is bathed in bright, natural light, conveying a sense of health and freedom. Vertical 9:16, 3D cinematic, no text or brands.",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Anti-Aging Breakthrough: Yale Scientists Find a Surprising Shortcut!",
+    "description": "Imagine unlocking the secrets to a longer, healthier life without the constant struggle of strict diets! Yale scientists have made a groundbreaking discovery, identifying a molecular pathway that can mimic the anti-aging benefits of caloric restriction. This revolutionary research could change how we combat age-related diseases and make vitality more accessible. Dive into the science behind this incredible breakthrough!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#AntiAging",
+      "#Longevity",
+      "#YaleScience",
+      "#HealthTech",
+      "#ScienceBreakthrough",
+      "#FutureOfMedicine",
+      "#CaloricRestriction",
+      "#Biohacking",
+      "#Curiosity",
+      "#ScienceExplained"
+    ]
+  },
+  "tiktok": {
+    "caption": "🤯 What if anti-aging didn't mean extreme dieting? Yale scientists just found a molecular shortcut that could change EVERYTHING! #AntiAging #ScienceBreakthrough #LongevityHack (Visuals generated with AI.)",
+    "hashtags": [
+      "#AntiAging",
+      "#ScienceBreakthrough",
+      "#LongevityHack",
+      "#Yale",
+      "#FutureIsNow",
+      "#HealthTips",
+      "#Curiosity",
+      "#ViralScience"
+    ]
+  }
+}

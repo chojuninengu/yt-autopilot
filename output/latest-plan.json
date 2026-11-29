@@ -1,80 +1,78 @@
 {
-  "picked_trend": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-  "why_viral": "The James Webb Space Telescope always generates high public interest due to its stunning visuals and groundbreaking discoveries. A 'nearly pristine galaxy' discovered just after the Big Bang is mind-bending, offering a direct glimpse into the universe's infancy and challenging existing scientific models. This taps into fundamental human curiosity about our cosmic origins.",
-  "core_idea": "The James Webb Space Telescope has found a surprisingly pure galaxy from 13 billion years ago, forcing scientists to rethink how the universe's first structures formed.",
-  "video_title": "Untouched Cosmos: Webb Finds Pristine Galaxy from Dawn of Time",
-  "script": "Imagine looking back almost to the very beginning of time itself. That's exactly what the James Webb Space Telescope just did, uncovering a galaxy so ancient and pure, it's like a cosmic time capsule! Discovered existing just 500 million years after the Big Bang, this galaxy is nearly 'pristine.' It's almost entirely made of hydrogen and helium, the universe's original building blocks. Unlike our Milky Way, it hasn't been enriched by generations of dying stars. This discovery is mind-bending! Most current models suggest early galaxies should already show signs of heavier elements. Finding one so pure forces scientists to rethink how the very first stars and galaxies formed in the universe. It’s a direct window into the infancy of our cosmos, showing us what the universe was like before complex elements existed. The James Webb continues to unlock incredible secrets, promising even deeper insights into where we all came from.",
+  "picked_trend": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+  "why_viral": "This story taps into a universal desire for extended youth and improved health, offering a 'shortcut' to the well-known benefits of caloric restriction without the difficulty of strict dieting. The 'anti-aging' aspect makes it incredibly appealing and shareable.",
+  "core_idea": "Scientists at Yale have identified a molecular pathway that, when activated, can mimic the anti-aging and metabolic health benefits typically achieved through severe caloric restriction, potentially offering a therapeutic approach to longevity.",
+  "video_title": "The Anti-Aging Shortcut? Yale Scientists Uncover a Game-Changer!",
+  "script": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease. But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required. They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity. This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
   "scenes": [
     {
-      "narration": "Imagine looking back almost to the very beginning of time itself. That's exactly what the James Webb Space Telescope just did, uncovering a galaxy so ancient and pure, it's like a cosmic time capsule!",
+      "narration": "What if you could tap into the anti-aging benefits of extreme dieting, without ever feeling hungry? For decades, science has shown that caloric restriction – eating significantly less – can extend life and fight disease.",
       "visual_keywords": [
-        "Space telescope",
-        "early galaxy",
-        "deep space"
+        "healthy eating",
+        "longevity",
+        "vibrant seniors"
       ],
-      "image_prompt": "A breathtaking 3D cinematic shot of the James Webb Space Telescope, its golden mirrors reflecting a vast, star-studded deep space background with a faint, distant, reddish-tinged galaxy, bathed in cosmic light. Vertical 9:16.",
+      "image_prompt": "A diverse group of healthy, energetic individuals of various ages, from young adults to active seniors, laughing and enjoying a vibrant, sunlit outdoor picnic with fresh, colorful food. The scene should be vertical 9:16, 3D cinematic, with a soft, warm glow. No text or brands.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Discovered existing just 500 million years after the Big Bang, this galaxy is nearly 'pristine.' It's almost entirely made of hydrogen and helium, the universe's original building blocks. Unlike our Milky Way, it hasn't been enriched by generations of dying stars.",
+      "narration": "But let's be real, strict dieting is incredibly tough. Now, Yale scientists have made a game-changing discovery: a potential shortcut to these benefits, no hunger pangs required.",
       "visual_keywords": [
-        "Hydrogen",
-        "Helium",
-        "stellar nursery"
+        "scientific lab",
+        "molecular discovery",
+        "glowing data"
       ],
-      "image_prompt": "A vibrant 3D cinematic depiction of a young, glowing galaxy, dominated by swirling clouds of pink and blue hydrogen and helium gas, with massive, bright blue hot stars forming within stellar nurseries. Vertical 9:16.",
-      "motion": "pan_left"
+      "image_prompt": "A high-tech, futuristic laboratory bathed in cool blue and white light. A focused scientist, wearing a clean lab coat, is intently observing a glowing 3D holographic projection of intricate molecular structures, with data flowing around them. Vertical 9:16, 3D cinematic, no text or brands.",
+      "motion": "pan_right"
     },
     {
-      "narration": "This discovery is mind-bending! Most current models suggest early galaxies should already show signs of heavier elements. Finding one so pure forces scientists to rethink how the very first stars and galaxies formed in the universe.",
+      "narration": "They’ve identified a specific molecular pathway that, when activated, essentially 'tricks' your body's cells. It makes them believe you're in a low-calorie state, mimicking the profound cellular changes linked to longevity.",
       "visual_keywords": [
-        "Cosmic evolution",
-        "theoretical model",
-        "early universe"
+        "cellular activation",
+        "molecular pathways",
+        "biological process"
       ],
-      "image_prompt": "A visually stunning 3D cinematic representation of a cosmic timeline, showing the Big Bang expanding outwards into a nascent universe, with swirling nebulae and nascent galaxies, emphasizing theoretical models. Vertical 9:16.",
+      "image_prompt": "An abstract, glowing representation of a complex biological pathway inside a stylized cell. Tiny, luminous particles are flowing along interconnected paths, with one central pathway pulsing brightly with an electric blue light, indicating activation. The background is a soft, dark blur of intricate cellular structures. Vertical 9:16, 3D cinematic, no text or brands.",
       "motion": "zoom_in"
     },
     {
-      "narration": "It’s a direct window into the infancy of our cosmos, showing us what the universe was like before complex elements existed. The James Webb continues to unlock incredible secrets, promising even deeper insights into where we all came from.",
+      "narration": "This could revolutionize how we fight age-related diseases and make a healthier, longer life a reality for everyone.",
       "visual_keywords": [
-        "Cosmic origins",
-        "scientific research",
-        "future discoveries"
+        "future health",
+        "active elderly",
+        "joyful living"
       ],
-      "image_prompt": "A dramatic 3D cinematic view from inside a futuristic, sleek observatory control room, with scientists intently studying holographic displays of distant galaxies and cosmic data, bathed in soft blue light. Vertical 9:16.",
-      "motion": "pan_right"
+      "image_prompt": "A diverse group of elderly people, looking incredibly vibrant and active, engaged in joyful activities in a futuristic, green urban park. They are laughing, practicing tai chi, and interacting with smart garden technology. The scene is bathed in bright, natural light, conveying a sense of health and freedom. Vertical 9:16, 3D cinematic, no text or brands.",
+      "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "JWST's Time Capsule Galaxy: Untouched Universe from 13 Billion Years Ago!",
-    "description": "The James Webb Space Telescope has done it again! Discover how scientists uncovered a 'pristine' galaxy existing just 500 million years after the Big Bang. This incredible find, made almost entirely of hydrogen and helium, is challenging everything we thought we knew about the early universe and the formation of its first stars and galaxies. Get ready to have your mind blown by this cosmic time capsule!\n\nVisuals generated with AI.",
+    "title": "Anti-Aging Breakthrough: Yale Scientists Find a Surprising Shortcut!",
+    "description": "Imagine unlocking the secrets to a longer, healthier life without the constant struggle of strict diets! Yale scientists have made a groundbreaking discovery, identifying a molecular pathway that can mimic the anti-aging benefits of caloric restriction. This revolutionary research could change how we combat age-related diseases and make vitality more accessible. Dive into the science behind this incredible breakthrough!\n\nVisuals generated with AI.",
     "hashtags": [
-      "JWST",
-      "JamesWebb",
-      "SpaceDiscovery",
-      "EarlyUniverse",
-      "BigBang",
-      "Galaxy",
-      "CosmicSecrets",
-      "Astronomy",
-      "ScienceBreakthrough",
-      "CuriosityExplainer"
+      "#AntiAging",
+      "#Longevity",
+      "#YaleScience",
+      "#HealthTech",
+      "#ScienceBreakthrough",
+      "#FutureOfMedicine",
+      "#CaloricRestriction",
+      "#Biohacking",
+      "#Curiosity",
+      "#ScienceExplained"
     ]
   },
   "tiktok": {
-    "caption": "The James Webb Space Telescope just found a galaxy so ancient and pure, it's like a cosmic time capsule from 13 billion years ago! 🤯 This pristine discovery is rewriting history on how the universe's first stars and galaxies were formed. Prepare to have your mind blown! #JWST #JamesWebb #SpaceDiscovery #EarlyUniverse #BigBang #Galaxy #CosmicSecrets #Astronomy #ScienceBreakthrough #MindBlown (Visuals generated with AI.)",
+    "caption": "🤯 What if anti-aging didn't mean extreme dieting? Yale scientists just found a molecular shortcut that could change EVERYTHING! #AntiAging #ScienceBreakthrough #LongevityHack (Visuals generated with AI.)",
     "hashtags": [
-      "JWST",
-      "JamesWebb",
-      "SpaceDiscovery",
-      "EarlyUniverse",
-      "BigBang",
-      "Galaxy",
-      "CosmicSecrets",
-      "Astronomy",
-      "ScienceBreakthrough",
-      "MindBlown"
+      "#AntiAging",
+      "#ScienceBreakthrough",
+      "#LongevityHack",
+      "#Yale",
+      "#FutureIsNow",
+      "#HealthTips",
+      "#Curiosity",
+      "#ViralScience"
     ]
   }
 }
