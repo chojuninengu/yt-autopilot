@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Sudoku's Hidden Rule",
+      "score": 140,
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "score": 35,
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude and I found a dwarf planet candidate",
+      "score": 309,
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post-quantum encryption adoption",
+      "score": 221,
+      "url": "https://radar.cloudflare.com/post-quantum"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "score": 147,
+      "url": "https://health.clevelandclinic.org/ozempic-babies"
+    },
+    {
+      "source": "hackernews",
+      "title": "If you want failover to work well, use it often",
+      "score": 382,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Self-hosted software development factory",
+      "score": 142,
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "score": 64,
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "score": 83,
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "score": 15,
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard"
+    },
+    {
+      "source": "hackernews",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "score": 109,
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "score": 234,
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+    },
+    {
+      "source": "hackernews",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "score": 36,
+      "url": "https://hyperties.org/machine/games/zork/"
+    },
+    {
+      "source": "hackernews",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "score": 224,
+      "url": "https://arxiv.org/abs/2611.27425"
+    },
+    {
+      "source": "hackernews",
+      "title": "Banned from Google?",
+      "score": 473,
+      "url": "https://bannedfromgoogle.com/"
+    },
+    {
+      "source": "science_daily",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Why damaged nerves struggle to heal may come down to a single protein",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The best Black Friday deals Ars could find",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Draining peatlands is responsible for a few percent of our global warming",
+      "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "From minimalist to maximalist: Ars staffers show off their home offices",
+      "url": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "boss",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "delimitation bill",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "paul walker",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "sunday post thanksgiving flight status",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "iran news",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "kenley jansen",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "russia news",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "christchurch weather",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "aftershock",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pokemon 30th anniversary",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

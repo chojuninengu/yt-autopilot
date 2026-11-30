@@ -1,78 +1,86 @@
 {
-  "picked_trend": "LSD and psilocybin leave surprisingly different marks on the brain",
-  "why_viral": "The enduring public fascination with psychedelics, especially concerning their therapeutic potential, makes this story highly engaging. A scientific discovery that challenges existing assumptions about these powerful substances and reveals distinct brain mechanisms is mind-bending and opens new avenues for mental health research, driving significant curiosity and shareability.",
-  "core_idea": "New research shows that LSD and psilocybin, though both psychedelics, create distinctly different neurological 'fingerprints' in the brain, suggesting unique mechanisms of action with profound implications for future mental health treatments.",
-  "video_title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?!",
-  "script": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought? New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different. Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer. Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
+  "picked_trend": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+  "why_viral": "The intriguing comparison to a 'dragon ball' combined with the mystery of a newly discovered deep-sea creature creates immense curiosity. It's a blend of fantasy-like imagery and real-world science from an unexplored domain.",
+  "core_idea": "A newly identified giant deep-sea larvacean, Bathochordaeus mcnutti, uses a complex internal filter structure resembling a 'dragon ball' to feed, revealing sophisticated biological mechanisms in the deep ocean and highlighting its role in the marine ecosystem.",
+  "video_title": "The Deep Sea's Secret 'Dragon Ball' Creature!",
+  "script": "Imagine finding a 'dragon ball' from another world! Scientists just did, but it's not from outer space. It's from our own planet's abyssal depths. This incredible discovery is inside Bathochordaeus mcnutti, a newly identified giant larvacean. This bizarre deep-sea creature builds a complex, balloon-like mucus house up to a meter across! And that 'dragon ball' inside? It's a sophisticated feeding filter! This microscopic marvel traps tiny particles from thousands of liters of water daily, concentrating food for the larvacean. These creatures are ecological heroes, cleaning the ocean by filtering out organic matter and sinking it to the seafloor, forming a vital part of the 'biological pump.' Every discovery like this reminds us just how much more there is to explore in our planet's vast, mysterious oceans. What other wonders are waiting to be found?",
   "scenes": [
     {
-      "narration": "For decades, LSD and psilocybin, two of the most well-known psychedelics, were often grouped together for their mind-altering effects. But what if they're not as similar as we thought?",
+      "narration": "Imagine finding a 'dragon ball' from another world! Scientists just did, but it's not from outer space. It's from our own planet's abyssal depths.",
       "visual_keywords": [
-        "Abstract mind",
-        "neural pathways",
-        "swirling colors"
+        "Deep sea",
+        "Mystery",
+        "Glowing orb"
       ],
-      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human brain, glowing with abstract, swirling patterns of light representing complex thought. The patterns are fluid, blending vibrant colors of blue, purple, and green. The background is a deep, dark void, emphasizing the brain's internal activity.",
+      "image_prompt": "A stunning 3D cinematic shot, vertical 9:16. In the crushing dark of the deep ocean, a single, glowing, translucent, spherical 'dragon ball' (like a crystal orb with internal intricate patterns) floats mysteriously amidst faint bioluminescent specks. The water is dark blue-black, with subtle light rays filtering from a distant, unseen source, highlighting the orb. No text, no creatures visible yet, just the mysterious orb.",
       "motion": "zoom_in"
     },
     {
-      "narration": "New brain scan research shows these powerful compounds leave surprisingly distinct 'fingerprints' on our neural activity. While both induce profound altered states, the pathways they take to get there are fundamentally different.",
+      "narration": "This incredible discovery is inside Bathochordaeus mcnutti, a newly identified giant larvacean. This bizarre deep-sea creature builds a complex, balloon-like mucus house up to a meter across!",
       "visual_keywords": [
-        "Brain scan",
-        "neural networks",
-        "distinct patterns"
+        "Deep sea creature",
+        "Larvacean",
+        "Mucus house"
       ],
-      "image_prompt": "A vertical 9:16 cinematic 3D rendering depicting two glowing, abstract brain hemispheres. The left hemisphere pulses with intricate, organized blue light patterns, while the right hemisphere exhibits sprawling, interconnected red and orange light patterns, clearly showcasing two different types of neural activation. Dark, high-tech lab environment in background.",
-      "motion": "pan_left"
+      "image_prompt": "A breathtaking 3D cinematic shot, vertical 9:16. A translucent, gelatinous Bathochordaeus mcnutti larvacean, about the size of a human torso, is suspended in the deep ocean. It is surrounded by its enormous, ethereal, balloon-like 'mucus house' — a delicate, intricate, almost invisible net-like structure extending outward, shimmering with faint bioluminescence. The creature itself has a small, tadpole-like body. Dark blue ocean depths in the background.",
+      "motion": "pan_right"
     },
     {
-      "narration": "Scientists discovered psilocybin tends to increase connectivity within specific brain networks, while LSD promotes a more widespread, global integration of regions. This isn't just a nuance; it's a game-changer.",
+      "narration": "And that 'dragon ball' inside? It's a sophisticated feeding filter! This microscopic marvel traps tiny particles from thousands of liters of water daily, concentrating food for the larvacean.",
       "visual_keywords": [
-        "Brain connectivity",
-        "contrasting effects",
-        "network visualization"
+        "Microscopic filter",
+        "Glowing particles",
+        "Deep sea feeding"
       ],
-      "image_prompt": "A vertical 9:16 cinematic 3D rendering showing two transparent, glowing brain models side-by-side. On the left, a concentrated network of bright yellow lines illuminates specific, dense connections within the brain. On the right, a wider, less dense web of bright magenta lines connects more distant and diverse brain regions. Subtle, futuristic data streams flow around the models.",
+      "image_prompt": "A detailed 3D cinematic close-up, vertical 9:16, inside the translucent mucus house of Bathochordaeus mcnutti. Focus on a complex, spherical, almost crystalline internal filtering structure (the 'dragon ball'), glowing softly. Microscopic, bioluminescent plankton and detritus are visibly swirling and being drawn into the intricate patterns of the filter. The surrounding water is dark, emphasizing the glowing mechanism.",
+      "motion": "zoom_in"
+    },
+    {
+      "narration": "These creatures are ecological heroes, cleaning the ocean by filtering out organic matter and sinking it to the seafloor, forming a vital part of the 'biological pump.'",
+      "visual_keywords": [
+        "Ocean floor",
+        "Marine snow",
+        "Deep sea ecosystem"
+      ],
+      "image_prompt": "A sweeping 3D cinematic shot, vertical 9:16, of the abyssal seafloor. 'Marine snow' (fine particulate organic matter) gently drifts down from above, illuminated by faint, ethereal light. Various unusual deep-sea organisms (not overly detailed, more silhouettes or ambiguous forms) are visible on the dark, sediment-covered bottom, benefiting from the nutrient fall. The scene evokes a sense of vast, quiet, and mysterious depth.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Understanding these unique mechanisms could unlock highly targeted treatments for various mental health conditions. Imagine precisely tailoring psychedelic therapies based on how they specifically rewire the brain.",
+      "narration": "Every discovery like this reminds us just how much more there is to explore in our planet's vast, mysterious oceans. What other wonders are waiting to be found?",
       "visual_keywords": [
-        "Therapeutic potential",
-        "brain rewiring",
-        "future medicine"
+        "Unexplored ocean",
+        "Mystery",
+        "Vastness"
       ],
-      "image_prompt": "A vertical 9:16 cinematic 3D rendering of a human head in profile, surrounded by a gentle, healing aura of soft, warm light. Abstract, organic lines representing neural pathways are subtly reorganizing and glowing within the brain area, suggesting repair and improved function. A serene, futuristic laboratory or clinic background.",
-      "motion": "pan_right"
+      "image_prompt": "A mesmerizing 3D cinematic shot, vertical 9:16, looking into the endless, dark, unexplored depths of the ocean. Faint, distant lights from unseen bioluminescent life twinkle in the profound darkness, suggesting vastness and undiscovered secrets. A sense of awe and wonder.",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "LSD & Psilocybin: Brains Respond DIFFERENTLY?! (New Science Discovery)",
-    "description": "🤯 Forget what you thought about psychedelics! New research reveals that LSD and psilocybin, while both powerful, leave surprisingly distinct 'fingerprints' on our brain activity. This isn't just a scientific detail; it's a game-changer for understanding how these substances work and could unlock a new era of highly targeted mental health treatments. Dive into the mind-bending science behind how these compounds uniquely rewire the brain!\n\nVisuals generated with AI.",
+    "title": "Unbelievable! Scientists Found a 'Dragon Ball' in a Deep-Sea Creature!",
+    "description": "Imagine finding a 'dragon ball' in real life! Scientists just discovered a microscopic 'dragon ball' inside Bathochordaeus mcnutti, a newly identified giant deep-sea larvacean. This bizarre creature builds an enormous mucus house and uses its internal 'dragon ball' as a sophisticated feeding filter, trapping tiny particles from thousands of liters of water daily. Learn how this ecological hero cleans the ocean and what it means for discovering more deep-sea wonders! #DeepSeaDiscovery #DragonBall #OceanMysteries #ScienceFacts #ViralScience #Unbelievable\n\nVisuals generated with AI.",
     "hashtags": [
-      "#LSD",
-      "#Psilocybin",
-      "#Psychedelics",
-      "#BrainScience",
-      "#Neuroscience",
-      "#MentalHealth",
-      "#ScientificDiscovery",
-      "#Curiosity",
-      "#MindBlown",
-      "#Shorts"
+      "#DeepSeaDiscovery",
+      "#DragonBall",
+      "#OceanMysteries",
+      "#ScienceFacts",
+      "#ViralScience",
+      "#Unbelievable",
+      "#CuriosityExplainer",
+      "#MarineBiology"
     ]
   },
   "tiktok": {
-    "caption": "🤯 LSD & Psilocybin? Not as similar as you think! New brain science reveals these psychedelics leave DIFFERENT marks on your neural activity. This could revolutionize mental health treatments! #LSD #Psilocybin #BrainScience #Neuroscience #Psychedelics #MentalHealth #ScienceFacts #MindBlown (Visuals generated with AI.)",
+    "caption": "They found a real-life 'dragon ball'... in the DEEP SEA! 🤯 This bizarre creature holds an incredible secret. #DeepSea #DragonBall #ScienceFacts #OceanLife #Mystery #Unbelievable #Curiosity (Visuals generated with AI.)",
     "hashtags": [
-      "#LSD",
-      "#Psilocybin",
-      "#BrainScience",
-      "#Neuroscience",
-      "#Psychedelics",
-      "#MentalHealth",
+      "#DeepSea",
+      "#DragonBall",
       "#ScienceFacts",
-      "#MindBlown"
+      "#OceanLife",
+      "#Mystery",
+      "#Unbelievable",
+      "#Curiosity",
+      "#MarineBiology"
     ]
   }
 }
