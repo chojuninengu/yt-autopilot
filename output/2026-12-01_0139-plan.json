@@ -1,0 +1,83 @@
+{
+  "picked_trend": "Princeton scientists build a computer with living brain cells that could transform AI",
+  "why_viral": "This story is highly viral because it combines groundbreaking neuroscience with the cutting-edge field of artificial intelligence, presenting a mind-bending concept of biological computers. It challenges our understanding of computing and raises profound ethical and philosophical questions about the future of AI, making it immensely shareable and discussion-worthy.",
+  "core_idea": "Princeton scientists have developed a new type of computer using human brain cell organoids, creating a 'biocomputer' that could lead to more energy-efficient and advanced AI systems.",
+  "video_title": "Mind-Bending! Scientists Built a Computer with *LIVING* Brain Cells",
+  "script": "Imagine a computer that doesn't just process data, but *thinks* with actual living brain cells. Princeton scientists have just made this sci-fi dream a reality. They've engineered 'organoids' – tiny 3D clumps of human brain cells – and connected them into a system capable of learning and adapting, much like a biological neural network. This isn't just a fascinating experiment. These 'biocomputers' could one day solve complex problems with far less energy than traditional silicon chips, transforming artificial intelligence as we know it. From groundbreaking medical research to truly sentient AI, the implications are mind-boggling. But it also raises huge ethical questions. How will we define intelligence when our computers literally come to life?",
+  "scenes": [
+    {
+      "narration": "Imagine a computer that doesn't just process data, but *thinks* with actual living brain cells. Princeton scientists have just made this sci-fi dream a reality.",
+      "visual_keywords": [
+        "brain cells",
+        "neural network",
+        "laboratory"
+      ],
+      "image_prompt": "A stunning 3D cinematic shot, vertical 9:16, inside a high-tech, dimly lit laboratory. Focus on a glowing, intricate network of interconnected human brain cell organoids visible within a transparent bioreactor, bathed in soft blue light. The background shows blurred, advanced scientific equipment. No text, no watermarks, no brands.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "They've engineered 'organoids' – tiny 3D clumps of human brain cells – and connected them into a system capable of learning and adapting, much like a biological neural network.",
+      "visual_keywords": [
+        "organoid",
+        "neural connections",
+        "microscopic"
+      ],
+      "image_prompt": "A visually captivating 3D cinematic close-up, vertical 9:16, showing a microscopic view of a vibrant, interconnected neural network of brain cells. Filaments extend and pulse with faint light, representing active connections. The cells are suspended in a clear, nutrient-rich medium, resembling a miniature cosmos. No text, no watermarks, no brands.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "This isn't just a fascinating experiment. These 'biocomputers' could one day solve complex problems with far less energy than traditional silicon chips, transforming artificial intelligence as we know it.",
+      "visual_keywords": [
+        "AI intelligence",
+        "energy efficient",
+        "futuristic computing"
+      ],
+      "image_prompt": "A sleek, futuristic 3D cinematic scene, vertical 9:16, depicting a transparent, glowing interface displaying complex data patterns and algorithms. Subtly integrated in the background, a translucent chamber holds a more advanced, larger version of the neural organoid network, suggesting its computational power. Energy-efficient light streaks emanate from the central interface. No text, no watermarks, no brands.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "From groundbreaking medical research to truly sentient AI, the implications are mind-boggling. But it also raises huge ethical questions. How will we define intelligence when our computers literally come to life?",
+      "visual_keywords": [
+        "ethical AI",
+        "future technology",
+        "human contemplation"
+      ],
+      "image_prompt": "A thought-provoking 3D cinematic scene, vertical 9:16. A lone, silhouetted human figure stands in a minimalist, futuristic room, gazing out at a holographic display showing a complex, organic-looking network, half biological, half digital. The scene evokes contemplation and the vast unknown future of AI. The light source is gentle and diffused. No text, no watermarks, no brands.",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Mind-Bending! Scientists Built a Computer with *LIVING* Brain Cells",
+    "description": "Princeton scientists have achieved a groundbreaking feat: building a computer using living human brain cells! This 'biocomputer' could revolutionize AI, offering unprecedented energy efficiency and intelligence. Discover the science behind this incredible innovation and the profound ethical questions it raises about the future of computing and artificial intelligence.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "BrainComputer",
+      "AIRevolution",
+      "Neuroscience",
+      "FutureTech",
+      "BioComputing",
+      "PrincetonResearch",
+      "ScienceBreakthrough",
+      "ArtificialIntelligence",
+      "MindBlown",
+      "TechNews"
+    ]
+  },
+  "tiktok": {
+    "caption": "🤯 Scientists just built a computer out of *LIVING* brain cells! This isn't sci-fi anymore. Get ready for a whole new era of AI and some serious ethical questions! #BrainComputer #AI #Neuroscience #FutureIsNow #TechTok #MindBlown (Visuals generated with AI.)",
+    "hashtags": [
+      "BrainComputer",
+      "AI",
+      "Neuroscience",
+      "FutureIsNow",
+      "TechTok",
+      "MindBlown",
+      "Science",
+      "Innovation",
+      "Curiosity"
+    ]
+  }
+}

@@ -1,86 +1,79 @@
 {
-  "picked_trend": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-  "why_viral": "The intriguing comparison to a 'dragon ball' combined with the mystery of a newly discovered deep-sea creature creates immense curiosity. It's a blend of fantasy-like imagery and real-world science from an unexplored domain.",
-  "core_idea": "A newly identified giant deep-sea larvacean, Bathochordaeus mcnutti, uses a complex internal filter structure resembling a 'dragon ball' to feed, revealing sophisticated biological mechanisms in the deep ocean and highlighting its role in the marine ecosystem.",
-  "video_title": "The Deep Sea's Secret 'Dragon Ball' Creature!",
-  "script": "Imagine finding a 'dragon ball' from another world! Scientists just did, but it's not from outer space. It's from our own planet's abyssal depths. This incredible discovery is inside Bathochordaeus mcnutti, a newly identified giant larvacean. This bizarre deep-sea creature builds a complex, balloon-like mucus house up to a meter across! And that 'dragon ball' inside? It's a sophisticated feeding filter! This microscopic marvel traps tiny particles from thousands of liters of water daily, concentrating food for the larvacean. These creatures are ecological heroes, cleaning the ocean by filtering out organic matter and sinking it to the seafloor, forming a vital part of the 'biological pump.' Every discovery like this reminds us just how much more there is to explore in our planet's vast, mysterious oceans. What other wonders are waiting to be found?",
+  "picked_trend": "Princeton scientists build a computer with living brain cells that could transform AI",
+  "why_viral": "This story is highly viral because it combines groundbreaking neuroscience with the cutting-edge field of artificial intelligence, presenting a mind-bending concept of biological computers. It challenges our understanding of computing and raises profound ethical and philosophical questions about the future of AI, making it immensely shareable and discussion-worthy.",
+  "core_idea": "Princeton scientists have developed a new type of computer using human brain cell organoids, creating a 'biocomputer' that could lead to more energy-efficient and advanced AI systems.",
+  "video_title": "Mind-Bending! Scientists Built a Computer with *LIVING* Brain Cells",
+  "script": "Imagine a computer that doesn't just process data, but *thinks* with actual living brain cells. Princeton scientists have just made this sci-fi dream a reality. They've engineered 'organoids' – tiny 3D clumps of human brain cells – and connected them into a system capable of learning and adapting, much like a biological neural network. This isn't just a fascinating experiment. These 'biocomputers' could one day solve complex problems with far less energy than traditional silicon chips, transforming artificial intelligence as we know it. From groundbreaking medical research to truly sentient AI, the implications are mind-boggling. But it also raises huge ethical questions. How will we define intelligence when our computers literally come to life?",
   "scenes": [
     {
-      "narration": "Imagine finding a 'dragon ball' from another world! Scientists just did, but it's not from outer space. It's from our own planet's abyssal depths.",
+      "narration": "Imagine a computer that doesn't just process data, but *thinks* with actual living brain cells. Princeton scientists have just made this sci-fi dream a reality.",
       "visual_keywords": [
-        "Deep sea",
-        "Mystery",
-        "Glowing orb"
+        "brain cells",
+        "neural network",
+        "laboratory"
       ],
-      "image_prompt": "A stunning 3D cinematic shot, vertical 9:16. In the crushing dark of the deep ocean, a single, glowing, translucent, spherical 'dragon ball' (like a crystal orb with internal intricate patterns) floats mysteriously amidst faint bioluminescent specks. The water is dark blue-black, with subtle light rays filtering from a distant, unseen source, highlighting the orb. No text, no creatures visible yet, just the mysterious orb.",
+      "image_prompt": "A stunning 3D cinematic shot, vertical 9:16, inside a high-tech, dimly lit laboratory. Focus on a glowing, intricate network of interconnected human brain cell organoids visible within a transparent bioreactor, bathed in soft blue light. The background shows blurred, advanced scientific equipment. No text, no watermarks, no brands.",
       "motion": "zoom_in"
     },
     {
-      "narration": "This incredible discovery is inside Bathochordaeus mcnutti, a newly identified giant larvacean. This bizarre deep-sea creature builds a complex, balloon-like mucus house up to a meter across!",
+      "narration": "They've engineered 'organoids' – tiny 3D clumps of human brain cells – and connected them into a system capable of learning and adapting, much like a biological neural network.",
       "visual_keywords": [
-        "Deep sea creature",
-        "Larvacean",
-        "Mucus house"
+        "organoid",
+        "neural connections",
+        "microscopic"
       ],
-      "image_prompt": "A breathtaking 3D cinematic shot, vertical 9:16. A translucent, gelatinous Bathochordaeus mcnutti larvacean, about the size of a human torso, is suspended in the deep ocean. It is surrounded by its enormous, ethereal, balloon-like 'mucus house' — a delicate, intricate, almost invisible net-like structure extending outward, shimmering with faint bioluminescence. The creature itself has a small, tadpole-like body. Dark blue ocean depths in the background.",
+      "image_prompt": "A visually captivating 3D cinematic close-up, vertical 9:16, showing a microscopic view of a vibrant, interconnected neural network of brain cells. Filaments extend and pulse with faint light, representing active connections. The cells are suspended in a clear, nutrient-rich medium, resembling a miniature cosmos. No text, no watermarks, no brands.",
       "motion": "pan_right"
     },
     {
-      "narration": "And that 'dragon ball' inside? It's a sophisticated feeding filter! This microscopic marvel traps tiny particles from thousands of liters of water daily, concentrating food for the larvacean.",
+      "narration": "This isn't just a fascinating experiment. These 'biocomputers' could one day solve complex problems with far less energy than traditional silicon chips, transforming artificial intelligence as we know it.",
       "visual_keywords": [
-        "Microscopic filter",
-        "Glowing particles",
-        "Deep sea feeding"
+        "AI intelligence",
+        "energy efficient",
+        "futuristic computing"
       ],
-      "image_prompt": "A detailed 3D cinematic close-up, vertical 9:16, inside the translucent mucus house of Bathochordaeus mcnutti. Focus on a complex, spherical, almost crystalline internal filtering structure (the 'dragon ball'), glowing softly. Microscopic, bioluminescent plankton and detritus are visibly swirling and being drawn into the intricate patterns of the filter. The surrounding water is dark, emphasizing the glowing mechanism.",
-      "motion": "zoom_in"
-    },
-    {
-      "narration": "These creatures are ecological heroes, cleaning the ocean by filtering out organic matter and sinking it to the seafloor, forming a vital part of the 'biological pump.'",
-      "visual_keywords": [
-        "Ocean floor",
-        "Marine snow",
-        "Deep sea ecosystem"
-      ],
-      "image_prompt": "A sweeping 3D cinematic shot, vertical 9:16, of the abyssal seafloor. 'Marine snow' (fine particulate organic matter) gently drifts down from above, illuminated by faint, ethereal light. Various unusual deep-sea organisms (not overly detailed, more silhouettes or ambiguous forms) are visible on the dark, sediment-covered bottom, benefiting from the nutrient fall. The scene evokes a sense of vast, quiet, and mysterious depth.",
+      "image_prompt": "A sleek, futuristic 3D cinematic scene, vertical 9:16, depicting a transparent, glowing interface displaying complex data patterns and algorithms. Subtly integrated in the background, a translucent chamber holds a more advanced, larger version of the neural organoid network, suggesting its computational power. Energy-efficient light streaks emanate from the central interface. No text, no watermarks, no brands.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Every discovery like this reminds us just how much more there is to explore in our planet's vast, mysterious oceans. What other wonders are waiting to be found?",
+      "narration": "From groundbreaking medical research to truly sentient AI, the implications are mind-boggling. But it also raises huge ethical questions. How will we define intelligence when our computers literally come to life?",
       "visual_keywords": [
-        "Unexplored ocean",
-        "Mystery",
-        "Vastness"
+        "ethical AI",
+        "future technology",
+        "human contemplation"
       ],
-      "image_prompt": "A mesmerizing 3D cinematic shot, vertical 9:16, looking into the endless, dark, unexplored depths of the ocean. Faint, distant lights from unseen bioluminescent life twinkle in the profound darkness, suggesting vastness and undiscovered secrets. A sense of awe and wonder.",
-      "motion": "shake"
+      "image_prompt": "A thought-provoking 3D cinematic scene, vertical 9:16. A lone, silhouetted human figure stands in a minimalist, futuristic room, gazing out at a holographic display showing a complex, organic-looking network, half biological, half digital. The scene evokes contemplation and the vast unknown future of AI. The light source is gentle and diffused. No text, no watermarks, no brands.",
+      "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "Unbelievable! Scientists Found a 'Dragon Ball' in a Deep-Sea Creature!",
-    "description": "Imagine finding a 'dragon ball' in real life! Scientists just discovered a microscopic 'dragon ball' inside Bathochordaeus mcnutti, a newly identified giant deep-sea larvacean. This bizarre creature builds an enormous mucus house and uses its internal 'dragon ball' as a sophisticated feeding filter, trapping tiny particles from thousands of liters of water daily. Learn how this ecological hero cleans the ocean and what it means for discovering more deep-sea wonders! #DeepSeaDiscovery #DragonBall #OceanMysteries #ScienceFacts #ViralScience #Unbelievable\n\nVisuals generated with AI.",
+    "title": "Mind-Bending! Scientists Built a Computer with *LIVING* Brain Cells",
+    "description": "Princeton scientists have achieved a groundbreaking feat: building a computer using living human brain cells! This 'biocomputer' could revolutionize AI, offering unprecedented energy efficiency and intelligence. Discover the science behind this incredible innovation and the profound ethical questions it raises about the future of computing and artificial intelligence.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#DeepSeaDiscovery",
-      "#DragonBall",
-      "#OceanMysteries",
-      "#ScienceFacts",
-      "#ViralScience",
-      "#Unbelievable",
-      "#CuriosityExplainer",
-      "#MarineBiology"
+      "BrainComputer",
+      "AIRevolution",
+      "Neuroscience",
+      "FutureTech",
+      "BioComputing",
+      "PrincetonResearch",
+      "ScienceBreakthrough",
+      "ArtificialIntelligence",
+      "MindBlown",
+      "TechNews"
     ]
   },
   "tiktok": {
-    "caption": "They found a real-life 'dragon ball'... in the DEEP SEA! 🤯 This bizarre creature holds an incredible secret. #DeepSea #DragonBall #ScienceFacts #OceanLife #Mystery #Unbelievable #Curiosity (Visuals generated with AI.)",
+    "caption": "🤯 Scientists just built a computer out of *LIVING* brain cells! This isn't sci-fi anymore. Get ready for a whole new era of AI and some serious ethical questions! #BrainComputer #AI #Neuroscience #FutureIsNow #TechTok #MindBlown (Visuals generated with AI.)",
     "hashtags": [
-      "#DeepSea",
-      "#DragonBall",
-      "#ScienceFacts",
-      "#OceanLife",
-      "#Mystery",
-      "#Unbelievable",
-      "#Curiosity",
-      "#MarineBiology"
+      "BrainComputer",
+      "AI",
+      "Neuroscience",
+      "FutureIsNow",
+      "TechTok",
+      "MindBlown",
+      "Science",
+      "Innovation",
+      "Curiosity"
     ]
   }
 }
