@@ -1,0 +1,83 @@
+{
+  "picked_trend": "A star exploded nearly 850 years ago but somehow survived",
+  "why_viral": "The idea of a star exploding and yet surviving is inherently paradoxical and mind-bending, challenging common understanding of space phenomena. It's a 'zombie star' – a captivating and viral concept.",
+  "core_idea": "Astronomers have found evidence of a rare Type Iax supernova from 850 years ago, where a white dwarf star underwent a partial explosion, leaving behind a surviving 'zombie star' remnant.",
+  "video_title": "The Zombie Star That Exploded 850 Years Ago And LIVED!",
+  "script": "Imagine a star that exploded with the force of a supernova... but didn't die! That's exactly what astronomers believe happened nearly 850 years ago, in an event so mind-bending it redefines stellar death.\n\nSupernovas are usually cataclysmic finales, obliterating stars entirely. But scientists have found evidence of a 'Type Iax supernova,' a rare kind of cosmic blast where a white dwarf star detonated, yet incredibly, left a piece of itself behind.\n\nThink of it as a 'zombie star,' defying the rules of cosmic demise. This partial explosion means we have a surviving stellar core that continues to glow, a ghostly remnant of a blast that lit up the ancient sky.\n\nThis incredible discovery offers a crucial new insight into stellar evolution, showing that even in death, stars can hold onto unimaginable secrets. It's a reminder that the universe is always stranger and more wonderful than we can possibly imagine.",
+  "scenes": [
+    {
+      "narration": "Imagine a star that exploded with the force of a supernova... but didn't die! That's exactly what astronomers believe happened nearly 850 years ago, in an event so mind-bending it redefines stellar death.",
+      "visual_keywords": [
+        "exploding star",
+        "cosmic dust",
+        "deep space"
+      ],
+      "image_prompt": "A spectacular 3D cinematic rendering of a white dwarf star violently exploding, sending brilliant plumes of gas and light outwards, but with a faint, glowing core visibly remaining at the center. Dark, star-filled cosmic background. Vertical 9:16 aspect ratio.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Supernovas are usually cataclysmic finales, obliterating stars entirely. But scientists have found evidence of a 'Type Iax supernova,' a rare kind of cosmic blast where a white dwarf star detonated, yet incredibly, left a piece of itself behind.",
+      "visual_keywords": [
+        "astronomical observatory",
+        "telescope lens",
+        "data visualization"
+      ],
+      "image_prompt": "A 3D cinematic shot inside a futuristic astronomical observatory, with a giant telescope lens pointing towards a vibrant nebula. Holographic displays show complex data models and spectroscopic readings. Vertical 9:16 aspect ratio.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Think of it as a 'zombie star,' defying the rules of cosmic demise. This partial explosion means we have a surviving stellar core that continues to glow, a ghostly remnant of a blast that lit up the ancient sky.",
+      "visual_keywords": [
+        "zombie star",
+        "stellar core",
+        "ancient sky"
+      ],
+      "image_prompt": "A hauntingly beautiful 3D cinematic scene of a 'zombie star' – a small, intensely glowing, fractured white dwarf core amidst wisps of nebulous gas and debris from a past explosion. The background is a deep, dark cosmos with faint, distant galaxies. Vertical 9:16 aspect ratio.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This incredible discovery offers a crucial new insight into stellar evolution, showing that even in death, stars can hold onto unimaginable secrets. It's a reminder that the universe is always stranger and more wonderful than we can possibly imagine.",
+      "visual_keywords": [
+        "universe wonder",
+        "cosmic mystery",
+        "futuristic space"
+      ],
+      "image_prompt": "A breathtaking 3D cinematic wide shot of a vast, colorful nebula, with cosmic dust clouds swirling around young stars and distant galaxies. A sense of awe and endless possibilities in the universe. Vertical 9:16 aspect ratio.",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Zombie Star That EXPLODED 850 Years Ago And LIVED! 🤯 #Science",
+    "description": "Astronomers have made a groundbreaking discovery: a 'zombie star' that exploded in a Type Iax supernova nearly 850 years ago, but miraculously survived! This mind-bending cosmic event challenges everything we thought we knew about stellar death and rebirth. Dive into the incredible story of a star that defied its own demise. #ZombieStar #Supernova #SpaceFacts #Astronomy #CosmicMystery #ScienceExplained\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#ZombieStar",
+      "#Supernova",
+      "#SpaceFacts",
+      "#Astronomy",
+      "#CosmicMystery",
+      "#ScienceExplained",
+      "#Universe",
+      "#WhiteDwarf",
+      "#ViralScience"
+    ]
+  },
+  "tiktok": {
+    "caption": "A star exploded 850 years ago… but it's still alive?! 🤯 This 'zombie star' is rewriting the rules of the cosmos! #ZombieStar #Supernova #SpaceFacts #Astronomy #MindBlown (Visuals generated with AI.)",
+    "hashtags": [
+      "#ZombieStar",
+      "#Supernova",
+      "#SpaceFacts",
+      "#Astronomy",
+      "#CosmicMystery",
+      "#ScienceExplained",
+      "#Universe",
+      "#WhiteDwarf",
+      "#MindBlown",
+      "#Space"
+    ]
+  }
+}

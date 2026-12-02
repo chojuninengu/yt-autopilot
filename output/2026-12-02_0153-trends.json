@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "score": 981,
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "source": "hackernews",
+      "title": "Advent of Code 2026",
+      "score": 367,
+      "url": "https://adventofcode.com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "score": 136,
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+    },
+    {
+      "source": "hackernews",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "score": 80,
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "score": 438,
+      "url": "https://astral.sh/blog/ty-1.0"
+    },
+    {
+      "source": "hackernews",
+      "title": "ATProto's private data protocol is now in beta",
+      "score": 232,
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+    },
+    {
+      "source": "hackernews",
+      "title": "Warren Buffett has died",
+      "score": 1044,
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "score": 73,
+      "url": "https://caveman.so/news/introducing-caveling-2-mini"
+    },
+    {
+      "source": "hackernews",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "score": 43,
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268"
+    },
+    {
+      "source": "hackernews",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "score": 73,
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cryptopocalypse",
+      "score": 479,
+      "url": "https://www.argmin.net/p/cryptopocalypse"
+    },
+    {
+      "source": "hackernews",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "score": 63,
+      "url": "https://www.sltrib.com/annual-report-2026/"
+    },
+    {
+      "source": "hackernews",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "score": 186,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "source": "hackernews",
+      "title": "TCP/IP over the air with LinHT",
+      "score": 118,
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "score": 334,
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "josh giddey",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cam spencer",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jalen johnson",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nasa great lakes fireball report",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jack ruby",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "matas buzelis",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "philadelphia eagles news",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jalen smith",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "anna paulina luna",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "tiago splitter",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
