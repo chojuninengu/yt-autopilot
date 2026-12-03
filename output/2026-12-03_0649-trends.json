@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "score": 1974,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 656,
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "What to Make of the NSA Advisory",
+      "score": 770,
+      "url": "https://words.filippo.io/nsa-advisory/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Agent harnesses need their eBPF",
+      "score": 76,
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The end of freelance web development",
+      "score": 454,
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+    },
+    {
+      "source": "hackernews",
+      "title": "The E-ink Computing Challenge",
+      "score": 111,
+      "url": "https://riddle.press/the-e-ink-computing-challenge/"
+    },
+    {
+      "source": "hackernews",
+      "title": "HTML esoterica – en-GB vs. en_GB",
+      "score": 20,
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "score": 407,
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+    },
+    {
+      "source": "hackernews",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "score": 222,
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "score": 206,
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
+    },
+    {
+      "source": "hackernews",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "score": 169,
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "score": 11,
+      "url": "https://github.com/dellarb/registreasy"
+    },
+    {
+      "source": "hackernews",
+      "title": "Zig gets improved float parser/formatter",
+      "score": 212,
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793"
+    },
+    {
+      "source": "hackernews",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "score": 215,
+      "url": "https://8e9f.github.io/amber_eye/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Laravel Go",
+      "score": 205,
+      "url": "https://github.com/laravel/go"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Flock to lay off 28% of its staff",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "why is bitcoin dropping",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "coinbase",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ghost ship fire",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bitcoin price",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "housing market",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pegassi toros gta 6 location",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "gta6 karin contender",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "skylrk wired headphones",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "captain marvel",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "california flash flooding",
+      "traffic": "5000+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

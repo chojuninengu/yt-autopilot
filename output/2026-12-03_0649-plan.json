@@ -1,0 +1,74 @@
+{
+  "picked_trend": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+  "why_viral": "It flips a universally known everyday substance, ice, into a futuristic high-strength material using an eccentric historical secret from World War II that sounds completely made up.",
+  "core_idea": "Scientists have revived Project Habakkuk from WWII, creating a composite 'super ice' reinforced with wood pulp that boasts the structural strength of concrete.",
+  "video_title": "The WWII 'Super Ice' That Rivals Concrete",
+  "script": "What if you could build an aircraft carrier out of ice that is tough enough to stop armor-piercing bullets? During World War II, eccentric inventors mixed ice with wood pulp to create a mysterious material called Pykrete. It didn't melt easily and rivaled the strength of concrete. Now, modern scientists are looking back at this forgotten wartime wonder to inspire ultra-tough sustainable materials. Could ice really be the concrete of the future?",
+  "scenes": [
+    {
+      "narration": "What if you could build an aircraft carrier out of ice that is tough enough to stop armor-piercing bullets?",
+      "visual_keywords": [
+        "massive glacier",
+        "arctic ice shelf",
+        "dramatic lighting"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive glacier glowing under a dramatic arctic sky, hyper-detailed texture of ancient blue ice, epic atmosphere",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "During World War II, eccentric inventors mixed ice with wood pulp to create a mysterious material called Pykrete.",
+      "visual_keywords": [
+        "vintage laboratory",
+        "historical blueprint",
+        "wooden workshop"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dimly lit vintage 1940s laboratory workshop, wooden workbenches scattered with historical blueprints and tools, warm golden cinematic lighting",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "It didn't melt easily and rivaled the structural strength of concrete.",
+      "visual_keywords": [
+        "solid ice block",
+        "concrete texture",
+        "industrial material"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 macro shot of a sturdy composite ice block reinforced with fibrous wood pulp, glowing light reflecting off the crystalline surface, dark industrial background",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Now, modern scientists are looking back at this forgotten wartime wonder to inspire ultra-tough sustainable materials. Could ice really be the concrete of the future?",
+      "visual_keywords": [
+        "modern laboratory",
+        "futuristic science",
+        "advanced materials"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a sleek modern research facility with futuristic testing equipment, bright cool blue and white lighting reflecting off high-tech surfaces",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The WWII 'Super Ice' That Rivals Concrete",
+    "description": "Discover the incredible story of Pykrete, a forgotten World War II invention that mixed ice and wood pulp to create a material as strong as concrete. How are modern scientists using this bizarre wartime secret today?\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#History",
+      "#Invention",
+      "#Curiosity",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "They actually built ships out of this stuff in WWII! 🧊🪵 #science #history #ww2 #didyouknow #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#history",
+      "#ww2",
+      "#didyouknow",
+      "#mindblown"
+    ]
+  }
+}
