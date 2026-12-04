@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "score": 116,
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I quit big tech to build with AI",
+      "score": 463,
+      "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "source": "hackernews",
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "score": 69,
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
+    },
+    {
+      "source": "hackernews",
+      "title": "How far behind are open-weight models?",
+      "score": 631,
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Qwen4-35B-A3B",
+      "score": 561,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "source": "hackernews",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "score": 300,
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rex is now available to everyone",
+      "score": 818,
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "score": 823,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "score": 402,
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    },
+    {
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "score": 479,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "source": "hackernews",
+      "title": "Laravel for COBOL",
+      "score": 422,
+      "url": "https://github.com/pihedy/laravel-cobol"
+    },
+    {
+      "source": "hackernews",
+      "title": "Prelude 9B open European model",
+      "score": 866,
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "score": 136,
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+    },
+    {
+      "source": "hackernews",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "score": 48,
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler"
+    },
+    {
+      "source": "hackernews",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "score": 280,
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
+    },
+    {
+      "source": "science_daily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "snowfall",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "kate winslet",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "chris evans",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "black panther",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "salli newman",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "dispatch season 2",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cryptography",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "paris hilton",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jesper wallstedt",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "don toliver concert",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
