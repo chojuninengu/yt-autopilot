@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+  "why_viral": "It challenges our fundamental understanding of physics by showcasing a cosmic anomaly right in our galactic backyard that astrophysicists previously thought was entirely impossible.",
+  "core_idea": "A bizarre triple-star system defying gravitational laws and formation theories located only 28 light-years away from Earth.",
+  "video_title": "The Impossible Star System Hiding Just 28 Light-Years Away",
+  "script": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist. It is a triple-star system completely defying the laws of stellar formation. According to our models, these three stars are packed so tightly together and orbit in such a chaotic choreography that gravitational forces should have ripped them apart eons ago. Yet, there they are, shining brightly in our backyard. This discovery forces scientists to completely rewrite how star systems are born, proving that the universe still loves breaking its own rules.",
+  "scenes": [
+    {
+      "narration": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist.",
+      "visual_keywords": [
+        "space",
+        "stars",
+        "galaxy"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of three bright glowing stars locked in a tight, swirling gravitational dance against a deep black cosmic background filled with distant nebulae and starlight, photorealistic 3D render",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "It is a triple-star system completely defying the laws of stellar formation.",
+      "visual_keywords": [
+        "astronomy",
+        "orbit",
+        "universe"
+      ],
+      "image_prompt": "Close-up vertical 9:16 render of three distinct stellar bodies pulling against each other with glowing plasma bridges and intense gravitational distortion waves rippling through space",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "According to our models, these three stars are packed so tightly together that gravitational forces should have ripped them apart eons ago.",
+      "visual_keywords": [
+        "physics",
+        "gravity",
+        "simulation"
+      ],
+      "image_prompt": "A futuristic scientific control room or digital space map projecting a complex multi-star orbital model with glowing red warning lines and gravitational stress vectors",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Yet, there they are, shining brightly in our backyard, forcing scientists to completely rewrite how star systems are born.",
+      "visual_keywords": [
+        "discovery",
+        "telescope",
+        "night sky"
+      ],
+      "image_prompt": "A massive state-of-the-art observatory dome opening up to a breathtaking starry night sky with the Milky Way arching overhead in vibrant colors, cinematic lighting",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Impossible Triple-Star System Hiding In Our Backyard",
+    "description": "Just 28 light-years away, astronomers have stumbled upon a mysterious triple-star system that completely defies the laws of astrophysics. How did it form? Find out how this discovery changes everything we know about space.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Space",
+      "#Astronomy",
+      "#Science",
+      "#Cosmos",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "Physics says this shouldn't exist, but it's right in our backyard. 🌌🔭 #space #astronomy #science #discovery #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#discovery",
+      "#mindblown"
+    ]
+  }
+}

@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-  "why_viral": "It completely flips our understanding of prehistoric predator-prey dynamics, pitting giant apex raptors against massive primate ancestors in a brutal evolutionary clash.",
-  "core_idea": "Ancient giant eagles hunting human-sized baboons reveals a terrifying high-altitude threat our ancestors faced, rewriting evolutionary history.",
-  "video_title": "The Giant Eagles That Hunted Our Ancestors",
-  "script": "Imagine an eagle so massive it hunted creatures the size of a grown human. Scientists examining ancient fossil evidence have just uncovered a terrifying prehistoric reality. Long before our ancestors ruled the ground, the skies were dominated by apex raptors capable of snatching heavy, human-sized baboons right off the cliffs. This brutal aerial threat completely rewrites the story of human evolution, forcing our early relatives to constantly watch the skies for death from above. What other hidden terrors shaped who we are today?",
+  "picked_trend": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+  "why_viral": "It challenges our fundamental understanding of physics by showcasing a cosmic anomaly right in our galactic backyard that astrophysicists previously thought was entirely impossible.",
+  "core_idea": "A bizarre triple-star system defying gravitational laws and formation theories located only 28 light-years away from Earth.",
+  "video_title": "The Impossible Star System Hiding Just 28 Light-Years Away",
+  "script": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist. It is a triple-star system completely defying the laws of stellar formation. According to our models, these three stars are packed so tightly together and orbit in such a chaotic choreography that gravitational forces should have ripped them apart eons ago. Yet, there they are, shining brightly in our backyard. This discovery forces scientists to completely rewrite how star systems are born, proving that the universe still loves breaking its own rules.",
   "scenes": [
     {
-      "narration": "Imagine an eagle so massive it hunted creatures the size of a grown human.",
+      "narration": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist.",
       "visual_keywords": [
-        "giant eagle",
-        "prehistoric canyon",
-        "dramatic sky"
+        "space",
+        "stars",
+        "galaxy"
       ],
-      "image_prompt": "A cinematic vertical shot of a colossal prehistoric eagle with massive talons perched dramatically on a high rocky cliff overlooking a vast ancient canyon at sunset, hyper-detailed feather textures, dramatic lighting",
+      "image_prompt": "Cinematic vertical 9:16 shot of three bright glowing stars locked in a tight, swirling gravitational dance against a deep black cosmic background filled with distant nebulae and starlight, photorealistic 3D render",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists examining ancient fossil evidence have just uncovered a terrifying prehistoric reality.",
+      "narration": "It is a triple-star system completely defying the laws of stellar formation.",
       "visual_keywords": [
-        "ancient fossils",
-        "scientific research",
-        "archaeology lab"
+        "astronomy",
+        "orbit",
+        "universe"
       ],
-      "image_prompt": "A close-up vertical cinematic shot of ancient fossilized bones resting on a dark stone table in a dimly lit laboratory, illuminated by a focused spotlight, revealing deep textures and ancient history",
+      "image_prompt": "Close-up vertical 9:16 render of three distinct stellar bodies pulling against each other with glowing plasma bridges and intense gravitational distortion waves rippling through space",
       "motion": "pan_left"
     },
     {
-      "narration": "Long before our ancestors ruled the ground, the skies were dominated by apex raptors capable of snatching heavy baboons.",
+      "narration": "According to our models, these three stars are packed so tightly together that gravitational forces should have ripped them apart eons ago.",
       "visual_keywords": [
-        "wild baboons",
-        "cliffside",
-        "predator attack"
+        "physics",
+        "gravity",
+        "simulation"
       ],
-      "image_prompt": "A dramatic vertical action shot of a giant prehistoric raptor swooping down toward a group of large ancient baboons on a steep mountain ledge, dusty atmosphere, intense dynamic motion",
-      "motion": "shake"
+      "image_prompt": "A futuristic scientific control room or digital space map projecting a complex multi-star orbital model with glowing red warning lines and gravitational stress vectors",
+      "motion": "zoom_out"
     },
     {
-      "narration": "This brutal aerial threat completely rewrites the story of human evolution, forcing our early relatives to watch the skies.",
+      "narration": "Yet, there they are, shining brightly in our backyard, forcing scientists to completely rewrite how star systems are born.",
       "visual_keywords": [
-        "early humans",
-        "fearful looking up",
-        "prehistoric landscape"
+        "discovery",
+        "telescope",
+        "night sky"
       ],
-      "image_prompt": "A cinematic vertical portrait of early human ancestors looking anxiously up into a stormy, dramatic sky from a dense prehistoric forest floor, volumetric lighting piercing through ancient trees",
-      "motion": "zoom_out"
+      "image_prompt": "A massive state-of-the-art observatory dome opening up to a breathtaking starry night sky with the Milky Way arching overhead in vibrant colors, cinematic lighting",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The Giant Prehistoric Eagles That Hunted Our Ancestors",
-    "description": "New fossil evidence reveals that giant apex eagles hunted human-sized baboons in prehistoric times, forcing our ancestors to face a terrifying aerial threat that rewrites evolutionary history.\n\nVisuals generated with AI.",
+    "title": "The Impossible Triple-Star System Hiding In Our Backyard",
+    "description": "Just 28 light-years away, astronomers have stumbled upon a mysterious triple-star system that completely defies the laws of astrophysics. How did it form? Find out how this discovery changes everything we know about space.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Evolution",
+      "#Space",
+      "#Astronomy",
       "#Science",
-      "#Prehistoric",
-      "#Nature",
-      "#History"
+      "#Cosmos",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "Giant eagles hunting human-sized baboons?! This changes everything we know about evolution 🦅😳 #science #evolution #prehistoric #history #didyouknow (Visuals generated with AI.)",
+    "caption": "Physics says this shouldn't exist, but it's right in our backyard. 🌌🔭 #space #astronomy #science #discovery #mindblown (Visuals generated with AI.)",
     "hashtags": [
+      "#space",
+      "#astronomy",
       "#science",
-      "#evolution",
-      "#prehistoric",
-      "#history",
-      "#didyouknow"
+      "#discovery",
+      "#mindblown"
     ]
   }
 }

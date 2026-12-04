@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 527,
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 158,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "score": 109,
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
+    },
+    {
+      "source": "hackernews",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 244,
+      "url": "https://cleanyour.tv"
+    },
+    {
+      "source": "hackernews",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 85,
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "score": 65,
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "score": 33,
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "source": "hackernews",
+      "title": "Icewind Dale",
+      "score": 122,
+      "url": "https://www.filfre.net/2026/12/icewind-dale/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "score": 155,
+      "url": "https://blesswrong.com"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "score": 149,
+      "url": "https://github.com/weavon/weavon"
+    },
+    {
+      "source": "hackernews",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "score": 118,
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
+    },
+    {
+      "source": "hackernews",
+      "title": "Open Source Volumetric Capture",
+      "score": 37,
+      "url": "https://ritmps.github.io/chumps/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "score": 134,
+      "url": "https://tarides.com/blog/2026-11-26-wax/"
+    },
+    {
+      "source": "hackernews",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "score": 28,
+      "url": "https://github.com/needlestack/lest-c64"
+    },
+    {
+      "source": "hackernews",
+      "title": "Got PQC?",
+      "score": 264,
+      "url": "https://www.gotpqc.com"
+    },
+    {
+      "source": "science_daily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ohio state bowl game",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "tsmc stock",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jerrod johnson",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "sporting vs marítimo",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "shipwreck",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nick saban iron bowl comments",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "la nación",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "wow forever patch notes",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bayern munich",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "sheffield united vs west ham",
+      "traffic": "2000+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
