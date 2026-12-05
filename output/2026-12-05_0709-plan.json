@@ -1,0 +1,70 @@
+{
+  "picked_trend": "Scientists discover fish from the 1800s still swimming in an American river",
+  "why_viral": "It touches on the uncanny and living-history vibe of a creature surviving virtually unchanged from the 19th century right in a modern American river, evoking a sense of prehistoric mystery hiding in plain sight.",
+  "core_idea": "A species of fish dating back to the 1800s or earlier epochs has been discovered still thriving in an unexpected American river habitat.",
+  "video_title": "The 19th-Century Fish Still Swimming in US Rivers",
+  "script": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s. Scientists just made a jaw-dropping discovery. They found living specimens of ancient, long-lived fish species in local river systems that have remained virtually unchanged for centuries. These living fossils have quietly survived industrialization, pollution, and radical environmental shifts right under our noses. Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species. It is a stunning reminder of what is still hidden in our own backyard.",
+  "scenes": [
+    {
+      "narration": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s.",
+      "visual_keywords": [
+        "american river",
+        "underwater fish"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark, clear American river with ancient fish swimming near the rocky riverbed, soft natural sunlight filtering through the water surface, highly detailed, photorealistic, 8k",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just made a jaw-dropping discovery. They found living specimens of ancient fish species in local river systems.",
+      "visual_keywords": [
+        "marine biologist",
+        "scientific discovery"
+      ],
+      "image_prompt": "Vertical 9:16 shot of a scientist in a laboratory examining a rare ancient fish in a illuminated water tank, glowing equipment, focused expression, cinematic lighting, photorealistic",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "These living fossils have quietly survived industrialization and radical environmental shifts right under our noses.",
+      "visual_keywords": [
+        "river ecosystem",
+        "prehistoric fish"
+      ],
+      "image_prompt": "Vertical 9:16 view of a prehistoric-looking fish gliding through murky, reed-lined river waters, dappled sunlight, highly detailed scales, moody and atmospheric tone",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species.",
+      "visual_keywords": [
+        "biology lab",
+        "underwater wildlife"
+      ],
+      "image_prompt": "Vertical 9:16 macro shot focusing on the unique eye and scales of an ancient surviving fish species, dark background, professional aquarium lighting, cinematic depth of field",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The 19th-Century Fish Still Swimming in US Rivers",
+    "description": "Scientists are stunned after discovering living specimens of ancient fish from the 1800s still thriving in an American river. How did these living fossils survive right under our noses?\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "discovery",
+      "nature",
+      "animals",
+      "history"
+    ]
+  },
+  "tiktok": {
+    "caption": "A living fossil from the 1800s is still swimming in US rivers! 🐟 (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "nature",
+      "animals",
+      "wildlife",
+      "curiosity"
+    ]
+  }
+}

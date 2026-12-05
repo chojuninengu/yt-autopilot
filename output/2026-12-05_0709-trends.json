@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "score": 461,
+      "url": "https://echo.ls/dots-cwc/"
+    },
+    {
+      "source": "hackernews",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "score": 57,
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "score": 162,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "source": "hackernews",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "score": 44,
+      "url": "https://bspicesim.com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 853,
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "score": 217,
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "score": 92,
+      "url": "https://tinybrowser.ericc.ch/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "score": 156,
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    },
+    {
+      "source": "hackernews",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 489,
+      "url": "https://cleanyour.tv"
+    },
+    {
+      "source": "hackernews",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "score": 444,
+      "url": "https://blesswrong.com"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 343,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "source": "hackernews",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "score": 20,
+      "url": "https://nand2mario.github.io/posts/2026/z86/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Demise of Deno",
+      "score": 34,
+      "url": "https://kitsonkelly.com/posts/demise-of-deno"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "score": 238,
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Intellectual Debt After Generative AI",
+      "score": 550,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+    },
+    {
+      "source": "science_daily",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "One of the world’s largest insects is making an incredible comeback",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "dallas weather forecast",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "magomed tuchalov",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "chelsea vs liverpool",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jun yong park",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "christopher walken",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jenna ortega",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pavel andrusca",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "president donald trump",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "anvarbek daniyalbekov",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jessica biel",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

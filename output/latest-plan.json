@@ -1,70 +1,66 @@
 {
-  "picked_trend": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-  "why_viral": "It challenges our fundamental understanding of physics by showcasing a cosmic anomaly right in our galactic backyard that astrophysicists previously thought was entirely impossible.",
-  "core_idea": "A bizarre triple-star system defying gravitational laws and formation theories located only 28 light-years away from Earth.",
-  "video_title": "The Impossible Star System Hiding Just 28 Light-Years Away",
-  "script": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist. It is a triple-star system completely defying the laws of stellar formation. According to our models, these three stars are packed so tightly together and orbit in such a chaotic choreography that gravitational forces should have ripped them apart eons ago. Yet, there they are, shining brightly in our backyard. This discovery forces scientists to completely rewrite how star systems are born, proving that the universe still loves breaking its own rules.",
+  "picked_trend": "Scientists discover fish from the 1800s still swimming in an American river",
+  "why_viral": "It touches on the uncanny and living-history vibe of a creature surviving virtually unchanged from the 19th century right in a modern American river, evoking a sense of prehistoric mystery hiding in plain sight.",
+  "core_idea": "A species of fish dating back to the 1800s or earlier epochs has been discovered still thriving in an unexpected American river habitat.",
+  "video_title": "The 19th-Century Fish Still Swimming in US Rivers",
+  "script": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s. Scientists just made a jaw-dropping discovery. They found living specimens of ancient, long-lived fish species in local river systems that have remained virtually unchanged for centuries. These living fossils have quietly survived industrialization, pollution, and radical environmental shifts right under our noses. Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species. It is a stunning reminder of what is still hidden in our own backyard.",
   "scenes": [
     {
-      "narration": "Just 28 light-years from Earth, astronomers found a cosmic nightmare that physics says shouldn't even exist.",
+      "narration": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s.",
       "visual_keywords": [
-        "space",
-        "stars",
-        "galaxy"
+        "american river",
+        "underwater fish"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of three bright glowing stars locked in a tight, swirling gravitational dance against a deep black cosmic background filled with distant nebulae and starlight, photorealistic 3D render",
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark, clear American river with ancient fish swimming near the rocky riverbed, soft natural sunlight filtering through the water surface, highly detailed, photorealistic, 8k",
       "motion": "zoom_in"
     },
     {
-      "narration": "It is a triple-star system completely defying the laws of stellar formation.",
+      "narration": "Scientists just made a jaw-dropping discovery. They found living specimens of ancient fish species in local river systems.",
       "visual_keywords": [
-        "astronomy",
-        "orbit",
-        "universe"
+        "marine biologist",
+        "scientific discovery"
       ],
-      "image_prompt": "Close-up vertical 9:16 render of three distinct stellar bodies pulling against each other with glowing plasma bridges and intense gravitational distortion waves rippling through space",
+      "image_prompt": "Vertical 9:16 shot of a scientist in a laboratory examining a rare ancient fish in a illuminated water tank, glowing equipment, focused expression, cinematic lighting, photorealistic",
       "motion": "pan_left"
     },
     {
-      "narration": "According to our models, these three stars are packed so tightly together that gravitational forces should have ripped them apart eons ago.",
+      "narration": "These living fossils have quietly survived industrialization and radical environmental shifts right under our noses.",
       "visual_keywords": [
-        "physics",
-        "gravity",
-        "simulation"
+        "river ecosystem",
+        "prehistoric fish"
       ],
-      "image_prompt": "A futuristic scientific control room or digital space map projecting a complex multi-star orbital model with glowing red warning lines and gravitational stress vectors",
+      "image_prompt": "Vertical 9:16 view of a prehistoric-looking fish gliding through murky, reed-lined river waters, dappled sunlight, highly detailed scales, moody and atmospheric tone",
       "motion": "zoom_out"
     },
     {
-      "narration": "Yet, there they are, shining brightly in our backyard, forcing scientists to completely rewrite how star systems are born.",
+      "narration": "Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species.",
       "visual_keywords": [
-        "discovery",
-        "telescope",
-        "night sky"
+        "biology lab",
+        "underwater wildlife"
       ],
-      "image_prompt": "A massive state-of-the-art observatory dome opening up to a breathtaking starry night sky with the Milky Way arching overhead in vibrant colors, cinematic lighting",
-      "motion": "pan_right"
+      "image_prompt": "Vertical 9:16 macro shot focusing on the unique eye and scales of an ancient surviving fish species, dark background, professional aquarium lighting, cinematic depth of field",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Impossible Triple-Star System Hiding In Our Backyard",
-    "description": "Just 28 light-years away, astronomers have stumbled upon a mysterious triple-star system that completely defies the laws of astrophysics. How did it form? Find out how this discovery changes everything we know about space.\n\nVisuals generated with AI.",
+    "title": "The 19th-Century Fish Still Swimming in US Rivers",
+    "description": "Scientists are stunned after discovering living specimens of ancient fish from the 1800s still thriving in an American river. How did these living fossils survive right under our noses?\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Space",
-      "#Astronomy",
-      "#Science",
-      "#Cosmos",
-      "#Shorts"
+      "science",
+      "discovery",
+      "nature",
+      "animals",
+      "history"
     ]
   },
   "tiktok": {
-    "caption": "Physics says this shouldn't exist, but it's right in our backyard. 🌌🔭 #space #astronomy #science #discovery #mindblown (Visuals generated with AI.)",
+    "caption": "A living fossil from the 1800s is still swimming in US rivers! 🐟 (Visuals generated with AI.)",
     "hashtags": [
-      "#space",
-      "#astronomy",
-      "#science",
-      "#discovery",
-      "#mindblown"
+      "science",
+      "nature",
+      "animals",
+      "wildlife",
+      "curiosity"
     ]
   }
 }
