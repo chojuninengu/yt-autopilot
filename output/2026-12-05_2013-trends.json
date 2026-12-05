@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 465,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "source": "hackernews",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "score": 57,
+      "url": "https://dreamstation.systems/personal/dkimdebian.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 438,
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "score": 192,
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 696,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+    },
+    {
+      "source": "hackernews",
+      "title": "Yes, P-256 is probably cooked",
+      "score": 40,
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why not rewrite ESLint in Rust?",
+      "score": 168,
+      "url": "https://github.com/eslint/eslint/discussions/21626"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "score": 73,
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+    },
+    {
+      "source": "hackernews",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "score": 78,
+      "url": "https://rlvrbook.com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "score": 101,
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege"
+    },
+    {
+      "source": "hackernews",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "score": 55,
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
+    },
+    {
+      "source": "hackernews",
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "score": 24,
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "score": 89,
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "source": "hackernews",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "score": 107,
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "score": 70,
+      "url": "https://github.com/microtun/microtun-boot"
+    },
+    {
+      "source": "science_daily",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jadarian price",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "lehigh football",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "boomer esiason",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nfl mock draft",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "wake forest coach",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "napoli fc",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jesse eisenberg movies",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "lens vs le havre",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "capitals vs flames",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "fcs second round game",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

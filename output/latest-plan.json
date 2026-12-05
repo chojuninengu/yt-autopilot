@@ -1,66 +1,70 @@
 {
-  "picked_trend": "Scientists discover fish from the 1800s still swimming in an American river",
-  "why_viral": "It touches on the uncanny and living-history vibe of a creature surviving virtually unchanged from the 19th century right in a modern American river, evoking a sense of prehistoric mystery hiding in plain sight.",
-  "core_idea": "A species of fish dating back to the 1800s or earlier epochs has been discovered still thriving in an unexpected American river habitat.",
-  "video_title": "The 19th-Century Fish Still Swimming in US Rivers",
-  "script": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s. Scientists just made a jaw-dropping discovery. They found living specimens of ancient, long-lived fish species in local river systems that have remained virtually unchanged for centuries. These living fossils have quietly survived industrialization, pollution, and radical environmental shifts right under our noses. Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species. It is a stunning reminder of what is still hidden in our own backyard.",
+  "picked_trend": "An extinct human species survived where scientists thought it couldn’t",
+  "why_viral": "It challenges everything we thought we knew about human evolution and migration, featuring a newly revealed ghost lineage that survived in unexpected places.",
+  "core_idea": "An extinct human species managed to survive in an environment and time period scientists previously thought was entirely impossible, rewriting human history.",
+  "video_title": "The Ghost Human Species That Survived Against All Odds",
+  "script": "An extinct human species just pulled off the ultimate evolutionary plot twist. For decades, scientists believed our own ancestors were the sole survivors of the human family tree by a certain era. But stunning new archaeological evidence proves a mysterious ghost lineage of ancient humans hung on in places science said was completely impossible. These weren't Neanderthals or Denisovans, but an entirely different branch of humanity that walked the earth much later than anyone ever dared to imagine.",
   "scenes": [
     {
-      "narration": "Imagine pulling a creature out of an American river that has been swimming here since the 1800s.",
+      "narration": "An extinct human species just pulled off the ultimate evolutionary plot twist.",
       "visual_keywords": [
-        "american river",
-        "underwater fish"
+        "ancient cave",
+        "archaeological site",
+        "mysterious shadows"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a dark, clear American river with ancient fish swimming near the rocky riverbed, soft natural sunlight filtering through the water surface, highly detailed, photorealistic, 8k",
+      "image_prompt": "Cinematic vertical shot of a dark ancient cave illuminated by a single shaft of golden sunlight piercing through a crack, revealing dusty rock walls and ancient tools on the ground, 9:16 aspect ratio, highly detailed, photorealistic.",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just made a jaw-dropping discovery. They found living specimens of ancient fish species in local river systems.",
+      "narration": "For decades, scientists believed our own ancestors were the sole survivors of the human family tree.",
       "visual_keywords": [
-        "marine biologist",
-        "scientific discovery"
+        "human skull",
+        "anthropology lab",
+        "ancient bones"
       ],
-      "image_prompt": "Vertical 9:16 shot of a scientist in a laboratory examining a rare ancient fish in a illuminated water tank, glowing equipment, focused expression, cinematic lighting, photorealistic",
-      "motion": "pan_left"
+      "image_prompt": "A dimly lit scientific laboratory featuring ancient fossilized human skulls resting on dark wooden tables, surrounded by scholarly maps and magnifying instruments, dramatic cinematic lighting, 9:16 aspect ratio.",
+      "motion": "pan_right"
     },
     {
-      "narration": "These living fossils have quietly survived industrialization and radical environmental shifts right under our noses.",
+      "narration": "But stunning new archaeological evidence proves a mysterious ghost lineage hung on in places science said was impossible.",
       "visual_keywords": [
-        "river ecosystem",
-        "prehistoric fish"
+        "rugged landscape",
+        "foggy mountains",
+        "ancient earth"
       ],
-      "image_prompt": "Vertical 9:16 view of a prehistoric-looking fish gliding through murky, reed-lined river waters, dappled sunlight, highly detailed scales, moody and atmospheric tone",
+      "image_prompt": "A majestic and rugged mountain range shrouded in thick, swirling fog under a dramatic twilight sky, ancient primeval forest in the foreground, 9:16 aspect ratio, moody and atmospheric.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Biologists are baffled by how their unique biology allows them to endure for decades, outlasting almost every other native species.",
+      "narration": "These were an entirely different branch of humanity that walked the earth much later than anyone ever imagined.",
       "visual_keywords": [
-        "biology lab",
-        "underwater wildlife"
+        "ancient silhouette",
+        "firelight",
+        "primitive camp"
       ],
-      "image_prompt": "Vertical 9:16 macro shot focusing on the unique eye and scales of an ancient surviving fish species, dark background, professional aquarium lighting, cinematic depth of field",
-      "motion": "shake"
+      "image_prompt": "A dramatic silhouette of an ancient human figure standing near a warm glowing campfire inside a massive cavern at night, casting long shadows against the stone walls, 9:16 aspect ratio.",
+      "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "The 19th-Century Fish Still Swimming in US Rivers",
-    "description": "Scientists are stunned after discovering living specimens of ancient fish from the 1800s still thriving in an American river. How did these living fossils survive right under our noses?\n\nVisuals generated with AI.",
+    "title": "The Ghost Human Species That Survived Against All Odds",
+    "description": "New archaeological discoveries reveal an extinct human species that survived in places science thought impossible. This completely rewrites our understanding of human evolution!\n\nVisuals generated with AI.",
     "hashtags": [
-      "science",
-      "discovery",
-      "nature",
-      "animals",
-      "history"
+      "#Science",
+      "#Archaeology",
+      "#HumanEvolution",
+      "#History",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "A living fossil from the 1800s is still swimming in US rivers! 🐟 (Visuals generated with AI.)",
+    "caption": "An extinct human species survived way longer than science ever thought possible! 🤯🦴 #science #evolution #history #ancient #mystery (Visuals generated with AI.)",
     "hashtags": [
-      "science",
-      "nature",
-      "animals",
-      "wildlife",
-      "curiosity"
+      "#science",
+      "#evolution",
+      "#history",
+      "#ancient",
+      "#mystery"
     ]
   }
 }

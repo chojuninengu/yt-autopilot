@@ -1,0 +1,74 @@
+{
+  "picked_trend": "An extinct human species survived where scientists thought it couldn’t",
+  "why_viral": "It challenges everything we thought we knew about human evolution and migration, featuring a newly revealed ghost lineage that survived in unexpected places.",
+  "core_idea": "An extinct human species managed to survive in an environment and time period scientists previously thought was entirely impossible, rewriting human history.",
+  "video_title": "The Ghost Human Species That Survived Against All Odds",
+  "script": "An extinct human species just pulled off the ultimate evolutionary plot twist. For decades, scientists believed our own ancestors were the sole survivors of the human family tree by a certain era. But stunning new archaeological evidence proves a mysterious ghost lineage of ancient humans hung on in places science said was completely impossible. These weren't Neanderthals or Denisovans, but an entirely different branch of humanity that walked the earth much later than anyone ever dared to imagine.",
+  "scenes": [
+    {
+      "narration": "An extinct human species just pulled off the ultimate evolutionary plot twist.",
+      "visual_keywords": [
+        "ancient cave",
+        "archaeological site",
+        "mysterious shadows"
+      ],
+      "image_prompt": "Cinematic vertical shot of a dark ancient cave illuminated by a single shaft of golden sunlight piercing through a crack, revealing dusty rock walls and ancient tools on the ground, 9:16 aspect ratio, highly detailed, photorealistic.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "For decades, scientists believed our own ancestors were the sole survivors of the human family tree.",
+      "visual_keywords": [
+        "human skull",
+        "anthropology lab",
+        "ancient bones"
+      ],
+      "image_prompt": "A dimly lit scientific laboratory featuring ancient fossilized human skulls resting on dark wooden tables, surrounded by scholarly maps and magnifying instruments, dramatic cinematic lighting, 9:16 aspect ratio.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "But stunning new archaeological evidence proves a mysterious ghost lineage hung on in places science said was impossible.",
+      "visual_keywords": [
+        "rugged landscape",
+        "foggy mountains",
+        "ancient earth"
+      ],
+      "image_prompt": "A majestic and rugged mountain range shrouded in thick, swirling fog under a dramatic twilight sky, ancient primeval forest in the foreground, 9:16 aspect ratio, moody and atmospheric.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "These were an entirely different branch of humanity that walked the earth much later than anyone ever imagined.",
+      "visual_keywords": [
+        "ancient silhouette",
+        "firelight",
+        "primitive camp"
+      ],
+      "image_prompt": "A dramatic silhouette of an ancient human figure standing near a warm glowing campfire inside a massive cavern at night, casting long shadows against the stone walls, 9:16 aspect ratio.",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Ghost Human Species That Survived Against All Odds",
+    "description": "New archaeological discoveries reveal an extinct human species that survived in places science thought impossible. This completely rewrites our understanding of human evolution!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Archaeology",
+      "#HumanEvolution",
+      "#History",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "An extinct human species survived way longer than science ever thought possible! 🤯🦴 #science #evolution #history #ancient #mystery (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#evolution",
+      "#history",
+      "#ancient",
+      "#mystery"
+    ]
+  }
+}
