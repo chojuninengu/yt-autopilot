@@ -1,34 +1,34 @@
-# The Ghost Human Species That Survived Against All Odds
+# China’s Secret New Space Weapon Stuns Defense Officials
 
-**Trend:** An extinct human species survived where scientists thought it couldn’t
+**Trend:** US official: China tested a new kind of space weapon nobody else has
 
-**Why it's viral:** It challenges everything we thought we knew about human evolution and migration, featuring a newly revealed ghost lineage that survived in unexpected places.
+**Why it's viral:** It taps into cutting-edge geopolitics and mysterious, high-stakes space technology that sounds straight out of science fiction, instantly triggering curiosity about unknown orbital capabilities.
 
-**Core idea:** An extinct human species managed to survive in an environment and time period scientists previously thought was entirely impossible, rewriting human history.
+**Core idea:** A newly reported type of space weapon tested by China highlights the shifting and secretive frontier of orbital defense.
 
 ## Script
-An extinct human species just pulled off the ultimate evolutionary plot twist. For decades, scientists believed our own ancestors were the sole survivors of the human family tree by a certain era. But stunning new archaeological evidence proves a mysterious ghost lineage of ancient humans hung on in places science said was completely impossible. These weren't Neanderthals or Denisovans, but an entirely different branch of humanity that walked the earth much later than anyone ever dared to imagine.
+Defense officials just dropped a shocking revelation about a brand new kind of space weapon. According to reports, China recently conducted a test unlike anything the world has ever seen before. While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit. As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.
 
 ## Scenes
-1. An extinct human species just pulled off the ultimate evolutionary plot twist.  
-   _visuals: ancient cave, archaeological site, mysterious shadows_
-2. For decades, scientists believed our own ancestors were the sole survivors of the human family tree.  
-   _visuals: human skull, anthropology lab, ancient bones_
-3. But stunning new archaeological evidence proves a mysterious ghost lineage hung on in places science said was impossible.  
-   _visuals: rugged landscape, foggy mountains, ancient earth_
-4. These were an entirely different branch of humanity that walked the earth much later than anyone ever imagined.  
-   _visuals: ancient silhouette, firelight, primitive camp_
+1. Defense officials just dropped a shocking revelation about a brand new kind of space weapon.  
+   _visuals: satellite, earth orbit, dark space_
+2. According to reports, China recently conducted a test unlike anything the world has ever seen before.  
+   _visuals: space station, orbit, glowing tech_
+3. While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit.  
+   _visuals: command center, radar screen, digital map_
+4. As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.  
+   _visuals: earth horizon, atmosphere, sunset space_
 
 ## YouTube
-The Ghost Human Species That Survived Against All Odds
+China’s Secret New Space Weapon Stuns Defense Officials
 
-New archaeological discoveries reveal an extinct human species that survived in places science thought impossible. This completely rewrites our understanding of human evolution!
+US officials reveal that China has conducted the first-ever test of an entirely new kind of space weapon. What does this mean for the future of orbital security?
 
 Visuals generated with AI.
 
-#Science #Archaeology #HumanEvolution #History #Shorts
+#Space #Technology #Defense #Science
 
 ## TikTok
-An extinct human species survived way longer than science ever thought possible! 🤯🦴 #science #evolution #history #ancient #mystery (Visuals generated with AI.)
+The US just revealed details about a brand new space weapon nobody else has... 🛰️ #space #technology #defense #news (Visuals generated with AI.)
 
-#science #evolution #history #ancient #mystery
+#space #technology #defense #curiosity

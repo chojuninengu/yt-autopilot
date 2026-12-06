@@ -1,70 +1,68 @@
 {
-  "picked_trend": "An extinct human species survived where scientists thought it couldn’t",
-  "why_viral": "It challenges everything we thought we knew about human evolution and migration, featuring a newly revealed ghost lineage that survived in unexpected places.",
-  "core_idea": "An extinct human species managed to survive in an environment and time period scientists previously thought was entirely impossible, rewriting human history.",
-  "video_title": "The Ghost Human Species That Survived Against All Odds",
-  "script": "An extinct human species just pulled off the ultimate evolutionary plot twist. For decades, scientists believed our own ancestors were the sole survivors of the human family tree by a certain era. But stunning new archaeological evidence proves a mysterious ghost lineage of ancient humans hung on in places science said was completely impossible. These weren't Neanderthals or Denisovans, but an entirely different branch of humanity that walked the earth much later than anyone ever dared to imagine.",
+  "picked_trend": "US official: China tested a new kind of space weapon nobody else has",
+  "why_viral": "It taps into cutting-edge geopolitics and mysterious, high-stakes space technology that sounds straight out of science fiction, instantly triggering curiosity about unknown orbital capabilities.",
+  "core_idea": "A newly reported type of space weapon tested by China highlights the shifting and secretive frontier of orbital defense.",
+  "video_title": "China’s Secret New Space Weapon Stuns Defense Officials",
+  "script": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon. According to reports, China recently conducted a test unlike anything the world has ever seen before. While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit. As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
   "scenes": [
     {
-      "narration": "An extinct human species just pulled off the ultimate evolutionary plot twist.",
+      "narration": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon.",
       "visual_keywords": [
-        "ancient cave",
-        "archaeological site",
-        "mysterious shadows"
+        "satellite",
+        "earth orbit",
+        "dark space"
       ],
-      "image_prompt": "Cinematic vertical shot of a dark ancient cave illuminated by a single shaft of golden sunlight piercing through a crack, revealing dusty rock walls and ancient tools on the ground, 9:16 aspect ratio, highly detailed, photorealistic.",
+      "image_prompt": "Cinematic vertical 9:16 view of a futuristic satellite orbiting high above Earth, deep black space background filled with distant glowing stars, realistic dramatic lighting, no text.",
       "motion": "zoom_in"
     },
     {
-      "narration": "For decades, scientists believed our own ancestors were the sole survivors of the human family tree.",
+      "narration": "According to reports, China recently conducted a test unlike anything the world has ever seen before.",
       "visual_keywords": [
-        "human skull",
-        "anthropology lab",
-        "ancient bones"
+        "space station",
+        "orbit",
+        "glowing tech"
       ],
-      "image_prompt": "A dimly lit scientific laboratory featuring ancient fossilized human skulls resting on dark wooden tables, surrounded by scholarly maps and magnifying instruments, dramatic cinematic lighting, 9:16 aspect ratio.",
-      "motion": "pan_right"
-    },
-    {
-      "narration": "But stunning new archaeological evidence proves a mysterious ghost lineage hung on in places science said was impossible.",
-      "visual_keywords": [
-        "rugged landscape",
-        "foggy mountains",
-        "ancient earth"
-      ],
-      "image_prompt": "A majestic and rugged mountain range shrouded in thick, swirling fog under a dramatic twilight sky, ancient primeval forest in the foreground, 9:16 aspect ratio, moody and atmospheric.",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "These were an entirely different branch of humanity that walked the earth much later than anyone ever imagined.",
-      "visual_keywords": [
-        "ancient silhouette",
-        "firelight",
-        "primitive camp"
-      ],
-      "image_prompt": "A dramatic silhouette of an ancient human figure standing near a warm glowing campfire inside a massive cavern at night, casting long shadows against the stone walls, 9:16 aspect ratio.",
+      "image_prompt": "Cinematic vertical 9:16 image of an advanced spacecraft glowing faintly in orbit against the curve of the Earth, high detail, cinematic lighting, no text.",
       "motion": "pan_left"
+    },
+    {
+      "narration": "While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit.",
+      "visual_keywords": [
+        "command center",
+        "radar screen",
+        "digital map"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 dark high-tech control room with glowing blue holographic displays tracking orbital trajectories, atmospheric lighting, no text.",
+      "motion": "shake"
+    },
+    {
+      "narration": "As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
+      "visual_keywords": [
+        "earth horizon",
+        "atmosphere",
+        "sunset space"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of planet Earth's thin atmospheric curve glowing bright orange and blue against the black void of deep space, epic scale, no text.",
+      "motion": "zoom_out"
     }
   ],
   "youtube": {
-    "title": "The Ghost Human Species That Survived Against All Odds",
-    "description": "New archaeological discoveries reveal an extinct human species that survived in places science thought impossible. This completely rewrites our understanding of human evolution!\n\nVisuals generated with AI.",
+    "title": "China’s Secret New Space Weapon Stuns Defense Officials",
+    "description": "US officials reveal that China has conducted the first-ever test of an entirely new kind of space weapon. What does this mean for the future of orbital security?\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Science",
-      "#Archaeology",
-      "#HumanEvolution",
-      "#History",
-      "#Shorts"
+      "Space",
+      "Technology",
+      "Defense",
+      "Science"
     ]
   },
   "tiktok": {
-    "caption": "An extinct human species survived way longer than science ever thought possible! 🤯🦴 #science #evolution #history #ancient #mystery (Visuals generated with AI.)",
+    "caption": "The US just revealed details about a brand new space weapon nobody else has... 🛰️ #space #technology #defense #news (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#evolution",
-      "#history",
-      "#ancient",
-      "#mystery"
+      "space",
+      "technology",
+      "defense",
+      "curiosity"
     ]
   }
 }

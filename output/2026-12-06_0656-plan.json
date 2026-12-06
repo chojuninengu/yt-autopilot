@@ -1,0 +1,72 @@
+{
+  "picked_trend": "US official: China tested a new kind of space weapon nobody else has",
+  "why_viral": "It taps into cutting-edge geopolitics and mysterious, high-stakes space technology that sounds straight out of science fiction, instantly triggering curiosity about unknown orbital capabilities.",
+  "core_idea": "A newly reported type of space weapon tested by China highlights the shifting and secretive frontier of orbital defense.",
+  "video_title": "China’s Secret New Space Weapon Stuns Defense Officials",
+  "script": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon. According to reports, China recently conducted a test unlike anything the world has ever seen before. While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit. As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
+  "scenes": [
+    {
+      "narration": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon.",
+      "visual_keywords": [
+        "satellite",
+        "earth orbit",
+        "dark space"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of a futuristic satellite orbiting high above Earth, deep black space background filled with distant glowing stars, realistic dramatic lighting, no text.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "According to reports, China recently conducted a test unlike anything the world has ever seen before.",
+      "visual_keywords": [
+        "space station",
+        "orbit",
+        "glowing tech"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 image of an advanced spacecraft glowing faintly in orbit against the curve of the Earth, high detail, cinematic lighting, no text.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit.",
+      "visual_keywords": [
+        "command center",
+        "radar screen",
+        "digital map"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 dark high-tech control room with glowing blue holographic displays tracking orbital trajectories, atmospheric lighting, no text.",
+      "motion": "shake",
+      "provider": "stock"
+    },
+    {
+      "narration": "As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
+      "visual_keywords": [
+        "earth horizon",
+        "atmosphere",
+        "sunset space"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of planet Earth's thin atmospheric curve glowing bright orange and blue against the black void of deep space, epic scale, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "China’s Secret New Space Weapon Stuns Defense Officials",
+    "description": "US officials reveal that China has conducted the first-ever test of an entirely new kind of space weapon. What does this mean for the future of orbital security?\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Space",
+      "Technology",
+      "Defense",
+      "Science"
+    ]
+  },
+  "tiktok": {
+    "caption": "The US just revealed details about a brand new space weapon nobody else has... 🛰️ #space #technology #defense #news (Visuals generated with AI.)",
+    "hashtags": [
+      "space",
+      "technology",
+      "defense",
+      "curiosity"
+    ]
+  }
+}
