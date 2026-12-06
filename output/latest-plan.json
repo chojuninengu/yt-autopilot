@@ -1,67 +1,65 @@
 {
-  "picked_trend": "US official: China tested a new kind of space weapon nobody else has",
-  "why_viral": "It taps into cutting-edge geopolitics and mysterious, high-stakes space technology that sounds straight out of science fiction, instantly triggering curiosity about unknown orbital capabilities.",
-  "core_idea": "A newly reported type of space weapon tested by China highlights the shifting and secretive frontier of orbital defense.",
-  "video_title": "China’s Secret New Space Weapon Stuns Defense Officials",
-  "script": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon. According to reports, China recently conducted a test unlike anything the world has ever seen before. While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit. As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
+  "picked_trend": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "why_viral": "It combines an unsettling creature (snakes) with a bizarre, almost comical physical superpower (cartwheeling) backed by brand-new slow-motion footage that challenges everything we think we know about animal locomotion.",
+  "core_idea": "Scientists captured rare, hilarious slow-motion footage of desert horned vipers executing perfect, high-speed cartwheels to escape danger, turning their entire bodies into rolling wheels.",
+  "video_title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
+  "script": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run. Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators. Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel. It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
   "scenes": [
     {
-      "narration": "Defense officials just dropped a shocking revelation about a brand new kind of space weapon.",
+      "narration": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run.",
       "visual_keywords": [
-        "satellite",
-        "earth orbit",
-        "dark space"
+        "desert sand",
+        "viper snake"
       ],
-      "image_prompt": "Cinematic vertical 9:16 view of a futuristic satellite orbiting high above Earth, deep black space background filled with distant glowing stars, realistic dramatic lighting, no text.",
+      "image_prompt": "Cinematic vertical 9:16 shot of a horned desert viper coiled on sun-drenched golden sand dunes under a bright, dramatic sky",
       "motion": "zoom_in"
     },
     {
-      "narration": "According to reports, China recently conducted a test unlike anything the world has ever seen before.",
+      "narration": "Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators.",
       "visual_keywords": [
-        "space station",
-        "orbit",
-        "glowing tech"
+        "snake rolling",
+        "slow motion nature"
       ],
-      "image_prompt": "Cinematic vertical 9:16 image of an advanced spacecraft glowing faintly in orbit against the curve of the Earth, high detail, cinematic lighting, no text.",
-      "motion": "pan_left"
+      "image_prompt": "Cinematic vertical 9:16 action shot of a desert viper mid-air twisting its body into a wheel shape while cartwheeling across sandy dunes",
+      "motion": "pan_right"
     },
     {
-      "narration": "While details remain heavily guarded, experts confirm it introduces a completely unprecedented capability into Earth's orbit.",
+      "narration": "Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel.",
       "visual_keywords": [
-        "command center",
-        "radar screen",
-        "digital map"
+        "desert landscape",
+        "motion blur"
       ],
-      "image_prompt": "Cinematic vertical 9:16 dark high-tech control room with glowing blue holographic displays tracking orbital trajectories, atmospheric lighting, no text.",
+      "image_prompt": "Close-up vertical 9:16 shot of a desert snake's scales shimmering under intense sunlight as it loops into a circular rolling motion",
       "motion": "shake"
     },
     {
-      "narration": "As nations quietly race for dominance above the atmosphere, the rules of space are changing forever.",
+      "narration": "It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
       "visual_keywords": [
-        "earth horizon",
-        "atmosphere",
-        "sunset space"
+        "golden hour desert",
+        "wildlife documentary"
       ],
-      "image_prompt": "Cinematic vertical 9:16 view of planet Earth's thin atmospheric curve glowing bright orange and blue against the black void of deep space, epic scale, no text.",
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a vast desert landscape at sunset, capturing the dramatic tracks left behind by a cartwheeling snake in the sand",
       "motion": "zoom_out"
     }
   ],
   "youtube": {
-    "title": "China’s Secret New Space Weapon Stuns Defense Officials",
-    "description": "US officials reveal that China has conducted the first-ever test of an entirely new kind of space weapon. What does this mean for the future of orbital security?\n\nVisuals generated with AI.",
+    "title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
+    "description": "New slow-motion footage reveals how desert horned vipers escape danger by performing high-speed cartwheels across the sand. Nature's most bizarre gymnastics!\n\nVisuals generated with AI.",
     "hashtags": [
-      "Space",
-      "Technology",
-      "Defense",
-      "Science"
+      "Snakes",
+      "Wildlife",
+      "Nature",
+      "Science",
+      "Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "The US just revealed details about a brand new space weapon nobody else has... 🛰️ #space #technology #defense #news (Visuals generated with AI.)",
+    "caption": "Wait until you see how this snake escapes predators... 🐍🔄 #wildlife #nature #science #animals #didyouknow (Visuals generated with AI.)",
     "hashtags": [
-      "space",
-      "technology",
-      "defense",
+      "wildlife",
+      "nature",
+      "science",
+      "animals",
       "curiosity"
     ]
   }

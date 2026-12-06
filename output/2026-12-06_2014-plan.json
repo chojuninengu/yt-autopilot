@@ -1,0 +1,70 @@
+{
+  "picked_trend": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "why_viral": "It combines an unsettling creature (snakes) with a bizarre, almost comical physical superpower (cartwheeling) backed by brand-new slow-motion footage that challenges everything we think we know about animal locomotion.",
+  "core_idea": "Scientists captured rare, hilarious slow-motion footage of desert horned vipers executing perfect, high-speed cartwheels to escape danger, turning their entire bodies into rolling wheels.",
+  "video_title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
+  "script": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run. Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators. Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel. It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
+  "scenes": [
+    {
+      "narration": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run.",
+      "visual_keywords": [
+        "desert sand",
+        "viper snake"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a horned desert viper coiled on sun-drenched golden sand dunes under a bright, dramatic sky",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators.",
+      "visual_keywords": [
+        "snake rolling",
+        "slow motion nature"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 action shot of a desert viper mid-air twisting its body into a wheel shape while cartwheeling across sandy dunes",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel.",
+      "visual_keywords": [
+        "desert landscape",
+        "motion blur"
+      ],
+      "image_prompt": "Close-up vertical 9:16 shot of a desert snake's scales shimmering under intense sunlight as it loops into a circular rolling motion",
+      "motion": "shake",
+      "provider": "stock"
+    },
+    {
+      "narration": "It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
+      "visual_keywords": [
+        "golden hour desert",
+        "wildlife documentary"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a vast desert landscape at sunset, capturing the dramatic tracks left behind by a cartwheeling snake in the sand",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
+    "description": "New slow-motion footage reveals how desert horned vipers escape danger by performing high-speed cartwheels across the sand. Nature's most bizarre gymnastics!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Snakes",
+      "Wildlife",
+      "Nature",
+      "Science",
+      "Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Wait until you see how this snake escapes predators... 🐍🔄 #wildlife #nature #science #animals #didyouknow (Visuals generated with AI.)",
+    "hashtags": [
+      "wildlife",
+      "nature",
+      "science",
+      "animals",
+      "curiosity"
+    ]
+  }
+}

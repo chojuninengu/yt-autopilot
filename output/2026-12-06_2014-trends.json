@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "score": 586,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "score": 241,
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+    },
+    {
+      "source": "hackernews",
+      "title": "How fast can you break an elliptic curve?",
+      "score": 119,
+      "url": "https://ecdlp.live/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "score": 161,
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "score": 57,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "source": "hackernews",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "score": 448,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Randomly Started Caring About Coconut Water",
+      "score": 130,
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "score": 50,
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
+    },
+    {
+      "source": "hackernews",
+      "title": "How Hot Are Mitochondria?",
+      "score": 238,
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
+    },
+    {
+      "source": "hackernews",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "score": 15,
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "score": 39,
+      "url": "https://cactuscompute.com/blog/mirage"
+    },
+    {
+      "source": "hackernews",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "score": 1,
+      "url": "https://artie.com/careers"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "score": 379,
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    },
+    {
+      "source": "hackernews",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "score": 433,
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
+    },
+    {
+      "source": "hackernews",
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "score": 103,
+      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+    },
+    {
+      "source": "science_daily",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "butler vs unc",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "atletico madrid",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "keon coleman",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "illinois bowl game",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "zavion thomas",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "xavier restrepo",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "birmingham bowl",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cincinnati football",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "silo",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jack hiatt",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
