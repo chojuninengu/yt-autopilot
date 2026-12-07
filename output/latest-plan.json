@@ -1,66 +1,80 @@
 {
-  "picked_trend": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-  "why_viral": "It combines an unsettling creature (snakes) with a bizarre, almost comical physical superpower (cartwheeling) backed by brand-new slow-motion footage that challenges everything we think we know about animal locomotion.",
-  "core_idea": "Scientists captured rare, hilarious slow-motion footage of desert horned vipers executing perfect, high-speed cartwheels to escape danger, turning their entire bodies into rolling wheels.",
-  "video_title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
-  "script": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run. Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators. Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel. It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
+  "picked_trend": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+  "why_viral": "It combines maritime history, hidden puzzle-solving, and ancient engineering secrets into a real-life treasure hunt mystery that viewers love to decode.",
+  "core_idea": "Researchers have finally unlocked the baffling, intricate mechanism of a 400-year-old padlock salvaged from a legendary shipwreck, revealing brilliant medieval engineering.",
+  "video_title": "Unlocking a 400-Year-Old Shipwreck Mystery",
+  "script": "For four centuries, this intricate iron padlock sat at the bottom of the ocean, hiding a deadly secret. Salvaged from an ancient shipwreck, historians couldn't open it without destroying the mechanism. But now, high-tech scanning has finally cracked its code. Inside, it isn't just a simple latch. It is a fiendishly complex maze of hidden tumblers and secret rotating rings designed to instantly expose thieves. The ancient engineers built a security system that rivals modern locks, proving our ancestors were far more advanced than we ever imagined.",
   "scenes": [
     {
-      "narration": "If you saw a desert viper rolling toward you like a gymnast, you'd probably run.",
+      "narration": "For four centuries, this intricate iron padlock sat at the bottom of the ocean, hiding a deadly secret.",
       "visual_keywords": [
-        "desert sand",
-        "viper snake"
+        "rusted padlock",
+        "ocean floor",
+        "shipwreck debris"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a horned desert viper coiled on sun-drenched golden sand dunes under a bright, dramatic sky",
+      "image_prompt": "An extremely detailed macro shot of an ancient rusted iron padlock resting on a dark ocean floor covered in sand and coral, dramatic cinematic lighting piercing through deep blue water, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Newly captured slow-motion footage reveals these snakes can actually execute high-speed cartwheels to escape predators.",
+      "narration": "Salvaged from an ancient shipwreck, historians couldn't open it without destroying the mechanism.",
       "visual_keywords": [
-        "snake rolling",
-        "slow motion nature"
+        "historic artifact",
+        "laboratory",
+        "x-ray scan"
       ],
-      "image_prompt": "Cinematic vertical 9:16 action shot of a desert viper mid-air twisting its body into a wheel shape while cartwheeling across sandy dunes",
-      "motion": "pan_right"
+      "image_prompt": "A dimly lit high-tech conservation laboratory where scientists examine an old metallic artifact under a blue laser light scan, mysterious atmosphere, vertical 9:16",
+      "motion": "pan_left"
     },
     {
-      "narration": "Instead of slithering over burning hot sand, they loop their bodies and launch themselves sideways, transforming into a living wheel.",
+      "narration": "But now, high-tech scanning has finally cracked its code.",
       "visual_keywords": [
-        "desert landscape",
-        "motion blur"
+        "digital wireframe",
+        "lock mechanism",
+        "3d render"
       ],
-      "image_prompt": "Close-up vertical 9:16 shot of a desert snake's scales shimmering under intense sunlight as it loops into a circular rolling motion",
+      "image_prompt": "A glowing digital 3D holographic model of a complex medieval lock rotating in mid-air, revealing internal gears and hidden pins, neon blue light, vertical 9:16",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "Inside, it isn't just a simple latch. It is a fiendishly complex maze of hidden tumblers and secret rotating rings.",
+      "visual_keywords": [
+        "intricate gears",
+        "secret mechanism",
+        "ancient engineering"
+      ],
+      "image_prompt": "Close-up cutaway view of elaborate internal metal gears and interlocking puzzle pieces shifting inside an antique lock, dramatic golden highlights, vertical 9:16",
       "motion": "shake"
     },
     {
-      "narration": "It looks bizarre, but it doubles their speed and keeps their bellies off the scalding ground. Nature's gymnastics are wilder than you think.",
+      "narration": "The ancient engineers built a security system that rivals modern locks, proving our ancestors were far more advanced than we ever imagined.",
       "visual_keywords": [
-        "golden hour desert",
-        "wildlife documentary"
+        "ancient craftsmanship",
+        "historical mystery",
+        "brilliant design"
       ],
-      "image_prompt": "Cinematic vertical 9:16 wide shot of a vast desert landscape at sunset, capturing the dramatic tracks left behind by a cartwheeling snake in the sand",
-      "motion": "zoom_out"
+      "image_prompt": "An old craftsman's wooden workbench scattered with historic metallic tools and intricate mechanical parts bathed in warm sunlight from a side window, vertical 9:16",
+      "motion": "zoom_in"
     }
   ],
   "youtube": {
-    "title": "Why This Terrifying Desert Snake Can Suddenly Cartwheel",
-    "description": "New slow-motion footage reveals how desert horned vipers escape danger by performing high-speed cartwheels across the sand. Nature's most bizarre gymnastics!\n\nVisuals generated with AI.",
+    "title": "Cracking the Secret Code of a 400-Year-Old Shipwreck Lock",
+    "description": "For 400 years, this mysterious padlock from a sunken ship remained firmly shut. Using advanced technology, researchers finally uncovered the genius engineering hidden inside. Watch to see how our ancestors built unpickable locks centuries ago!\n\nVisuals generated with AI.",
     "hashtags": [
-      "Snakes",
-      "Wildlife",
-      "Nature",
-      "Science",
-      "Curiosity"
+      "#history",
+      "#mystery",
+      "#science",
+      "#archaeology",
+      "#engineering"
     ]
   },
   "tiktok": {
-    "caption": "Wait until you see how this snake escapes predators... 🐍🔄 #wildlife #nature #science #animals #didyouknow (Visuals generated with AI.)",
+    "caption": "They couldn't open this 400-year-old shipwreck lock for centuries... until now. 🤯🔐 #history #mystery #engineering #science #secrets (Visuals generated with AI.)",
     "hashtags": [
-      "wildlife",
-      "nature",
-      "science",
-      "animals",
-      "curiosity"
+      "#history",
+      "#mystery",
+      "#engineering",
+      "#science",
+      "#secrets"
     ]
   }
 }
