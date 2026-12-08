@@ -1,0 +1,70 @@
+{
+  "picked_trend": "Stretching diamonds unlocks a hidden quantum power",
+  "why_viral": "It sounds like a sci-fi superpower, but stretching one of the hardest materials on Earth actually unlocks bizarre quantum properties that could completely revolutionize future technology.",
+  "core_idea": "Scientists discovered that elastically stretching diamond crystals unleashes hidden quantum mechanical capabilities.",
+  "video_title": "Stretching Diamonds Unlocks Hidden Quantum Power",
+  "script": "What happens when you stretch the hardest substance on Earth to its absolute breaking point? Scientists just discovered that pulling diamond crystals apart unlocks a bizarre hidden quantum power. By bending diamond at the nanoscale, researchers can alter its electronic band structure. This breakthrough completely changes how diamonds interact with light and magnetic fields. It is a massive leap forward for quantum computing and ultra-secure communication.",
+  "scenes": [
+    {
+      "narration": "What happens when you stretch the hardest substance on Earth to its absolute breaking point?",
+      "visual_keywords": [
+        "diamond crystal",
+        "laboratory macro"
+      ],
+      "image_prompt": "A macro cinematic vertical shot of a flawless glowing diamond crystal under intense laboratory laser light, held by microscopic robotic nano-tweezers, dark moody background with soft blue bokeh, 9:16 aspect ratio, highly detailed photorealistic render, no text, no watermarks",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just discovered that pulling diamond crystals apart unlocks a bizarre hidden quantum power.",
+      "visual_keywords": [
+        "quantum lattice",
+        "glowing atoms"
+      ],
+      "image_prompt": "A close-up vertical 3D visualization of a carbon atomic lattice glowing with ethereal purple and gold quantum energy lines, stretching and warping under extreme tension, photorealistic scientific rendering, 9:16, no text, no watermarks",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "By bending diamond at the nanoscale, researchers can alter its electronic band structure.",
+      "visual_keywords": [
+        "nanoscale laser",
+        "high tech lab"
+      ],
+      "image_prompt": "A high-tech physics laboratory with glowing holographic displays showing atomic structures, ultra-precise laser beams striking a microscopic diamond specimen, sleek futuristic aesthetic, vertical 9:16, no text, no watermarks",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This breakthrough completely changes how diamonds interact with light and magnetic fields for quantum computing.",
+      "visual_keywords": [
+        "quantum computer",
+        "glowing energy"
+      ],
+      "image_prompt": "A futuristic quantum processor core emitting brilliant cyan and emerald light pulses through intricate microscopic circuitry, cinematic lighting, vertical 9:16, no text, no watermarks",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Stretching Diamonds Unlocks Hidden Quantum Power",
+    "description": "Scientists found that elastically stretching diamonds at the nanoscale unlocks bizarre quantum properties, paving the way for revolutionary quantum computing and communications.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#science",
+      "#quantum",
+      "#diamonds",
+      "#physics",
+      "#technology"
+    ]
+  },
+  "tiktok": {
+    "caption": "Bending the hardest material on Earth unlocks a secret quantum superpower! 💎✨ #science #quantum #physics #mindblown #tech (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#quantum",
+      "#physics",
+      "#mindblown",
+      "#tech"
+    ]
+  }
+}
