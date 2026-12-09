@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "score": 265,
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "score": 384,
+      "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "source": "hackernews",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "score": 191,
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+      "source": "hackernews",
+      "title": "Proofs for Free",
+      "score": 80,
+      "url": "https://elm-lang.org/news/proofs-for-free"
+    },
+    {
+      "source": "hackernews",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "score": 45,
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+    },
+    {
+      "source": "hackernews",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "score": 111,
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"
+    },
+    {
+      "source": "hackernews",
+      "title": "SwiftCrossUI",
+      "score": 107,
+      "url": "https://swiftcrossui.dev"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "score": 706,
+      "url": "https://github.com/google/anneal"
+    },
+    {
+      "source": "hackernews",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "score": 443,
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "score": 156,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Understanding the VP ≠ VNP Proof",
+      "score": 83,
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp"
+    },
+    {
+      "source": "hackernews",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "score": 79,
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nano Banana 3",
+      "score": 1274,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "score": 157,
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+      "source": "hackernews",
+      "title": "The 10 Levels of Shader Math",
+      "score": 315,
+      "url": "https://fragcoord.xyz/t/tf1bv2g5"
+    },
+    {
+      "source": "science_daily",
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "US government loosens block on wind power approvals",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "diomande",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "paramount+",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "real madrid",
+      "traffic": "50000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cesar chavez",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "yan diomandé",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "vix",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "real",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "champions league schedule",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mbappe",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "video privacy protection act",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

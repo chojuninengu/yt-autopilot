@@ -1,34 +1,34 @@
-# Saturn's Hidden Moon Just Made Finding Aliens Way Easier
+# The Brain Surgery That Made a Man See Cat Eyes on People
 
-**Trend:** Saturn’s icy moon may be making alien life easier to find
+**Trend:** Man starts seeing his cat’s eyes on human faces after brain surgery
 
-**Why it's viral:** It directly touches on the ultimate human question—are we alone?—while revealing a brand-new space breakthrough about icy moons that sounds like science fiction but is grounded in real astronomy.
+**Why it's viral:** It blends a deeply surreal, uncanny body-horror visual phenomenon with real neuroscience, triggering high curiosity and immediate shareability.
 
-**Core idea:** Saturn’s icy moon Enceladus is leaking materials into space in a way that might make detecting alien biosignatures far easier than we ever imagined.
+**Core idea:** A patient undergoing brain surgery experiences a bizarre visual side effect where human faces suddenly appear with cat eyes.
 
 ## Script
-Scientists just figured out a massive cheat code in the hunt for alien life, hiding right in Saturn's backyard. Enceladus, an icy moon wrapped in a global ocean, shoots massive geysers of water vapor and organic molecules straight into space. A recent breakthrough reveals that these plumes capture pristine samples from the subsurface ocean without us even needing to drill through miles of ice. It means the building blocks of extraterrestrial life could literally be floating out in the open, waiting for our spacecraft to catch them.
+Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing. Instead of normal human features, every person he looked at appeared with feline eyes. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.
 
 ## Scenes
-1. Scientists just figured out a massive cheat code in the hunt for alien life, hiding right in Saturn's backyard.  
-   _visuals: Saturn moon, space exploration_
-2. Enceladus, an icy moon wrapped in a global ocean, shoots massive geysers of water vapor and organic molecules straight into space.  
-   _visuals: ice geyser, alien ocean_
-3. A recent breakthrough reveals that these plumes capture pristine samples from the subsurface ocean without us even needing to drill through miles of ice.  
-   _visuals: subsurface ocean, space science_
-4. It means the building blocks of extraterrestrial life could literally be floating out in the open, waiting for our spacecraft to catch them.  
-   _visuals: spacecraft, cosmic dust_
+1. Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face.  
+   _visuals: hospital room, mysterious eyes_
+2. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing.  
+   _visuals: brain scan, neurology lab_
+3. Instead of normal human features, every person he looked at appeared with feline eyes.  
+   _visuals: surreal portrait, optical illusion_
+4. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.  
+   _visuals: cosmos mind, abstract perception_
 
 ## YouTube
-Saturn's Hidden Moon Just Made Finding Aliens Way Easier
+The Brain Surgery That Made a Man See Cat Eyes on People #shorts
 
-Discover the incredible new space breakthrough about Saturn's icy moon Enceladus, and how its massive space geysers could help us find alien life without even drilling through the ice.
+After undergoing brain surgery, a patient experienced one of the most bizarre neurological visual glitches ever recorded: every human face he looked at had cat eyes. Discover how our brain constructs reality.
 
 Visuals generated with AI.
 
-#Space #Aliens #Saturn #Science #Astronomy
+#science #neurology #mindblown #curiosity #shorts
 
 ## TikTok
-The ultimate alien cheat code is hiding in Saturn's backyard! 🪐❄️ #space #aliens #astronomy #science #enceladus (Visuals generated with AI.)
+Imagine waking up and seeing cat eyes on every human face. 🐱👀 #science #brain #curiosity #unexplained #medicalmysteries (Visuals generated with AI.)
 
-#space #aliens #astronomy #science #enceladus
+#science #brain #curiosity #unexplained #medicalmysteries

@@ -1,66 +1,66 @@
 {
-  "picked_trend": "Saturn’s icy moon may be making alien life easier to find",
-  "why_viral": "It directly touches on the ultimate human question—are we alone?—while revealing a brand-new space breakthrough about icy moons that sounds like science fiction but is grounded in real astronomy.",
-  "core_idea": "Saturn’s icy moon Enceladus is leaking materials into space in a way that might make detecting alien biosignatures far easier than we ever imagined.",
-  "video_title": "Saturn's Hidden Moon Just Made Finding Aliens Way Easier",
-  "script": "Scientists just figured out a massive cheat code in the hunt for alien life, hiding right in Saturn's backyard. Enceladus, an icy moon wrapped in a global ocean, shoots massive geysers of water vapor and organic molecules straight into space. A recent breakthrough reveals that these plumes capture pristine samples from the subsurface ocean without us even needing to drill through miles of ice. It means the building blocks of extraterrestrial life could literally be floating out in the open, waiting for our spacecraft to catch them.",
+  "picked_trend": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+  "why_viral": "It blends a deeply surreal, uncanny body-horror visual phenomenon with real neuroscience, triggering high curiosity and immediate shareability.",
+  "core_idea": "A patient undergoing brain surgery experiences a bizarre visual side effect where human faces suddenly appear with cat eyes.",
+  "video_title": "The Brain Surgery That Made a Man See Cat Eyes on People",
+  "script": "Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing. Instead of normal human features, every person he looked at appeared with feline eyes. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.",
   "scenes": [
     {
-      "narration": "Scientists just figured out a massive cheat code in the hunt for alien life, hiding right in Saturn's backyard.",
+      "narration": "Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face.",
       "visual_keywords": [
-        "Saturn moon",
-        "space exploration"
+        "hospital room",
+        "mysterious eyes"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of Saturn and its glowing icy rings in the dark expanse of space, with a bright distant moon shining in the foreground.",
+      "image_prompt": "Cinematic vertical 9:16 shot of a dimly lit hospital room, dramatic shadows, a blurred human silhouette with glowing cat eyes staring directly forward, eerie and mysterious atmosphere, highly detailed 3D render",
       "motion": "zoom_in"
     },
     {
-      "narration": "Enceladus, an icy moon wrapped in a global ocean, shoots massive geysers of water vapor and organic molecules straight into space.",
+      "narration": "This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing.",
       "visual_keywords": [
-        "ice geyser",
-        "alien ocean"
+        "brain scan",
+        "neurology lab"
       ],
-      "image_prompt": "Close-up vertical 9:16 shot of a massive alien ice moon erupting with towering glowing geysers of water vapor into the dark cosmos, lit by distant starlight.",
+      "image_prompt": "Vertical 9:16 close-up of glowing holographic brain scans and neural pathways floating in a dark high-tech laboratory, pulsing blue and violet light, clean modern aesthetic, photorealistic",
       "motion": "pan_left"
     },
     {
-      "narration": "A recent breakthrough reveals that these plumes capture pristine samples from the subsurface ocean without us even needing to drill through miles of ice.",
+      "narration": "Instead of normal human features, every person he looked at appeared with feline eyes.",
       "visual_keywords": [
-        "subsurface ocean",
-        "space science"
+        "surreal portrait",
+        "optical illusion"
       ],
-      "image_prompt": "Vertical 9:16 futuristic conceptual view looking down through a cracked sheet of glowing alien ice into a deep, vast, bioluminescent subsurface ocean.",
+      "image_prompt": "Vertical 9:16 abstract surreal portrait of a person standing in a foggy corridor, subtle glowing feline eyes blending into human features, dramatic cinematic lighting, photorealistic depth",
       "motion": "zoom_out"
     },
     {
-      "narration": "It means the building blocks of extraterrestrial life could literally be floating out in the open, waiting for our spacecraft to catch them.",
+      "narration": "Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.",
       "visual_keywords": [
-        "spacecraft",
-        "cosmic dust"
+        "cosmos mind",
+        "abstract perception"
       ],
-      "image_prompt": "Vertical 9:16 cinematic shot of a sleek modern robotic space probe flying smoothly past bright sparkling cosmic ice particles and vapor plumes.",
-      "motion": "shake"
+      "image_prompt": "Vertical 9:16 abstract conceptual art showing a human silhouette dissolving into glowing particles and optical patterns against a deep cosmic background, mind-bending visual effect, cinematic lighting",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "Saturn's Hidden Moon Just Made Finding Aliens Way Easier",
-    "description": "Discover the incredible new space breakthrough about Saturn's icy moon Enceladus, and how its massive space geysers could help us find alien life without even drilling through the ice.\n\nVisuals generated with AI.",
+    "title": "The Brain Surgery That Made a Man See Cat Eyes on People #shorts",
+    "description": "After undergoing brain surgery, a patient experienced one of the most bizarre neurological visual glitches ever recorded: every human face he looked at had cat eyes. Discover how our brain constructs reality.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Space",
-      "#Aliens",
-      "#Saturn",
-      "#Science",
-      "#Astronomy"
+      "science",
+      "neurology",
+      "mindblown",
+      "curiosity",
+      "shorts"
     ]
   },
   "tiktok": {
-    "caption": "The ultimate alien cheat code is hiding in Saturn's backyard! 🪐❄️ #space #aliens #astronomy #science #enceladus (Visuals generated with AI.)",
+    "caption": "Imagine waking up and seeing cat eyes on every human face. 🐱👀 #science #brain #curiosity #unexplained #medicalmysteries (Visuals generated with AI.)",
     "hashtags": [
-      "#space",
-      "#aliens",
-      "#astronomy",
-      "#science",
-      "#enceladus"
+      "science",
+      "brain",
+      "curiosity",
+      "unexplained",
+      "medicalmysteries"
     ]
   }
 }

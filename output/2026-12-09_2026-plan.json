@@ -1,0 +1,70 @@
+{
+  "picked_trend": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+  "why_viral": "It blends a deeply surreal, uncanny body-horror visual phenomenon with real neuroscience, triggering high curiosity and immediate shareability.",
+  "core_idea": "A patient undergoing brain surgery experiences a bizarre visual side effect where human faces suddenly appear with cat eyes.",
+  "video_title": "The Brain Surgery That Made a Man See Cat Eyes on People",
+  "script": "Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing. Instead of normal human features, every person he looked at appeared with feline eyes. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.",
+  "scenes": [
+    {
+      "narration": "Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face.",
+      "visual_keywords": [
+        "hospital room",
+        "mysterious eyes"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dimly lit hospital room, dramatic shadows, a blurred human silhouette with glowing cat eyes staring directly forward, eerie and mysterious atmosphere, highly detailed 3D render",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing.",
+      "visual_keywords": [
+        "brain scan",
+        "neurology lab"
+      ],
+      "image_prompt": "Vertical 9:16 close-up of glowing holographic brain scans and neural pathways floating in a dark high-tech laboratory, pulsing blue and violet light, clean modern aesthetic, photorealistic",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of normal human features, every person he looked at appeared with feline eyes.",
+      "visual_keywords": [
+        "surreal portrait",
+        "optical illusion"
+      ],
+      "image_prompt": "Vertical 9:16 abstract surreal portrait of a person standing in a foggy corridor, subtle glowing feline eyes blending into human features, dramatic cinematic lighting, photorealistic depth",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.",
+      "visual_keywords": [
+        "cosmos mind",
+        "abstract perception"
+      ],
+      "image_prompt": "Vertical 9:16 abstract conceptual art showing a human silhouette dissolving into glowing particles and optical patterns against a deep cosmic background, mind-bending visual effect, cinematic lighting",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Brain Surgery That Made a Man See Cat Eyes on People #shorts",
+    "description": "After undergoing brain surgery, a patient experienced one of the most bizarre neurological visual glitches ever recorded: every human face he looked at had cat eyes. Discover how our brain constructs reality.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "neurology",
+      "mindblown",
+      "curiosity",
+      "shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "Imagine waking up and seeing cat eyes on every human face. 🐱👀 #science #brain #curiosity #unexplained #medicalmysteries (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "brain",
+      "curiosity",
+      "unexplained",
+      "medicalmysteries"
+    ]
+  }
+}
