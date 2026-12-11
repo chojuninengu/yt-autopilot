@@ -1,0 +1,73 @@
+{
+  "picked_trend": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+  "why_viral": "It taps into the eternal human fascination with the deep ocean and the bizarre, alien ecosystems that thrive in complete darkness where no one expects life or activity to exist.",
+  "core_idea": "An autonomous submarine exploring Earth's deepest trench stumbled upon an active, record-breaking underwater volcano teeming with unseen geothermal phenomena.",
+  "video_title": "Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench",
+  "script": "Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon. Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists. Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records. Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature. We are only just beginning to uncover the secrets hidden beneath miles of crushing water.",
+  "scenes": [
+    {
+      "narration": "Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon.",
+      "visual_keywords": [
+        "deep ocean",
+        "dark water",
+        "submarine"
+      ],
+      "image_prompt": "A high-tech robotic submarine descending into the pitch-black, crushing depths of an ocean trench, illuminated by powerful searchlights revealing swirling particulate matter and vast rocky cliffs, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists.",
+      "visual_keywords": [
+        "robot submarine",
+        "ocean trench",
+        "scientific discovery"
+      ],
+      "image_prompt": "Close-up of a sophisticated robotic arm with glowing sensors probing the dark abyssal floor of the ocean, surrounded by jagged volcanic rock formations, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records.",
+      "visual_keywords": [
+        "underwater volcano",
+        "hydrothermal vent",
+        "deep sea"
+      ],
+      "image_prompt": "A massive, towering underwater volcano erupting with glowing molten magma and billowing clouds of shimmering thermal minerals in the pitch-black deep sea, vertical 9:16",
+      "motion": "shake",
+      "provider": "stock"
+    },
+    {
+      "narration": "Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature.",
+      "visual_keywords": [
+        "glowing minerals",
+        "alien environment",
+        "deep sea life"
+      ],
+      "image_prompt": "Bizarre, translucent deep-sea creatures swimming gracefully near superheated hydrothermal vents glowing with an intense orange and blue hue against the dark abyss, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench",
+    "description": "An autonomous robot submarine exploring the darkest depths of the ocean discovered a massive, record-breaking underwater volcano. Dive into the abyss to see what scientists found.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#ocean",
+      "#science",
+      "#deepsea",
+      "#discovery"
+    ]
+  },
+  "tiktok": {
+    "caption": "A robot sub just found something incredible at the bottom of the ocean 🌊🌋 (Visuals generated with AI.)",
+    "hashtags": [
+      "#deepsea",
+      "#ocean",
+      "#science",
+      "#volcano",
+      "#curiosity"
+    ]
+  }
+}

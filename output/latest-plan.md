@@ -1,34 +1,34 @@
-# The Brain Surgery That Made a Man See Cat Eyes on People
+# Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench
 
-**Trend:** Man starts seeing his cat’s eyes on human faces after brain surgery
+**Trend:** Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench
 
-**Why it's viral:** It blends a deeply surreal, uncanny body-horror visual phenomenon with real neuroscience, triggering high curiosity and immediate shareability.
+**Why it's viral:** It taps into the eternal human fascination with the deep ocean and the bizarre, alien ecosystems that thrive in complete darkness where no one expects life or activity to exist.
 
-**Core idea:** A patient undergoing brain surgery experiences a bizarre visual side effect where human faces suddenly appear with cat eyes.
+**Core idea:** An autonomous submarine exploring Earth's deepest trench stumbled upon an active, record-breaking underwater volcano teeming with unseen geothermal phenomena.
 
 ## Script
-Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing. Instead of normal human features, every person he looked at appeared with feline eyes. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.
+Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon. Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists. Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records. Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature. We are only just beginning to uncover the secrets hidden beneath miles of crushing water.
 
 ## Scenes
-1. Imagine waking up from brain surgery and looking at your doctor, only to see glowing cat eyes staring back at you from a human face.  
-   _visuals: hospital room, mysterious eyes_
-2. This isn't science fiction. Doctors documented a bizarre neurological case where a patient's brain surgery scrambled his visual processing.  
-   _visuals: brain scan, neurology lab_
-3. Instead of normal human features, every person he looked at appeared with feline eyes.  
-   _visuals: surreal portrait, optical illusion_
-4. Scientists say the rare phenomenon reveals how fragile our perception of reality really is, proving our brains are just guessing what we see every single second.  
-   _visuals: cosmos mind, abstract perception_
+1. Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon.  
+   _visuals: deep ocean, dark water, submarine_
+2. Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists.  
+   _visuals: robot submarine, ocean trench, scientific discovery_
+3. Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records.  
+   _visuals: underwater volcano, hydrothermal vent, deep sea_
+4. Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature.  
+   _visuals: glowing minerals, alien environment, deep sea life_
 
 ## YouTube
-The Brain Surgery That Made a Man See Cat Eyes on People #shorts
+Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench
 
-After undergoing brain surgery, a patient experienced one of the most bizarre neurological visual glitches ever recorded: every human face he looked at had cat eyes. Discover how our brain constructs reality.
+An autonomous robot submarine exploring the darkest depths of the ocean discovered a massive, record-breaking underwater volcano. Dive into the abyss to see what scientists found.
 
 Visuals generated with AI.
 
-#science #neurology #mindblown #curiosity #shorts
+#ocean #science #deepsea #discovery
 
 ## TikTok
-Imagine waking up and seeing cat eyes on every human face. 🐱👀 #science #brain #curiosity #unexplained #medicalmysteries (Visuals generated with AI.)
+A robot sub just found something incredible at the bottom of the ocean 🌊🌋 (Visuals generated with AI.)
 
-#science #brain #curiosity #unexplained #medicalmysteries
+#deepsea #ocean #science #volcano #curiosity
