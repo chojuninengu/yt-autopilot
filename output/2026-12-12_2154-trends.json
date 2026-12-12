@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "The abc conjecture [pdf]",
+      "score": 379,
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "source": "hackernews",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "score": 199,
+      "url": "https://github.com/McFredward/TableTop-Beamer"
+    },
+    {
+      "source": "hackernews",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "score": 199,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+      "source": "hackernews",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "score": 12,
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "score": 8,
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "source": "hackernews",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "score": 65,
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Brain Tumor Patient's Journey",
+      "score": 30,
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I found re-used images in Alzheimer's papers",
+      "score": 6,
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "score": 96,
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Sony's Camera BootROM Backdoor",
+      "score": 18,
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 660,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are your favorite niche books?",
+      "score": 128,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "score": 46,
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Deconstructing Creativity [pdf]",
+      "score": 11,
+      "url": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "score": 25,
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "seton hall basketball",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "louisville vs kentucky",
+      "traffic": "20000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "northwestern vs michigan",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "rosario central - river plate",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "central vs river",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "unlv basketball",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "darwin blanch",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "new giving pledge signatories study",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bucks vs grizzlies",
+      "traffic": "20000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "montana tech football",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

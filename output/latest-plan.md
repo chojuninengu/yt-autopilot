@@ -1,34 +1,34 @@
-# The First Planet That Completely Vanished
+# What Whale Sharks Do In Complete Darkness Will Terrify You
 
-**Trend:** Astronomers discover the first known “disappearing planet”
+**Trend:** Shark-mounted cameras reveal the secret lives of the world’s largest fish
 
-**Why it's viral:** The idea of an entire massive world vanishing completely from the night sky is mind-bending, sparking instant sci-fi wonder and deep-space curiosity.
+**Why it's viral:** It reveals a hidden, previously unseeable alien world using state-of-the-art animal perspective, tapping into primal fascination with giant ocean predators.
 
-**Core idea:** Scientists have found a planet that was clearly observed orbiting its star, only for it to completely disappear and vanish from all detection, leaving behind a cosmic mystery.
+**Core idea:** Attaching specialized cameras to whale sharks reveals their secret deep-diving behaviors and hidden social interactions.
 
 ## Script
-Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace. Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star. But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing. Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?
+Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal. For decades, these gentle giants were thought to just peacefully cruise near the surface. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.
 
 ## Scenes
-1. Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace.  
-   _visuals: deep space, starry night, vanishing planet_
-2. Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star.  
-   _visuals: astronomy, telescope, star orbit_
-3. But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing.  
-   _visuals: empty space, cosmic mystery, missing world_
-4. Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?  
-   _visuals: rogue planet, universe secrets, galaxy mystery_
+1. Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal.  
+   _visuals: whale shark, ocean, underwater camera_
+2. For decades, these gentle giants were thought to just peacefully cruise near the surface.  
+   _visuals: ocean surface, sunlight, swimming fish_
+3. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined.  
+   _visuals: deep sea, pitch black, bioluminescence_
+4. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.  
+   _visuals: ocean night, giant shark, mystery_
 
 ## YouTube
-The First Planet That Completely Vanished
+What Whale Sharks Do In Complete Darkness Will Terrify You
 
-Astronomers have discovered the first known 'disappearing planet' in the universe. Where did it go? Watch to find out the mind-bending mystery of space!
+Scientists put cameras on whale sharks and discovered a secret, hidden world in the pitch-black deep ocean. Watch the incredible footage!
 
 Visuals generated with AI.
 
-#space #astronomy #science #universe #curiosity
+#Sharks #Ocean #Science #Nature #AnimalBehavior
 
 ## TikTok
-An entire planet just vanished into thin air... 🌌🔭 #space #astronomy #science #mystery #universe (Visuals generated with AI.)
+We finally know what whale sharks do in the dark ocean depths 🌊🦈 #science #ocean #sharks #nature #mindblown (Visuals generated with AI.)
 
-#space #astronomy #science #mystery #universe
+#sharks #ocean #science #nature #deepsea

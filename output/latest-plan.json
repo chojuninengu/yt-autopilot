@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Astronomers discover the first known “disappearing planet”",
-  "why_viral": "The idea of an entire massive world vanishing completely from the night sky is mind-bending, sparking instant sci-fi wonder and deep-space curiosity.",
-  "core_idea": "Scientists have found a planet that was clearly observed orbiting its star, only for it to completely disappear and vanish from all detection, leaving behind a cosmic mystery.",
-  "video_title": "The First Planet That Completely Vanished",
-  "script": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace. Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star. But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing. Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
+  "picked_trend": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+  "why_viral": "It reveals a hidden, previously unseeable alien world using state-of-the-art animal perspective, tapping into primal fascination with giant ocean predators.",
+  "core_idea": "Attaching specialized cameras to whale sharks reveals their secret deep-diving behaviors and hidden social interactions.",
+  "video_title": "What Whale Sharks Do In Complete Darkness Will Terrify You",
+  "script": "Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal. For decades, these gentle giants were thought to just peacefully cruise near the surface. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.",
   "scenes": [
     {
-      "narration": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace.",
+      "narration": "Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal.",
       "visual_keywords": [
-        "deep space",
-        "starry night",
-        "vanishing planet"
+        "whale shark",
+        "ocean",
+        "underwater camera"
       ],
-      "image_prompt": "A massive glowing alien planet floating in a vast starfield of deep space, cinematic studio lighting, photorealistic 3D render, vertical 9:16",
+      "image_prompt": "A massive whale shark swimming gracefully through crystal clear blue ocean water, a sleek high-tech tracking camera mounted securely on its dorsal fin, cinematic lighting, photorealistic 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star.",
+      "narration": "For decades, these gentle giants were thought to just peacefully cruise near the surface.",
       "visual_keywords": [
-        "astronomy",
-        "telescope",
-        "star orbit"
+        "ocean surface",
+        "sunlight",
+        "swimming fish"
       ],
-      "image_prompt": "A brilliant distant star system with an exoplanet orbiting in a glowing cosmic dust ring, hyper-detailed 3D cinematic render, vertical 9:16",
-      "motion": "pan_right"
+      "image_prompt": "A breathtaking view from beneath the ocean surface looking up towards bright tropical sunlight filtering through shimmering water waves, with a distant whale shark silhouette, 9:16 vertical",
+      "motion": "pan_left"
     },
     {
-      "narration": "But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing.",
+      "narration": "But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined.",
       "visual_keywords": [
-        "empty space",
-        "cosmic mystery",
-        "missing world"
+        "deep sea",
+        "pitch black",
+        "bioluminescence"
       ],
-      "image_prompt": "An empty orbit around a blazing lone star where a planet used to be, deep dark void of space, cinematic 3D render, vertical 9:16",
+      "image_prompt": "A terrifyingly dark deep-sea abyss where a massive whale shark descends into the freezing blackness, illuminated only by eerie faint blue bioluminescent plankton, 9:16 vertical",
       "motion": "zoom_out"
     },
     {
-      "narration": "Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
+      "narration": "It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.",
       "visual_keywords": [
-        "rogue planet",
-        "universe secrets",
-        "galaxy mystery"
+        "ocean night",
+        "giant shark",
+        "mystery"
       ],
-      "image_prompt": "A mysterious swirling dark nebula in deep space hiding secrets of the universe, epic cinematic lighting, vertical 9:16",
-      "motion": "pan_left"
+      "image_prompt": "A close-up cinematic portrait of a massive whale shark's detailed spotted skin pattern gliding through dark mysterious midnight ocean waters, 9:16 vertical",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The First Planet That Completely Vanished",
-    "description": "Astronomers have discovered the first known 'disappearing planet' in the universe. Where did it go? Watch to find out the mind-bending mystery of space!\n\nVisuals generated with AI.",
+    "title": "What Whale Sharks Do In Complete Darkness Will Terrify You",
+    "description": "Scientists put cameras on whale sharks and discovered a secret, hidden world in the pitch-black deep ocean. Watch the incredible footage!\n\nVisuals generated with AI.",
     "hashtags": [
-      "space",
-      "astronomy",
-      "science",
-      "universe",
-      "curiosity"
+      "Sharks",
+      "Ocean",
+      "Science",
+      "Nature",
+      "AnimalBehavior"
     ]
   },
   "tiktok": {
-    "caption": "An entire planet just vanished into thin air... 🌌🔭 #space #astronomy #science #mystery #universe (Visuals generated with AI.)",
+    "caption": "We finally know what whale sharks do in the dark ocean depths 🌊🦈 #science #ocean #sharks #nature #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "space",
-      "astronomy",
+      "sharks",
+      "ocean",
       "science",
-      "mystery",
-      "universe"
+      "nature",
+      "deepsea"
     ]
   }
 }

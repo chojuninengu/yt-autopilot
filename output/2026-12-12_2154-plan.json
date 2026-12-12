@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+  "why_viral": "It reveals a hidden, previously unseeable alien world using state-of-the-art animal perspective, tapping into primal fascination with giant ocean predators.",
+  "core_idea": "Attaching specialized cameras to whale sharks reveals their secret deep-diving behaviors and hidden social interactions.",
+  "video_title": "What Whale Sharks Do In Complete Darkness Will Terrify You",
+  "script": "Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal. For decades, these gentle giants were thought to just peacefully cruise near the surface. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.",
+  "scenes": [
+    {
+      "narration": "Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal.",
+      "visual_keywords": [
+        "whale shark",
+        "ocean",
+        "underwater camera"
+      ],
+      "image_prompt": "A massive whale shark swimming gracefully through crystal clear blue ocean water, a sleek high-tech tracking camera mounted securely on its dorsal fin, cinematic lighting, photorealistic 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "For decades, these gentle giants were thought to just peacefully cruise near the surface.",
+      "visual_keywords": [
+        "ocean surface",
+        "sunlight",
+        "swimming fish"
+      ],
+      "image_prompt": "A breathtaking view from beneath the ocean surface looking up towards bright tropical sunlight filtering through shimmering water waves, with a distant whale shark silhouette, 9:16 vertical",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined.",
+      "visual_keywords": [
+        "deep sea",
+        "pitch black",
+        "bioluminescence"
+      ],
+      "image_prompt": "A terrifyingly dark deep-sea abyss where a massive whale shark descends into the freezing blackness, illuminated only by eerie faint blue bioluminescent plankton, 9:16 vertical",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.",
+      "visual_keywords": [
+        "ocean night",
+        "giant shark",
+        "mystery"
+      ],
+      "image_prompt": "A close-up cinematic portrait of a massive whale shark's detailed spotted skin pattern gliding through dark mysterious midnight ocean waters, 9:16 vertical",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "What Whale Sharks Do In Complete Darkness Will Terrify You",
+    "description": "Scientists put cameras on whale sharks and discovered a secret, hidden world in the pitch-black deep ocean. Watch the incredible footage!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Sharks",
+      "Ocean",
+      "Science",
+      "Nature",
+      "AnimalBehavior"
+    ]
+  },
+  "tiktok": {
+    "caption": "We finally know what whale sharks do in the dark ocean depths 🌊🦈 #science #ocean #sharks #nature #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "sharks",
+      "ocean",
+      "science",
+      "nature",
+      "deepsea"
+    ]
+  }
+}
