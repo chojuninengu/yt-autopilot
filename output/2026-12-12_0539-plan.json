@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Astronomers discover the first known “disappearing planet”",
+  "why_viral": "The idea of an entire massive world vanishing completely from the night sky is mind-bending, sparking instant sci-fi wonder and deep-space curiosity.",
+  "core_idea": "Scientists have found a planet that was clearly observed orbiting its star, only for it to completely disappear and vanish from all detection, leaving behind a cosmic mystery.",
+  "video_title": "The First Planet That Completely Vanished",
+  "script": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace. Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star. But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing. Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
+  "scenes": [
+    {
+      "narration": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace.",
+      "visual_keywords": [
+        "deep space",
+        "starry night",
+        "vanishing planet"
+      ],
+      "image_prompt": "A massive glowing alien planet floating in a vast starfield of deep space, cinematic studio lighting, photorealistic 3D render, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star.",
+      "visual_keywords": [
+        "astronomy",
+        "telescope",
+        "star orbit"
+      ],
+      "image_prompt": "A brilliant distant star system with an exoplanet orbiting in a glowing cosmic dust ring, hyper-detailed 3D cinematic render, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing.",
+      "visual_keywords": [
+        "empty space",
+        "cosmic mystery",
+        "missing world"
+      ],
+      "image_prompt": "An empty orbit around a blazing lone star where a planet used to be, deep dark void of space, cinematic 3D render, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
+      "visual_keywords": [
+        "rogue planet",
+        "universe secrets",
+        "galaxy mystery"
+      ],
+      "image_prompt": "A mysterious swirling dark nebula in deep space hiding secrets of the universe, epic cinematic lighting, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The First Planet That Completely Vanished",
+    "description": "Astronomers have discovered the first known 'disappearing planet' in the universe. Where did it go? Watch to find out the mind-bending mystery of space!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "space",
+      "astronomy",
+      "science",
+      "universe",
+      "curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "An entire planet just vanished into thin air... 🌌🔭 #space #astronomy #science #mystery #universe (Visuals generated with AI.)",
+    "hashtags": [
+      "space",
+      "astronomy",
+      "science",
+      "mystery",
+      "universe"
+    ]
+  }
+}

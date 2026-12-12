@@ -1,69 +1,70 @@
 {
-  "picked_trend": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-  "why_viral": "It taps into the eternal human fascination with the deep ocean and the bizarre, alien ecosystems that thrive in complete darkness where no one expects life or activity to exist.",
-  "core_idea": "An autonomous submarine exploring Earth's deepest trench stumbled upon an active, record-breaking underwater volcano teeming with unseen geothermal phenomena.",
-  "video_title": "Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench",
-  "script": "Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon. Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists. Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records. Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature. We are only just beginning to uncover the secrets hidden beneath miles of crushing water.",
+  "picked_trend": "Astronomers discover the first known “disappearing planet”",
+  "why_viral": "The idea of an entire massive world vanishing completely from the night sky is mind-bending, sparking instant sci-fi wonder and deep-space curiosity.",
+  "core_idea": "Scientists have found a planet that was clearly observed orbiting its star, only for it to completely disappear and vanish from all detection, leaving behind a cosmic mystery.",
+  "video_title": "The First Planet That Completely Vanished",
+  "script": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace. Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star. But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing. Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
   "scenes": [
     {
-      "narration": "Deep at the bottom of the ocean, where sunlight never reaches, lies a terrifying world we know less about than the surface of the moon.",
+      "narration": "Imagine looking right at a massive planet in deep space, and then, it just vanishes without a trace.",
       "visual_keywords": [
-        "deep ocean",
-        "dark water",
-        "submarine"
+        "deep space",
+        "starry night",
+        "vanishing planet"
       ],
-      "image_prompt": "A high-tech robotic submarine descending into the pitch-black, crushing depths of an ocean trench, illuminated by powerful searchlights revealing swirling particulate matter and vast rocky cliffs, vertical 9:16",
+      "image_prompt": "A massive glowing alien planet floating in a vast starfield of deep space, cinematic studio lighting, photorealistic 3D render, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Recently, an advanced robotic submarine plunged into Earth's deepest trench on a daring mission. What it found completely shocked scientists.",
+      "narration": "Astronomers have officially discovered the first known disappearing planet. For years, telescopes tracked this alien world orbiting its distant star.",
       "visual_keywords": [
-        "robot submarine",
-        "ocean trench",
-        "scientific discovery"
+        "astronomy",
+        "telescope",
+        "star orbit"
       ],
-      "image_prompt": "Close-up of a sophisticated robotic arm with glowing sensors probing the dark abyssal floor of the ocean, surrounded by jagged volcanic rock formations, vertical 9:16",
-      "motion": "pan_left"
+      "image_prompt": "A brilliant distant star system with an exoplanet orbiting in a glowing cosmic dust ring, hyper-detailed 3D cinematic render, vertical 9:16",
+      "motion": "pan_right"
     },
     {
-      "narration": "Instead of a dead, silent wasteland, it discovered a massive, active underwater volcano breaking depth records.",
+      "narration": "But during follow-up observations, the planet was completely gone. No debris, no dimming shadow, nothing.",
       "visual_keywords": [
-        "underwater volcano",
-        "hydrothermal vent",
-        "deep sea"
+        "empty space",
+        "cosmic mystery",
+        "missing world"
       ],
-      "image_prompt": "A massive, towering underwater volcano erupting with glowing molten magma and billowing clouds of shimmering thermal minerals in the pitch-black deep sea, vertical 9:16",
-      "motion": "shake"
-    },
-    {
-      "narration": "Blasting superheated minerals into pitch-black water, this hidden forge creates an alien environment where bizarre lifeforms defy the laws of nature.",
-      "visual_keywords": [
-        "glowing minerals",
-        "alien environment",
-        "deep sea life"
-      ],
-      "image_prompt": "Bizarre, translucent deep-sea creatures swimming gracefully near superheated hydrothermal vents glowing with an intense orange and blue hue against the dark abyss, vertical 9:16",
+      "image_prompt": "An empty orbit around a blazing lone star where a planet used to be, deep dark void of space, cinematic 3D render, vertical 9:16",
       "motion": "zoom_out"
+    },
+    {
+      "narration": "Scientists are scrambling for answers. Could a rogue force ripped it away into deep space, or are we witnessing a totally unknown cosmic phenomenon?",
+      "visual_keywords": [
+        "rogue planet",
+        "universe secrets",
+        "galaxy mystery"
+      ],
+      "image_prompt": "A mysterious swirling dark nebula in deep space hiding secrets of the universe, epic cinematic lighting, vertical 9:16",
+      "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "Robot Submarine Discovers Record-Breaking Volcano in Earth's Deepest Trench",
-    "description": "An autonomous robot submarine exploring the darkest depths of the ocean discovered a massive, record-breaking underwater volcano. Dive into the abyss to see what scientists found.\n\nVisuals generated with AI.",
+    "title": "The First Planet That Completely Vanished",
+    "description": "Astronomers have discovered the first known 'disappearing planet' in the universe. Where did it go? Watch to find out the mind-bending mystery of space!\n\nVisuals generated with AI.",
     "hashtags": [
-      "#ocean",
-      "#science",
-      "#deepsea",
-      "#discovery"
+      "space",
+      "astronomy",
+      "science",
+      "universe",
+      "curiosity"
     ]
   },
   "tiktok": {
-    "caption": "A robot sub just found something incredible at the bottom of the ocean 🌊🌋 (Visuals generated with AI.)",
+    "caption": "An entire planet just vanished into thin air... 🌌🔭 #space #astronomy #science #mystery #universe (Visuals generated with AI.)",
     "hashtags": [
-      "#deepsea",
-      "#ocean",
-      "#science",
-      "#volcano",
-      "#curiosity"
+      "space",
+      "astronomy",
+      "science",
+      "mystery",
+      "universe"
     ]
   }
 }

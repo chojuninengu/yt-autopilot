@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "GPT-6.3 Astra",
+      "score": 1284,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cosmopolitan v5.0",
+      "score": 208,
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+    },
+    {
+      "source": "hackernews",
+      "title": "Portable Markdown – A PDF Alternative",
+      "score": 299,
+      "url": "https://portablemarkdown.com"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I built a retro game console for my kids",
+      "score": 176,
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "score": 225,
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+    },
+    {
+      "source": "hackernews",
+      "title": "How Diplomats See the World",
+      "score": 101,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+    },
+    {
+      "source": "hackernews",
+      "title": "Jank is being renamed to ClojureNative",
+      "score": 338,
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+    },
+    {
+      "source": "hackernews",
+      "title": "A kind thing more people should do",
+      "score": 151,
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/"
+    },
+    {
+      "source": "hackernews",
+      "title": "TensorFlow Enters Maintenance Mode",
+      "score": 60,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "score": 33,
+      "url": "https://eraofai.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "score": 344,
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "source": "hackernews",
+      "title": "Crush v1.0",
+      "score": 205,
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Statement from Cryptography Researchers",
+      "score": 397,
+      "url": "https://cryptography-letter.ai"
+    },
+    {
+      "source": "hackernews",
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "score": 153,
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back"
+    },
+    {
+      "source": "hackernews",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "score": 193,
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "you deserve each other",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "guardians of the galaxy",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "timothee chalamet",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "serbia",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "arrest",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "temporary protected status",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "howe oklahoma police resign",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "la granja vip",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "serra high school football",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "damian pinas",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
