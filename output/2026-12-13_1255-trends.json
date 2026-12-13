@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are you optimistic about?",
+      "score": 240,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Memory safe C and C++, checked at compile time",
+      "score": 215,
+      "url": "https://safe-c-project.github.io/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Disappearing White Christmas",
+      "score": 42,
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I found re-used images in Alzheimer's papers",
+      "score": 578,
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The extended Riemann hypothesis",
+      "score": 400,
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "score": 18,
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+    },
+    {
+      "source": "hackernews",
+      "title": "The CertiRocq Verified Compiler",
+      "score": 28,
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The abc conjecture [pdf]",
+      "score": 577,
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "source": "hackernews",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "score": 121,
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cat Petting Simulator",
+      "score": 346,
+      "url": "https://pet-the-cat.pages.dev/"
+    },
+    {
+      "source": "hackernews",
+      "title": "RScode: A VSCode Clone in Rust",
+      "score": 92,
+      "url": "https://github.com/rokartur/rscode"
+    },
+    {
+      "source": "hackernews",
+      "title": "Installing PWA just became way easier",
+      "score": 223,
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "score": 9,
+      "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans"
+    },
+    {
+      "source": "hackernews",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "score": 101,
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "score": 20,
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+    },
+    {
+      "source": "science_daily",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Creatine may help build muscle and strength even without exercise",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "What we know about the deadly Serbia factory blast",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "lions linebacker jack campbell news",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "kaliningrad tensions russia europe",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "g20 summit 2026",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ishan kishan",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "charlotte weather",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "atlético madrid - valencia c. f.",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "lee majors",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "the morning show",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "canyon national park",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "julian sayin",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

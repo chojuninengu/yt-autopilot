@@ -1,34 +1,34 @@
-# What Whale Sharks Do In Complete Darkness Will Terrify You
+# Jurassic Puke Reveals Ancient Ocean Secrets
 
-**Trend:** Shark-mounted cameras reveal the secret lives of the world’s largest fish
+**Trend:** Fossilized vomit reveals the secret lives of Jurassic sea monsters
 
-**Why it's viral:** It reveals a hidden, previously unseeable alien world using state-of-the-art animal perspective, tapping into primal fascination with giant ocean predators.
+**Why it's viral:** It combines Jurassic sea monsters, gross-out paleontology fascination, and the incredible science of decoding ancient ecosystems from preserved stomach contents.
 
-**Core idea:** Attaching specialized cameras to whale sharks reveals their secret deep-diving behaviors and hidden social interactions.
+**Core idea:** Scientists analyzing fossilized prehistoric puke have unlocked the hidden dietary secrets and daily lives of massive Jurassic marine predators.
 
 ## Script
-Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal. For decades, these gentle giants were thought to just peacefully cruise near the surface. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.
+Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map. Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters. Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away completely. It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.
 
 ## Scenes
-1. Scientists just strapped high-tech cameras to the backs of giant whale sharks, and what they filmed in the deep ocean is completely surreal.  
-   _visuals: whale shark, ocean, underwater camera_
-2. For decades, these gentle giants were thought to just peacefully cruise near the surface.  
-   _visuals: ocean surface, sunlight, swimming fish_
-3. But the new footage proves they routinely plunge into pitch-black depths, hunting mysterious prey in ways we never imagined.  
-   _visuals: deep sea, pitch black, bioluminescence_
-4. It turns out the biggest fish in the sea are hiding a wild nocturnal lifestyle.  
-   _visuals: ocean night, giant shark, mystery_
+1. Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map.  
+   _visuals: prehistoric fossil, ancient rock, paleontology lab_
+2. Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters.  
+   _visuals: jurassic ocean, marine reptile, underwater predator_
+3. Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away.  
+   _visuals: microscopic fossils, ancient shells, scientific discovery_
+4. It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.  
+   _visuals: ancient ecosystem, deep sea, prehistoric ocean_
 
 ## YouTube
-What Whale Sharks Do In Complete Darkness Will Terrify You
+How Fossilized Prehistoric Puke Explains Jurassic Sea Monsters
 
-Scientists put cameras on whale sharks and discovered a secret, hidden world in the pitch-black deep ocean. Watch the incredible footage!
+Scientists are unlocking the secrets of colossal Jurassic predators by analyzing fossilized prehistoric vomit. Discover how ancient stomach contents reveal hidden ecosystems!
 
 Visuals generated with AI.
 
-#Sharks #Ocean #Science #Nature #AnimalBehavior
+#science #dinosaurs #paleontology #ocean #history
 
 ## TikTok
-We finally know what whale sharks do in the dark ocean depths 🌊🦈 #science #ocean #sharks #nature #mindblown (Visuals generated with AI.)
+Scientists are studying 150-million-year-old fossilized puke to reveal secrets of Jurassic sea monsters! 🦖🌊 #science #paleontology #dinosaurs #history #ocean (Visuals generated with AI.)
 
-#sharks #ocean #science #nature #deepsea
+#science #paleontology #dinosaurs #ocean #fossil

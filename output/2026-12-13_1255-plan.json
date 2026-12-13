@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "why_viral": "It combines Jurassic sea monsters, gross-out paleontology fascination, and the incredible science of decoding ancient ecosystems from preserved stomach contents.",
+  "core_idea": "Scientists analyzing fossilized prehistoric puke have unlocked the hidden dietary secrets and daily lives of massive Jurassic marine predators.",
+  "video_title": "Jurassic Puke Reveals Ancient Ocean Secrets",
+  "script": "Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map. Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters. Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away completely. It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.",
+  "scenes": [
+    {
+      "narration": "Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map.",
+      "visual_keywords": [
+        "prehistoric fossil",
+        "ancient rock",
+        "paleontology lab"
+      ],
+      "image_prompt": "A close-up vertical 9:16 shot of a strange fossilized rock formation resting on a dark laboratory table, dramatic side lighting highlighting its unusual textured surface, highly detailed, cinematic style, 3d render, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters.",
+      "visual_keywords": [
+        "jurassic ocean",
+        "marine reptile",
+        "underwater predator"
+      ],
+      "image_prompt": "A vertical 9:16 cinematic underwater scene featuring a massive prehistoric marine reptile swimming through dark, deep prehistoric ocean waters, shafts of light filtering down from the surface, highly detailed, 3d render, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away.",
+      "visual_keywords": [
+        "microscopic fossils",
+        "ancient shells",
+        "scientific discovery"
+      ],
+      "image_prompt": "A macro 9:16 view of glowing, perfectly preserved microscopic prehistoric shells trapped inside ancient stone, illuminated by high-tech laboratory blue light, ultra-detailed, 3d render, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.",
+      "visual_keywords": [
+        "ancient ecosystem",
+        "deep sea",
+        "prehistoric ocean"
+      ],
+      "image_prompt": "A vertical 9:16 epic wide shot of an ancient Jurassic sea floor teeming with diverse prehistoric life and glowing bioluminescent organisms in the deep abyss, dramatic lighting, 3d render, no text",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "How Fossilized Prehistoric Puke Explains Jurassic Sea Monsters",
+    "description": "Scientists are unlocking the secrets of colossal Jurassic predators by analyzing fossilized prehistoric vomit. Discover how ancient stomach contents reveal hidden ecosystems!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#science",
+      "#dinosaurs",
+      "#paleontology",
+      "#ocean",
+      "#history"
+    ]
+  },
+  "tiktok": {
+    "caption": "Scientists are studying 150-million-year-old fossilized puke to reveal secrets of Jurassic sea monsters! 🦖🌊 #science #paleontology #dinosaurs #history #ocean (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#paleontology",
+      "#dinosaurs",
+      "#ocean",
+      "#fossil"
+    ]
+  }
+}
