@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-  "why_viral": "It combines Jurassic sea monsters, gross-out paleontology fascination, and the incredible science of decoding ancient ecosystems from preserved stomach contents.",
-  "core_idea": "Scientists analyzing fossilized prehistoric puke have unlocked the hidden dietary secrets and daily lives of massive Jurassic marine predators.",
-  "video_title": "Jurassic Puke Reveals Ancient Ocean Secrets",
-  "script": "Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map. Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters. Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away completely. It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.",
+  "picked_trend": "Time itself may have a tiny flaw that no clock can escape",
+  "why_viral": "It challenges our fundamental understanding of reality and physics by suggesting that time itself is flawed and unstable.",
+  "core_idea": "Scientists have discovered that time itself may possess a tiny, inescapable flaw that affects every clock in the universe.",
+  "video_title": "Why Every Clock in the Universe is Lying to You",
+  "script": "Time itself has a tiny, inescapable flaw that no clock in the universe can fix. Physicists studying ultra-precise atomic clocks have noticed something terrifying: time does not tick uniformly. Across the cosmos, microscopic fluctuations mean time slips, bends, and stutters in ways we never imagined. If time isn't constant, everything we know about reality starts to crack.",
   "scenes": [
     {
-      "narration": "Imagine stumbling across a 150-million-year-old pile of prehistoric vomit. To a paleontologist, it is the ultimate treasure map.",
+      "narration": "Time itself has a tiny, inescapable flaw that no clock in the universe can fix.",
       "visual_keywords": [
-        "prehistoric fossil",
-        "ancient rock",
-        "paleontology lab"
+        "atomic clock",
+        "futuristic laboratory",
+        "glowing lasers"
       ],
-      "image_prompt": "A close-up vertical 9:16 shot of a strange fossilized rock formation resting on a dark laboratory table, dramatic side lighting highlighting its unusual textured surface, highly detailed, cinematic style, 3d render, no text",
+      "image_prompt": "A futuristic ultra-precise atomic clock glowing with blue laser beams inside a dark high-tech physics laboratory, vertical 9:16, 3D cinematic.",
       "motion": "zoom_in"
     },
     {
-      "narration": "Researchers have just analyzed fossilized chunks of ancient waste left behind by colossal Jurassic sea monsters.",
+      "narration": "Physicists studying ultra-precise atomic clocks have noticed something terrifying: time does not tick uniformly.",
       "visual_keywords": [
-        "jurassic ocean",
-        "marine reptile",
-        "underwater predator"
+        "quantum physics",
+        "rippling space time",
+        "abstract universe"
       ],
-      "image_prompt": "A vertical 9:16 cinematic underwater scene featuring a massive prehistoric marine reptile swimming through dark, deep prehistoric ocean waters, shafts of light filtering down from the surface, highly detailed, 3d render, no text",
+      "image_prompt": "A visual representation of space-time fabric rippling and bending with glowing golden energy waves in deep space, vertical 9:16, 3D cinematic.",
       "motion": "pan_left"
     },
     {
-      "narration": "Instead of just bones, these preserved stomach contents contain pristine, uncrushed remains of tiny ancient creatures that usually dissolve away.",
+      "narration": "Across the cosmos, microscopic fluctuations mean time slips, bends, and stutters in ways we never imagined.",
       "visual_keywords": [
-        "microscopic fossils",
-        "ancient shells",
-        "scientific discovery"
+        "galaxy cluster",
+        "cosmic time",
+        "starlight"
       ],
-      "image_prompt": "A macro 9:16 view of glowing, perfectly preserved microscopic prehistoric shells trapped inside ancient stone, illuminated by high-tech laboratory blue light, ultra-detailed, 3d render, no text",
+      "image_prompt": "A breathtaking view of distant galaxies and swirling star clusters distorted by invisible gravitational waves, vertical 9:16, 3D cinematic.",
       "motion": "zoom_out"
     },
     {
-      "narration": "It gives us a pristine snapshot of the deep-ocean food chain from an era ruled by giant marine reptiles.",
+      "narration": "If time isn't constant, everything we know about reality starts to crack.",
       "visual_keywords": [
-        "ancient ecosystem",
-        "deep sea",
-        "prehistoric ocean"
+        "shattering reality",
+        "glass fracture",
+        "mysterious universe"
       ],
-      "image_prompt": "A vertical 9:16 epic wide shot of an ancient Jurassic sea floor teeming with diverse prehistoric life and glowing bioluminescent organisms in the deep abyss, dramatic lighting, 3d render, no text",
+      "image_prompt": "A dark abstract cosmic background where the fabric of reality shatters like cracked glass revealing bright light underneath, vertical 9:16, 3D cinematic.",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "How Fossilized Prehistoric Puke Explains Jurassic Sea Monsters",
-    "description": "Scientists are unlocking the secrets of colossal Jurassic predators by analyzing fossilized prehistoric vomit. Discover how ancient stomach contents reveal hidden ecosystems!\n\nVisuals generated with AI.",
+    "title": "Why Every Clock in the Universe is Lying to You",
+    "description": "Recent physics discoveries reveal that time itself may have a tiny, inescapable flaw. What does this mean for reality?\n\nVisuals generated with AI.",
     "hashtags": [
-      "#science",
-      "#dinosaurs",
-      "#paleontology",
-      "#ocean",
-      "#history"
+      "Physics",
+      "Science",
+      "Time",
+      "Universe",
+      "MindBlowing"
     ]
   },
   "tiktok": {
-    "caption": "Scientists are studying 150-million-year-old fossilized puke to reveal secrets of Jurassic sea monsters! 🦖🌊 #science #paleontology #dinosaurs #history #ocean (Visuals generated with AI.)",
+    "caption": "Time is broken and no clock can fix it. 🤯⏱️ #physics #science #time #space #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#paleontology",
-      "#dinosaurs",
-      "#ocean",
-      "#fossil"
+      "physics",
+      "science",
+      "time",
+      "space",
+      "curiosity"
     ]
   }
 }
