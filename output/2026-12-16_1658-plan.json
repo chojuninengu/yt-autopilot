@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+  "why_viral": "It challenges something fundamental everyone was taught in school, provoking immediate disbelief and curiosity about how science could be wrong for a hundred years.",
+  "core_idea": "Scientists have challenged a century-old fundamental concept in chemistry, proving that textbooks might need a total rewrite.",
+  "video_title": "Everything You Learned in Chemistry Class Might Be Wrong",
+  "script": "Everything you learned in chemistry class might actually be wrong. Scientists have just shattered a fundamental concept that has sat unchallenged in textbooks for over a hundred years. For generations, we assumed certain chemical rules were absolute constants of nature. But a groundbreaking new study reveals we missed a massive piece of the puzzle. If this new discovery holds up, entire chapters of modern chemistry will have to be completely rewritten.",
+  "scenes": [
+    {
+      "narration": "Everything you learned in chemistry class might actually be wrong.",
+      "visual_keywords": [
+        "chemistry textbook",
+        "science classroom",
+        "glowing atoms"
+      ],
+      "image_prompt": "A dramatic close-up of an old chemistry textbook with glowing atomic models floating above the pages in a dark moody laboratory, cinematic lighting, 8k resolution, vertical orientation 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists have just shattered a fundamental concept that has sat unchallenged in textbooks for over a hundred years.",
+      "visual_keywords": [
+        "scientific laboratory",
+        "laser experiment",
+        "molecular structure"
+      ],
+      "image_prompt": "A high-tech scientific laboratory filled with glowing laser beams intersecting complex crystal and molecular structures, dramatic blue and amber lighting, vertical orientation 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "For generations, we assumed certain chemical rules were absolute constants of nature.",
+      "visual_keywords": [
+        "periodic table",
+        "glowing elements",
+        "scientific formulas"
+      ],
+      "image_prompt": "A massive digital periodic table of elements glowing with intense neon energy in a dark high-tech control room, cinematic depth of field, vertical orientation 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "If this new discovery holds up, entire chapters of modern chemistry will have to be completely rewritten.",
+      "visual_keywords": [
+        "torn pages",
+        "science research",
+        "future technology"
+      ],
+      "image_prompt": "A glowing holographic tablet displaying complex molecular bonds dissolving and reforming into an entirely new configuration, dark background, cinematic lighting, vertical orientation 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Everything You Learned in Chemistry Class Might Be Wrong",
+    "description": "Scientists have challenged a century-old concept in chemistry, proving that textbooks might need a total rewrite. Discover the science breakthrough everyone is talking about.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#science",
+      "#chemistry",
+      "#discovery",
+      "#mindblown",
+      "#physics"
+    ]
+  },
+  "tiktok": {
+    "caption": "They might need to rewrite the entire textbook after this discovery 🧪🤯 #science #chemistry #learning #mindblown #facts (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#chemistry",
+      "#discovery",
+      "#mindblown",
+      "#education"
+    ]
+  }
+}
