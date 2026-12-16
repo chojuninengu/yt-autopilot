@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 428,
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+    },
+    {
+      "source": "hackernews",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 1980,
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenPilot 1.0",
+      "score": 729,
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "score": 90,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "score": 356,
+      "url": "https://www.health100.com/phr_privacy_policy"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini Decision 2",
+      "score": 318,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Way faster lossless compression with LLMs",
+      "score": 83,
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The 'magical' Shell history: Atuin",
+      "score": 19,
+      "url": "https://swissmakers.ch/en/shell-history-atuin/"
+    },
+    {
+      "source": "hackernews",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "score": 595,
+      "url": "https://openintelligence.foundation/protect-open-models/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "score": 9,
+      "url": "https://sparkyniner.github.io/undertone/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "score": 82,
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
+    },
+    {
+      "source": "hackernews",
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "score": 72,
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
+    },
+    {
+      "source": "hackernews",
+      "title": "Go Contributions in the LLM Era",
+      "score": 381,
+      "url": "https://go.dev/blog/llm-era"
+    },
+    {
+      "source": "hackernews",
+      "title": "Reverse Engineering an USB mouse (2024)",
+      "score": 22,
+      "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "score": 25,
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+    },
+    {
+      "source": "science_daily",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Creatine may help build muscle and strength even without exercise",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The satellite launch market is broken—how might we fix it?",
+      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jake paul",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pluribus",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "fitness",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "unt football",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nvidia jensen huang",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cole hutson",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "esquire",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "kevin hart",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "black panther",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jarred shaw",
+      "traffic": "500+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

@@ -1,70 +1,69 @@
 {
-  "picked_trend": "Time itself may have a tiny flaw that no clock can escape",
-  "why_viral": "It challenges our fundamental understanding of reality and physics by suggesting that time itself is flawed and unstable.",
-  "core_idea": "Scientists have discovered that time itself may possess a tiny, inescapable flaw that affects every clock in the universe.",
-  "video_title": "Why Every Clock in the Universe is Lying to You",
-  "script": "Time itself has a tiny, inescapable flaw that no clock in the universe can fix. Physicists studying ultra-precise atomic clocks have noticed something terrifying: time does not tick uniformly. Across the cosmos, microscopic fluctuations mean time slips, bends, and stutters in ways we never imagined. If time isn't constant, everything we know about reality starts to crack.",
+  "picked_trend": "A scorpion the size of a coffee table roamed Earth before trees existed",
+  "why_viral": "It combines a terrifying prehistoric giant creature with a mind-bending evolutionary timeline that completely turns what we know about Earth's history upside down.",
+  "core_idea": "Before trees or land plants even existed, Earth was already hunted by massive, coffee-table-sized sea scorpions.",
+  "video_title": "The Nightmare Creature That Ruled Earth Before Trees Existed",
+  "script": "Imagine walking through a prehistoric world where every plant you know is completely missing, and instead, you're hunted by a scorpion the size of a coffee table. Scientists have discovered fossils of ancient mega-predators that ruled Earth millions of years before the first tree ever sprouted. These armored beasts dominated shallow waters and land edges when the planet was entirely green-less. Evolution didn't wait for forests to build monsters; the monsters came first.",
   "scenes": [
     {
-      "narration": "Time itself has a tiny, inescapable flaw that no clock in the universe can fix.",
+      "narration": "Imagine walking through a prehistoric world where every plant you know is completely missing.",
       "visual_keywords": [
-        "atomic clock",
-        "futuristic laboratory",
-        "glowing lasers"
+        "barren landscape",
+        "prehistoric Earth",
+        "ancient shore"
       ],
-      "image_prompt": "A futuristic ultra-precise atomic clock glowing with blue laser beams inside a dark high-tech physics laboratory, vertical 9:16, 3D cinematic.",
+      "image_prompt": "Cinematic vertical 9:16 shot of a desolate, barren prehistoric landscape with rocky red hills, volcanic ash skies, and an empty shoreline, completely devoid of any trees or plant life, moody lighting",
       "motion": "zoom_in"
     },
     {
-      "narration": "Physicists studying ultra-precise atomic clocks have noticed something terrifying: time does not tick uniformly.",
+      "narration": "And instead, you are hunted by a scorpion the size of a coffee table.",
       "visual_keywords": [
-        "quantum physics",
-        "rippling space time",
-        "abstract universe"
+        "giant scorpion",
+        "prehistoric monster",
+        "ancient arthropod"
       ],
-      "image_prompt": "A visual representation of space-time fabric rippling and bending with glowing golden energy waves in deep space, vertical 9:16, 3D cinematic.",
-      "motion": "pan_left"
+      "image_prompt": "Cinematic vertical 9:16 close-up of a massive, armored prehistoric sea scorpion crawling over wet dark rocks, glowing amber eyes, menacing claws, terrifying scale, photorealistic 3D render",
+      "motion": "pan_right"
     },
     {
-      "narration": "Across the cosmos, microscopic fluctuations mean time slips, bends, and stutters in ways we never imagined.",
+      "narration": "Scientists have discovered fossils of ancient mega-predators that ruled Earth millions of years before the first tree ever sprouted.",
       "visual_keywords": [
-        "galaxy cluster",
-        "cosmic time",
-        "starlight"
+        "fossil excavation",
+        "ancient rock",
+        "paleontology lab"
       ],
-      "image_prompt": "A breathtaking view of distant galaxies and swirling star clusters distorted by invisible gravitational waves, vertical 9:16, 3D cinematic.",
+      "image_prompt": "Cinematic vertical 9:16 shot of an ancient fossilized giant claw embedded in dark layered rock, dramatic side lighting highlighting sharp textures, scientific discovery atmosphere",
       "motion": "zoom_out"
     },
     {
-      "narration": "If time isn't constant, everything we know about reality starts to crack.",
+      "narration": "Evolution didn't wait for forests to build monsters. The monsters came first.",
       "visual_keywords": [
-        "shattering reality",
-        "glass fracture",
-        "mysterious universe"
+        "epic prehistoric ocean",
+        "giant creature",
+        "dramatic nature"
       ],
-      "image_prompt": "A dark abstract cosmic background where the fabric of reality shatters like cracked glass revealing bright light underneath, vertical 9:16, 3D cinematic.",
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a massive ancient arthropod swimming through murky shallow prehistoric seas, dramatic sunset reflecting on water, epic scale, highly detailed",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Why Every Clock in the Universe is Lying to You",
-    "description": "Recent physics discoveries reveal that time itself may have a tiny, inescapable flaw. What does this mean for reality?\n\nVisuals generated with AI.",
+    "title": "The Nightmare Creature That Ruled Earth Before Trees Existed",
+    "description": "Before trees or land plants even existed, Earth was already hunted by massive, coffee-table-sized sea scorpions. Discover the bizarre timeline of Earth's earliest mega-predators.\n\nVisuals generated with AI.",
     "hashtags": [
-      "Physics",
-      "Science",
-      "Time",
-      "Universe",
-      "MindBlowing"
+      "#science",
+      "#prehistoric",
+      "#history",
+      "#animals",
+      "#curiosity"
     ]
   },
   "tiktok": {
-    "caption": "Time is broken and no clock can fix it. 🤯⏱️ #physics #science #time #space #mindblown (Visuals generated with AI.)",
+    "caption": "Earth had massive coffee-table-sized scorpions BEFORE it even had trees 🦂🤯 #science #prehistoric #didyouknow #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "physics",
-      "science",
-      "time",
-      "space",
-      "curiosity"
+      "#science",
+      "#prehistoric",
+      "#history",
+      "#monster"
     ]
   }
 }

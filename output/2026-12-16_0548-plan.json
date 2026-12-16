@@ -1,0 +1,73 @@
+{
+  "picked_trend": "A scorpion the size of a coffee table roamed Earth before trees existed",
+  "why_viral": "It combines a terrifying prehistoric giant creature with a mind-bending evolutionary timeline that completely turns what we know about Earth's history upside down.",
+  "core_idea": "Before trees or land plants even existed, Earth was already hunted by massive, coffee-table-sized sea scorpions.",
+  "video_title": "The Nightmare Creature That Ruled Earth Before Trees Existed",
+  "script": "Imagine walking through a prehistoric world where every plant you know is completely missing, and instead, you're hunted by a scorpion the size of a coffee table. Scientists have discovered fossils of ancient mega-predators that ruled Earth millions of years before the first tree ever sprouted. These armored beasts dominated shallow waters and land edges when the planet was entirely green-less. Evolution didn't wait for forests to build monsters; the monsters came first.",
+  "scenes": [
+    {
+      "narration": "Imagine walking through a prehistoric world where every plant you know is completely missing.",
+      "visual_keywords": [
+        "barren landscape",
+        "prehistoric Earth",
+        "ancient shore"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a desolate, barren prehistoric landscape with rocky red hills, volcanic ash skies, and an empty shoreline, completely devoid of any trees or plant life, moody lighting",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "And instead, you are hunted by a scorpion the size of a coffee table.",
+      "visual_keywords": [
+        "giant scorpion",
+        "prehistoric monster",
+        "ancient arthropod"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 close-up of a massive, armored prehistoric sea scorpion crawling over wet dark rocks, glowing amber eyes, menacing claws, terrifying scale, photorealistic 3D render",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists have discovered fossils of ancient mega-predators that ruled Earth millions of years before the first tree ever sprouted.",
+      "visual_keywords": [
+        "fossil excavation",
+        "ancient rock",
+        "paleontology lab"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of an ancient fossilized giant claw embedded in dark layered rock, dramatic side lighting highlighting sharp textures, scientific discovery atmosphere",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Evolution didn't wait for forests to build monsters. The monsters came first.",
+      "visual_keywords": [
+        "epic prehistoric ocean",
+        "giant creature",
+        "dramatic nature"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a massive ancient arthropod swimming through murky shallow prehistoric seas, dramatic sunset reflecting on water, epic scale, highly detailed",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Nightmare Creature That Ruled Earth Before Trees Existed",
+    "description": "Before trees or land plants even existed, Earth was already hunted by massive, coffee-table-sized sea scorpions. Discover the bizarre timeline of Earth's earliest mega-predators.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#science",
+      "#prehistoric",
+      "#history",
+      "#animals",
+      "#curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Earth had massive coffee-table-sized scorpions BEFORE it even had trees 🦂🤯 #science #prehistoric #didyouknow #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#prehistoric",
+      "#history",
+      "#monster"
+    ]
+  }
+}
