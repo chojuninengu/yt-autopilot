@@ -1,70 +1,66 @@
 {
-  "picked_trend": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-  "why_viral": "It challenges something fundamental everyone was taught in school, provoking immediate disbelief and curiosity about how science could be wrong for a hundred years.",
-  "core_idea": "Scientists have challenged a century-old fundamental concept in chemistry, proving that textbooks might need a total rewrite.",
-  "video_title": "Everything You Learned in Chemistry Class Might Be Wrong",
-  "script": "Everything you learned in chemistry class might actually be wrong. Scientists have just shattered a fundamental concept that has sat unchallenged in textbooks for over a hundred years. For generations, we assumed certain chemical rules were absolute constants of nature. But a groundbreaking new study reveals we missed a massive piece of the puzzle. If this new discovery holds up, entire chapters of modern chemistry will have to be completely rewritten.",
+  "picked_trend": "CU scientists discover first new land mammal from the US in 8 decades",
+  "why_viral": "It challenges the common belief that we have already discovered every large or medium-sized land animal in our own backyard, offering a fresh biological mystery right in the United States.",
+  "core_idea": "For the first time in eighty years, scientists have officially confirmed a brand-new native land mammal species discovered right inside the United States, rewriting modern zoology textbooks.",
+  "video_title": "The First New US Land Mammal Discovered in 80 Years",
+  "script": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States. While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight. Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species. It completely shatters the assumption that all North American mammals are already known. The find is sending shockwaves through the zoology community. What other hidden creatures are waiting to be found?",
   "scenes": [
     {
-      "narration": "Everything you learned in chemistry class might actually be wrong.",
+      "narration": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States.",
       "visual_keywords": [
-        "chemistry textbook",
-        "science classroom",
-        "glowing atoms"
+        "american forest wildlife",
+        "scientific discovery"
       ],
-      "image_prompt": "A dramatic close-up of an old chemistry textbook with glowing atomic models floating above the pages in a dark moody laboratory, cinematic lighting, 8k resolution, vertical orientation 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a dense, misty North American pine forest at twilight, volumetric sunlight breaking through tall trees, highly detailed natural environment, photorealistic, 8k",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists have just shattered a fundamental concept that has sat unchallenged in textbooks for over a hundred years.",
+      "narration": "While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight.",
       "visual_keywords": [
-        "scientific laboratory",
-        "laser experiment",
-        "molecular structure"
+        "nature mystery",
+        "wilderness expanse"
       ],
-      "image_prompt": "A high-tech scientific laboratory filled with glowing laser beams intersecting complex crystal and molecular structures, dramatic blue and amber lighting, vertical orientation 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a mysterious misty wilderness landscape with deep shadows and untamed foliage, moody atmosphere, highly detailed nature photography",
       "motion": "pan_left"
     },
     {
-      "narration": "For generations, we assumed certain chemical rules were absolute constants of nature.",
+      "narration": "Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species.",
       "visual_keywords": [
-        "periodic table",
-        "glowing elements",
-        "scientific formulas"
+        "biology laboratory",
+        "dna research"
       ],
-      "image_prompt": "A massive digital periodic table of elements glowing with intense neon energy in a dark high-tech control room, cinematic depth of field, vertical orientation 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech biology laboratory with glowing microscope screens showing biological data and DNA strands, soft blue and warm amber lighting",
       "motion": "zoom_out"
     },
     {
-      "narration": "If this new discovery holds up, entire chapters of modern chemistry will have to be completely rewritten.",
+      "narration": "It completely shatters the assumption that all North American mammals are already known. What other hidden creatures are waiting to be found?",
       "visual_keywords": [
-        "torn pages",
-        "science research",
-        "future technology"
+        "hidden animal",
+        "curiosity concept"
       ],
-      "image_prompt": "A glowing holographic tablet displaying complex molecular bonds dissolving and reforming into an entirely new configuration, dark background, cinematic lighting, vertical orientation 9:16",
-      "motion": "pan_right"
+      "image_prompt": "Cinematic vertical 9:16 shot of a small elusive mammal hiding in the shadows of a forest floor under fallen leaves, illuminated by a single spotlight beam of sunlight, hyper-detailed fur texture",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Everything You Learned in Chemistry Class Might Be Wrong",
-    "description": "Scientists have challenged a century-old concept in chemistry, proving that textbooks might need a total rewrite. Discover the science breakthrough everyone is talking about.\n\nVisuals generated with AI.",
+    "title": "The First New US Land Mammal Discovered in 80 Years",
+    "description": "For the first time in eight decades, scientists have identified a brand-new native land mammal species in the United States, proving nature still holds massive secrets in our own backyard.\n\nVisuals generated with AI.",
     "hashtags": [
       "#science",
-      "#chemistry",
+      "#biology",
       "#discovery",
-      "#mindblown",
-      "#physics"
+      "#animals",
+      "#curiosity"
     ]
   },
   "tiktok": {
-    "caption": "They might need to rewrite the entire textbook after this discovery 🧪🤯 #science #chemistry #learning #mindblown #facts (Visuals generated with AI.)",
+    "caption": "We found a brand new land mammal in the US for the first time in 80 years! 🤯 (Visuals generated with AI.)",
     "hashtags": [
       "#science",
-      "#chemistry",
-      "#discovery",
-      "#mindblown",
-      "#education"
+      "#nature",
+      "#animaldiscoveries",
+      "#learnontiktok",
+      "#curiosity"
     ]
   }
 }

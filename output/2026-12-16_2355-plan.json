@@ -1,0 +1,70 @@
+{
+  "picked_trend": "CU scientists discover first new land mammal from the US in 8 decades",
+  "why_viral": "It challenges the common belief that we have already discovered every large or medium-sized land animal in our own backyard, offering a fresh biological mystery right in the United States.",
+  "core_idea": "For the first time in eighty years, scientists have officially confirmed a brand-new native land mammal species discovered right inside the United States, rewriting modern zoology textbooks.",
+  "video_title": "The First New US Land Mammal Discovered in 80 Years",
+  "script": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States. While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight. Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species. It completely shatters the assumption that all North American mammals are already known. The find is sending shockwaves through the zoology community. What other hidden creatures are waiting to be found?",
+  "scenes": [
+    {
+      "narration": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States.",
+      "visual_keywords": [
+        "american forest wildlife",
+        "scientific discovery"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dense, misty North American pine forest at twilight, volumetric sunlight breaking through tall trees, highly detailed natural environment, photorealistic, 8k",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight.",
+      "visual_keywords": [
+        "nature mystery",
+        "wilderness expanse"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a mysterious misty wilderness landscape with deep shadows and untamed foliage, moody atmosphere, highly detailed nature photography",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species.",
+      "visual_keywords": [
+        "biology laboratory",
+        "dna research"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech biology laboratory with glowing microscope screens showing biological data and DNA strands, soft blue and warm amber lighting",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It completely shatters the assumption that all North American mammals are already known. What other hidden creatures are waiting to be found?",
+      "visual_keywords": [
+        "hidden animal",
+        "curiosity concept"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a small elusive mammal hiding in the shadows of a forest floor under fallen leaves, illuminated by a single spotlight beam of sunlight, hyper-detailed fur texture",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The First New US Land Mammal Discovered in 80 Years",
+    "description": "For the first time in eight decades, scientists have identified a brand-new native land mammal species in the United States, proving nature still holds massive secrets in our own backyard.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#science",
+      "#biology",
+      "#discovery",
+      "#animals",
+      "#curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "We found a brand new land mammal in the US for the first time in 80 years! 🤯 (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#nature",
+      "#animaldiscoveries",
+      "#learnontiktok",
+      "#curiosity"
+    ]
+  }
+}
