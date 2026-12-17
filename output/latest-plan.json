@@ -1,66 +1,70 @@
 {
-  "picked_trend": "A woman buried in France 23k years ago carried Siberian DNA",
-  "why_viral": "It completely shatters our traditional understanding of ancient human migration, proving that ice-age humans traveled massive, unbelievable distances across continents tens of thousands of years earlier than thought.",
-  "core_idea": "An Ice Age woman buried in France was discovered to have direct Siberian DNA, revealing astonishing long-distance contact across prehistoric Europe.",
-  "video_title": "The Ice Age Traveler Who Walked Halfway Across the World",
-  "script": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age. Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago and uncovered a shocking secret in her genetics. She carried direct Siberian DNA. This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
+  "picked_trend": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+  "why_viral": "It combines famous historical figures, high-stakes political drama, and a literal secret rebellion hidden in plain sight inside an ancient artifact.",
+  "core_idea": "Thomas Cromwell, Henry VIII's ruthless enforcer, secretly rescued and preserved a banned religious book instead of destroying it as ordered.",
+  "video_title": "The Secret Book Henry VIII's Enforcer Saved From Destruction",
+  "script": "When Henry VIII ordered every copy of a radical religious book destroyed, his most ruthless enforcer was supposed to burn them all. But newly discovered evidence reveals Thomas Cromwell secretly saved one. Inside its leather-bound pages, historians found handwritten notes written by Cromwell himself, quietly protecting the exact text he was commanded to wipe from history. Even history's most feared villains love a secret plot twist.",
   "scenes": [
     {
-      "narration": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age.",
+      "narration": "When Henry VIII ordered every copy of a radical religious book destroyed, his most ruthless enforcer was supposed to burn them all.",
       "visual_keywords": [
-        "ice age landscape",
-        "snowy mountains"
+        "ancient library",
+        "burning books",
+        "historical manuscript"
       ],
-      "image_prompt": "A breathtaking cinematic 3D view of a vast, snow-covered Ice Age tundra under a dramatic twilight sky, vertical 9:16, highly detailed, dramatic lighting, no text.",
+      "image_prompt": "Cinematic vertical shot of ancient medieval library lit by candlelight, leather-bound heavy books on dark wooden tables, dramatic smoke curling in the air, moody historical atmosphere, 8k resolution, photorealistic",
       "motion": "zoom_in"
     },
     {
-      "narration": "Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago.",
+      "narration": "But newly discovered evidence reveals Thomas Cromwell secretly saved one.",
       "visual_keywords": [
-        "ancient burial",
-        "archaeology cave"
+        "historian hands",
+        "old parchment",
+        "secret document"
       ],
-      "image_prompt": "An atmospheric 3D view inside a dark prehistoric cave illuminated by soft torchlight, revealing an ancient burial site with scattered artifacts, vertical 9:16, highly detailed, no text.",
+      "image_prompt": "Close up of an archivist wearing white gloves carefully opening an ancient, weathered parchment manuscript with faded ink and royal Tudor seals, dim lighting, mysterious aura",
       "motion": "pan_left"
     },
     {
-      "narration": "And they uncovered a shocking secret in her genetics. She carried direct Siberian DNA.",
+      "narration": "Inside its leather-bound pages, historians found handwritten notes written by Cromwell himself, quietly protecting the exact text he was commanded to wipe from history.",
       "visual_keywords": [
-        "dna strand",
-        "glowing genetics"
+        "handwriting notes",
+        "magnifying glass",
+        "secret margin"
       ],
-      "image_prompt": "A macro 3D visualization of glowing digital DNA strands intertwining in a dark mystical space, representing ancient genetic code, vertical 9:16, high contrast, no text.",
+      "image_prompt": "Macro shot focusing on faint handwritten marginalia inside an old book illuminated by a single warm desk lamp, magnifying glass resting on aged paper, historical mystery vibe",
       "motion": "zoom_out"
     },
     {
-      "narration": "This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
+      "narration": "Even history's most feared villains love a secret plot twist.",
       "visual_keywords": [
-        "prehistoric humans",
-        "ancient migration"
+        "tudor portrait",
+        "shadowy room",
+        "mysterious artifact"
       ],
-      "image_prompt": "A cinematic 3D wide shot of early human travelers walking across a dramatic mountain ridge during sunset, showing epic scale and distance, vertical 9:16, no text.",
+      "image_prompt": "Dark and dramatic cinematic portrait of a 16th-century Tudor statesman looking intently into shadows, rich velvet fabrics, gold jewelry catching faint light, mysterious suspenseful mood",
       "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The Ice Age Traveler Who Walked Halfway Across the World",
-    "description": "An Ice Age woman buried in France 23,000 years ago carried Siberian DNA, revealing astonishing long-distance human migration and contact during prehistory.\n\nVisuals generated with AI.",
+    "title": "The Forbidden Book Thomas Cromwell Secretly Saved",
+    "description": "Discover the shocking historical plot twist where Henry VIII's most feared enforcer secretly defied the king's orders to destroy a forbidden book. New historical evidence reveals a hidden secret.\n\nVisuals generated with AI.",
     "hashtags": [
       "History",
-      "Archaeology",
-      "IceAge",
-      "AncientHistory",
-      "Curiosity"
+      "HistoryTok",
+      "Tudor",
+      "Mystery",
+      "Secrets"
     ]
   },
   "tiktok": {
-    "caption": "How did an Ice Age woman in France get Siberian DNA 23,000 years ago? 🧊 (Visuals generated with AI.)",
+    "caption": "The ultimate historical plot twist 📖🤫 #history #tudor #henryviii #secrets #mystery (Visuals generated with AI.)",
     "hashtags": [
       "history",
-      "archaeology",
-      "iceage",
-      "science",
-      "mindblown"
+      "tudor",
+      "henryviii",
+      "secrets",
+      "mystery"
     ]
   }
 }

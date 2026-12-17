@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+  "why_viral": "It combines famous historical figures, high-stakes political drama, and a literal secret rebellion hidden in plain sight inside an ancient artifact.",
+  "core_idea": "Thomas Cromwell, Henry VIII's ruthless enforcer, secretly rescued and preserved a banned religious book instead of destroying it as ordered.",
+  "video_title": "The Secret Book Henry VIII's Enforcer Saved From Destruction",
+  "script": "When Henry VIII ordered every copy of a radical religious book destroyed, his most ruthless enforcer was supposed to burn them all. But newly discovered evidence reveals Thomas Cromwell secretly saved one. Inside its leather-bound pages, historians found handwritten notes written by Cromwell himself, quietly protecting the exact text he was commanded to wipe from history. Even history's most feared villains love a secret plot twist.",
+  "scenes": [
+    {
+      "narration": "When Henry VIII ordered every copy of a radical religious book destroyed, his most ruthless enforcer was supposed to burn them all.",
+      "visual_keywords": [
+        "ancient library",
+        "burning books",
+        "historical manuscript"
+      ],
+      "image_prompt": "Cinematic vertical shot of ancient medieval library lit by candlelight, leather-bound heavy books on dark wooden tables, dramatic smoke curling in the air, moody historical atmosphere, 8k resolution, photorealistic",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "But newly discovered evidence reveals Thomas Cromwell secretly saved one.",
+      "visual_keywords": [
+        "historian hands",
+        "old parchment",
+        "secret document"
+      ],
+      "image_prompt": "Close up of an archivist wearing white gloves carefully opening an ancient, weathered parchment manuscript with faded ink and royal Tudor seals, dim lighting, mysterious aura",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Inside its leather-bound pages, historians found handwritten notes written by Cromwell himself, quietly protecting the exact text he was commanded to wipe from history.",
+      "visual_keywords": [
+        "handwriting notes",
+        "magnifying glass",
+        "secret margin"
+      ],
+      "image_prompt": "Macro shot focusing on faint handwritten marginalia inside an old book illuminated by a single warm desk lamp, magnifying glass resting on aged paper, historical mystery vibe",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Even history's most feared villains love a secret plot twist.",
+      "visual_keywords": [
+        "tudor portrait",
+        "shadowy room",
+        "mysterious artifact"
+      ],
+      "image_prompt": "Dark and dramatic cinematic portrait of a 16th-century Tudor statesman looking intently into shadows, rich velvet fabrics, gold jewelry catching faint light, mysterious suspenseful mood",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Forbidden Book Thomas Cromwell Secretly Saved",
+    "description": "Discover the shocking historical plot twist where Henry VIII's most feared enforcer secretly defied the king's orders to destroy a forbidden book. New historical evidence reveals a hidden secret.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "History",
+      "HistoryTok",
+      "Tudor",
+      "Mystery",
+      "Secrets"
+    ]
+  },
+  "tiktok": {
+    "caption": "The ultimate historical plot twist 📖🤫 #history #tudor #henryviii #secrets #mystery (Visuals generated with AI.)",
+    "hashtags": [
+      "history",
+      "tudor",
+      "henryviii",
+      "secrets",
+      "mystery"
+    ]
+  }
+}
