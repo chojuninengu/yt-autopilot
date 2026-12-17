@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+  "why_viral": "It introduces a bizarre real-life creature that blurs the lines between plant and animal biology, offering a jaw-dropping evolutionary twist and a potential secret weapon against climate change.",
+  "core_idea": "An extraordinary newly discovered Arctic microbe hunts and eats like an animal while capturing carbon dioxide like a plant, defying traditional biological classification.",
+  "video_title": "The Bizarre Arctic Microbe That Breaks Biology",
+  "script": "Deep in the freezing Arctic, scientists just found a microscopic lifeform that completely breaks the rules of biology. It does something no living creature should be able to do at the same time. It hunts and eats other organisms like an animal, but it also sucks carbon out of the air like a plant. Researchers are calling it a metabolic hybrid, a living paradox hidden in ice that could completely change how we look at evolution and climate defense.",
+  "scenes": [
+    {
+      "narration": "Deep in the freezing Arctic, scientists just found a microscopic lifeform that completely breaks the rules of biology.",
+      "visual_keywords": [
+        "arctic ice",
+        "frozen landscape",
+        "underwater microscope"
+      ],
+      "image_prompt": "Extreme close-up 3D cinematic shot of a vast frozen Arctic landscape at twilight, dramatic blue ice textures, cinematic lighting, vertical 9:16, highly detailed, no text.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "It does something no living creature should be able to do at the same time.",
+      "visual_keywords": [
+        "microscopic organism",
+        "glowing cells",
+        "scientific laboratory"
+      ],
+      "image_prompt": "A stunning 3D cinematic microscopic view of a bizarre glowing single-celled organism with complex structures, dark background with subtle bioluminescent particles, vertical 9:16, no text.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "It hunts and eats other organisms like an animal, but it also sucks carbon out of the air like a plant.",
+      "visual_keywords": [
+        "carbon capture",
+        "cellular feeding",
+        "nature mystery"
+      ],
+      "image_prompt": "A cinematic 3D macro visualization of microscopic tendrils capturing glowing carbon dioxide molecules in a freezing water environment, vivid colors, vertical 9:16, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Researchers are calling it a living paradox hidden in ice that could completely change how we look at evolution.",
+      "visual_keywords": [
+        "ice core sample",
+        "scientist analyzing",
+        "evolutionary biology"
+      ],
+      "image_prompt": "A glowing ice core sample resting on a high-tech laboratory table, illuminated by cool blue and amber light, highly detailed 3D cinematic render, vertical 9:16, no text.",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Bizarre Arctic Microbe That Breaks Biology",
+    "description": "Scientists in the Arctic have discovered a strange new microbe that eats like an animal and captures carbon like a plant. This living paradox is rewriting biology textbooks.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "biology",
+      "arctic",
+      "microbe",
+      "nature"
+    ]
+  },
+  "tiktok": {
+    "caption": "This bizarre Arctic microbe hunts like an animal AND captures carbon like a plant 🧊🧬 #science #biology #arctic #microscope #didyouknow (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "biology",
+      "arctic",
+      "microbe",
+      "nature"
+    ]
+  }
+}
