@@ -1,34 +1,34 @@
-# The First New US Land Mammal Discovered in 80 Years
+# The Ice Age Traveler Who Walked Halfway Across the World
 
-**Trend:** CU scientists discover first new land mammal from the US in 8 decades
+**Trend:** A woman buried in France 23k years ago carried Siberian DNA
 
-**Why it's viral:** It challenges the common belief that we have already discovered every large or medium-sized land animal in our own backyard, offering a fresh biological mystery right in the United States.
+**Why it's viral:** It completely shatters our traditional understanding of ancient human migration, proving that ice-age humans traveled massive, unbelievable distances across continents tens of thousands of years earlier than thought.
 
-**Core idea:** For the first time in eighty years, scientists have officially confirmed a brand-new native land mammal species discovered right inside the United States, rewriting modern zoology textbooks.
+**Core idea:** An Ice Age woman buried in France was discovered to have direct Siberian DNA, revealing astonishing long-distance contact across prehistoric Europe.
 
 ## Script
-For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States. While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight. Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species. It completely shatters the assumption that all North American mammals are already known. The find is sending shockwaves through the zoology community. What other hidden creatures are waiting to be found?
+Imagine walking thousands of miles across a frozen wasteland during the Ice Age. Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago and uncovered a shocking secret in her genetics. She carried direct Siberian DNA. This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.
 
 ## Scenes
-1. For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States.  
-   _visuals: american forest wildlife, scientific discovery_
-2. While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight.  
-   _visuals: nature mystery, wilderness expanse_
-3. Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species.  
-   _visuals: biology laboratory, dna research_
-4. It completely shatters the assumption that all North American mammals are already known. What other hidden creatures are waiting to be found?  
-   _visuals: hidden animal, curiosity concept_
+1. Imagine walking thousands of miles across a frozen wasteland during the Ice Age.  
+   _visuals: ice age landscape, snowy mountains_
+2. Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago.  
+   _visuals: ancient burial, archaeology cave_
+3. And they uncovered a shocking secret in her genetics. She carried direct Siberian DNA.  
+   _visuals: dna strand, glowing genetics_
+4. This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.  
+   _visuals: prehistoric humans, ancient migration_
 
 ## YouTube
-The First New US Land Mammal Discovered in 80 Years
+The Ice Age Traveler Who Walked Halfway Across the World
 
-For the first time in eight decades, scientists have identified a brand-new native land mammal species in the United States, proving nature still holds massive secrets in our own backyard.
+An Ice Age woman buried in France 23,000 years ago carried Siberian DNA, revealing astonishing long-distance human migration and contact during prehistory.
 
 Visuals generated with AI.
 
-#science #biology #discovery #animals #curiosity
+#History #Archaeology #IceAge #AncientHistory #Curiosity
 
 ## TikTok
-We found a brand new land mammal in the US for the first time in 80 years! 🤯 (Visuals generated with AI.)
+How did an Ice Age woman in France get Siberian DNA 23,000 years ago? 🧊 (Visuals generated with AI.)
 
-#science #nature #animaldiscoveries #learnontiktok #curiosity
+#history #archaeology #iceage #science #mindblown

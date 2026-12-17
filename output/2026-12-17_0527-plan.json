@@ -1,0 +1,70 @@
+{
+  "picked_trend": "A woman buried in France 23k years ago carried Siberian DNA",
+  "why_viral": "It completely shatters our traditional understanding of ancient human migration, proving that ice-age humans traveled massive, unbelievable distances across continents tens of thousands of years earlier than thought.",
+  "core_idea": "An Ice Age woman buried in France was discovered to have direct Siberian DNA, revealing astonishing long-distance contact across prehistoric Europe.",
+  "video_title": "The Ice Age Traveler Who Walked Halfway Across the World",
+  "script": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age. Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago and uncovered a shocking secret in her genetics. She carried direct Siberian DNA. This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
+  "scenes": [
+    {
+      "narration": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age.",
+      "visual_keywords": [
+        "ice age landscape",
+        "snowy mountains"
+      ],
+      "image_prompt": "A breathtaking cinematic 3D view of a vast, snow-covered Ice Age tundra under a dramatic twilight sky, vertical 9:16, highly detailed, dramatic lighting, no text.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago.",
+      "visual_keywords": [
+        "ancient burial",
+        "archaeology cave"
+      ],
+      "image_prompt": "An atmospheric 3D view inside a dark prehistoric cave illuminated by soft torchlight, revealing an ancient burial site with scattered artifacts, vertical 9:16, highly detailed, no text.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "And they uncovered a shocking secret in her genetics. She carried direct Siberian DNA.",
+      "visual_keywords": [
+        "dna strand",
+        "glowing genetics"
+      ],
+      "image_prompt": "A macro 3D visualization of glowing digital DNA strands intertwining in a dark mystical space, representing ancient genetic code, vertical 9:16, high contrast, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
+      "visual_keywords": [
+        "prehistoric humans",
+        "ancient migration"
+      ],
+      "image_prompt": "A cinematic 3D wide shot of early human travelers walking across a dramatic mountain ridge during sunset, showing epic scale and distance, vertical 9:16, no text.",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Ice Age Traveler Who Walked Halfway Across the World",
+    "description": "An Ice Age woman buried in France 23,000 years ago carried Siberian DNA, revealing astonishing long-distance human migration and contact during prehistory.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "History",
+      "Archaeology",
+      "IceAge",
+      "AncientHistory",
+      "Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "How did an Ice Age woman in France get Siberian DNA 23,000 years ago? 🧊 (Visuals generated with AI.)",
+    "hashtags": [
+      "history",
+      "archaeology",
+      "iceage",
+      "science",
+      "mindblown"
+    ]
+  }
+}

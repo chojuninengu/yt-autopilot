@@ -1,66 +1,66 @@
 {
-  "picked_trend": "CU scientists discover first new land mammal from the US in 8 decades",
-  "why_viral": "It challenges the common belief that we have already discovered every large or medium-sized land animal in our own backyard, offering a fresh biological mystery right in the United States.",
-  "core_idea": "For the first time in eighty years, scientists have officially confirmed a brand-new native land mammal species discovered right inside the United States, rewriting modern zoology textbooks.",
-  "video_title": "The First New US Land Mammal Discovered in 80 Years",
-  "script": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States. While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight. Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species. It completely shatters the assumption that all North American mammals are already known. The find is sending shockwaves through the zoology community. What other hidden creatures are waiting to be found?",
+  "picked_trend": "A woman buried in France 23k years ago carried Siberian DNA",
+  "why_viral": "It completely shatters our traditional understanding of ancient human migration, proving that ice-age humans traveled massive, unbelievable distances across continents tens of thousands of years earlier than thought.",
+  "core_idea": "An Ice Age woman buried in France was discovered to have direct Siberian DNA, revealing astonishing long-distance contact across prehistoric Europe.",
+  "video_title": "The Ice Age Traveler Who Walked Halfway Across the World",
+  "script": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age. Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago and uncovered a shocking secret in her genetics. She carried direct Siberian DNA. This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
   "scenes": [
     {
-      "narration": "For the first time in eighty years, scientists have just discovered a completely new land mammal right here in the United States.",
+      "narration": "Imagine walking thousands of miles across a frozen wasteland during the Ice Age.",
       "visual_keywords": [
-        "american forest wildlife",
-        "scientific discovery"
+        "ice age landscape",
+        "snowy mountains"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a dense, misty North American pine forest at twilight, volumetric sunlight breaking through tall trees, highly detailed natural environment, photorealistic, 8k",
+      "image_prompt": "A breathtaking cinematic 3D view of a vast, snow-covered Ice Age tundra under a dramatic twilight sky, vertical 9:16, highly detailed, dramatic lighting, no text.",
       "motion": "zoom_in"
     },
     {
-      "narration": "While we think we have mapped every corner of our planet, nature still manages to hide secrets in plain sight.",
+      "narration": "Archaeologists recently examined the remains of a woman buried in France twenty-three thousand years ago.",
       "visual_keywords": [
-        "nature mystery",
-        "wilderness expanse"
+        "ancient burial",
+        "archaeology cave"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a mysterious misty wilderness landscape with deep shadows and untamed foliage, moody atmosphere, highly detailed nature photography",
+      "image_prompt": "An atmospheric 3D view inside a dark prehistoric cave illuminated by soft torchlight, revealing an ancient burial site with scattered artifacts, vertical 9:16, highly detailed, no text.",
       "motion": "pan_left"
     },
     {
-      "narration": "Researchers analyzing DNA and anatomical specimens finally proved this elusive creature is an entirely distinct species.",
+      "narration": "And they uncovered a shocking secret in her genetics. She carried direct Siberian DNA.",
       "visual_keywords": [
-        "biology laboratory",
-        "dna research"
+        "dna strand",
+        "glowing genetics"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech biology laboratory with glowing microscope screens showing biological data and DNA strands, soft blue and warm amber lighting",
+      "image_prompt": "A macro 3D visualization of glowing digital DNA strands intertwining in a dark mystical space, representing ancient genetic code, vertical 9:16, high contrast, no text.",
       "motion": "zoom_out"
     },
     {
-      "narration": "It completely shatters the assumption that all North American mammals are already known. What other hidden creatures are waiting to be found?",
+      "narration": "This means prehistoric humans crossed vast continents and maintained astonishing long-distance connections long before modern civilization ever existed.",
       "visual_keywords": [
-        "hidden animal",
-        "curiosity concept"
+        "prehistoric humans",
+        "ancient migration"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a small elusive mammal hiding in the shadows of a forest floor under fallen leaves, illuminated by a single spotlight beam of sunlight, hyper-detailed fur texture",
-      "motion": "shake"
+      "image_prompt": "A cinematic 3D wide shot of early human travelers walking across a dramatic mountain ridge during sunset, showing epic scale and distance, vertical 9:16, no text.",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The First New US Land Mammal Discovered in 80 Years",
-    "description": "For the first time in eight decades, scientists have identified a brand-new native land mammal species in the United States, proving nature still holds massive secrets in our own backyard.\n\nVisuals generated with AI.",
+    "title": "The Ice Age Traveler Who Walked Halfway Across the World",
+    "description": "An Ice Age woman buried in France 23,000 years ago carried Siberian DNA, revealing astonishing long-distance human migration and contact during prehistory.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#science",
-      "#biology",
-      "#discovery",
-      "#animals",
-      "#curiosity"
+      "History",
+      "Archaeology",
+      "IceAge",
+      "AncientHistory",
+      "Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "We found a brand new land mammal in the US for the first time in 80 years! 🤯 (Visuals generated with AI.)",
+    "caption": "How did an Ice Age woman in France get Siberian DNA 23,000 years ago? 🧊 (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#nature",
-      "#animaldiscoveries",
-      "#learnontiktok",
-      "#curiosity"
+      "history",
+      "archaeology",
+      "iceage",
+      "science",
+      "mindblown"
     ]
   }
 }
