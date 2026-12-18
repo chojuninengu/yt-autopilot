@@ -1,0 +1,74 @@
+{
+  "picked_trend": "This australian frog has a hidden color-shifting superpower",
+  "why_viral": "It combines an adorable animal with an astonishing, almost magical biological superpower that sounds like science fiction yet is 100% real.",
+  "core_idea": "An Australian frog that can dramatically shift its colors on demand to hide from predators using a newly discovered physiological mechanism.",
+  "video_title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
+  "script": "Meet the Australian frog that can completely change its body color right before your eyes. Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand. When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes. It is basically nature's ultimate shapeshifter, hiding in plain sight.",
+  "scenes": [
+    {
+      "narration": "Meet the Australian frog that can completely change its body color right before your eyes.",
+      "visual_keywords": [
+        "australian frog",
+        "color changing",
+        "amphibian"
+      ],
+      "image_prompt": "Macro 3D cinematic shot of a vibrant Australian tree frog sitting on a lush green leaf, transitioning its skin color from bright green to mottled brown, dramatic natural forest lighting, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand.",
+      "visual_keywords": [
+        "scientific discovery",
+        "bioluminescence",
+        "wildlife"
+      ],
+      "image_prompt": "Close up cinematic shot of a unique frog resting on wet tree bark in an Australian rainforest at dusk, glowing with shifting microscopic pigment patterns across its skin, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes.",
+      "visual_keywords": [
+        "chameleon skin",
+        "nature camouflage",
+        "forest wildlife"
+      ],
+      "image_prompt": "Cinematic vertical shot of an Australian frog shifting its camouflage against a textured wooden background, crisp detail on amphibian skin cells and texture, moody lighting, 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is basically nature's ultimate shapeshifter, hiding in plain sight.",
+      "visual_keywords": [
+        "shapeshifter",
+        "wildlife wonder",
+        "hidden animal"
+      ],
+      "image_prompt": "Stunning vertical cinematic shot of a tiny colorful frog perfectly camouflaged on a mossy branch, surrounded by deep green foliage bokeh, morning mist, 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
+    "description": "Discover the incredible Australian frog that can shift its colors on demand to evade predators in the wild. A true natural wonder!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#AnimalFacts",
+      "#Nature",
+      "#Science",
+      "#Wildlife",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "This Australian frog has a mind-blowing color-shifting superpower! 🐸✨ #nature #animals #science #wildlife #didyouknow (Visuals generated with AI.)",
+    "hashtags": [
+      "#nature",
+      "#animals",
+      "#science",
+      "#wildlife",
+      "#didyouknow"
+    ]
+  }
+}

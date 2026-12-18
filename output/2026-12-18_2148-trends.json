@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "score": 624,
+      "url": "https://project-elyx.github.io/ATor/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "score": 47,
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    },
+    {
+      "source": "hackernews",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "score": 52,
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "score": 87,
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "source": "hackernews",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "score": 130,
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "source": "hackernews",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "score": 343,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini Helium",
+      "score": 495,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "source": "hackernews",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "score": 236,
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "source": "hackernews",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "score": 131,
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Future of Libjpeg-Turbo",
+      "score": 204,
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic's Rattle Language",
+      "score": 463,
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Love APL and Tacit Programming [video]",
+      "score": 16,
+      "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck"
+    },
+    {
+      "source": "hackernews",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "score": 637,
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "source": "hackernews",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 428,
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "source": "hackernews",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "score": 127,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+    },
+    {
+      "source": "science_daily",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "student loans",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mls cup final",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "chipper jones",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "beyonce",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "college playoff schedule",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "texas high school football state championship 2026",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "amc movies",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "daniela amodei net worth",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "supervolcano",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "johnny depp new netflix project",
+      "traffic": "1000+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

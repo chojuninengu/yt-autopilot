@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-  "why_viral": "It taps into the awe of the deep universe, offering a rare window back in time to the absolute dawn of creation, entirely untouched by the chemical evolution of subsequent star generations.",
-  "core_idea": "Astronomers stumbled upon an ancient galaxy that is almost entirely devoid of heavy elements, acting like a pristine cosmic time capsule from the early universe.",
-  "video_title": "Astronomers Accidentally Found a Time Capsule Galaxy",
-  "script": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved. They discovered the most chemically pristine galaxy ever seen. While almost every corner of the cosmos is rich in heavy elements forged by generations of dead stars, this mysterious anomaly is practically pure primordial gas. It is a literal time capsule from the dawn of creation, completely untouched by cosmic history. Looking at it is like peering straight back to the edge of the Big Bang.",
+  "picked_trend": "This australian frog has a hidden color-shifting superpower",
+  "why_viral": "It combines an adorable animal with an astonishing, almost magical biological superpower that sounds like science fiction yet is 100% real.",
+  "core_idea": "An Australian frog that can dramatically shift its colors on demand to hide from predators using a newly discovered physiological mechanism.",
+  "video_title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
+  "script": "Meet the Australian frog that can completely change its body color right before your eyes. Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand. When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes. It is basically nature's ultimate shapeshifter, hiding in plain sight.",
   "scenes": [
     {
-      "narration": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved.",
+      "narration": "Meet the Australian frog that can completely change its body color right before your eyes.",
       "visual_keywords": [
-        "astronomers",
-        "telescope",
-        "deep space"
+        "australian frog",
+        "color changing",
+        "amphibian"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of modern high-tech observatory dome under a starry night sky, brilliant glowing nebulae swirling above, realistic lighting, highly detailed, no text.",
+      "image_prompt": "Macro 3D cinematic shot of a vibrant Australian tree frog sitting on a lush green leaf, transitioning its skin color from bright green to mottled brown, dramatic natural forest lighting, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "They discovered the most chemically pristine galaxy ever seen, floating silently in the dark void.",
+      "narration": "Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand.",
       "visual_keywords": [
-        "galaxy",
-        "cosmos",
-        "stars"
+        "scientific discovery",
+        "bioluminescence",
+        "wildlife"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a faint, ethereal, pale blue spiral galaxy glowing against the pitch-black void of deep space, distant stars twinkling softly, no text.",
-      "motion": "pan_left"
+      "image_prompt": "Close up cinematic shot of a unique frog resting on wet tree bark in an Australian rainforest at dusk, glowing with shifting microscopic pigment patterns across its skin, vertical 9:16",
+      "motion": "pan_right"
     },
     {
-      "narration": "While almost every corner of the cosmos is rich in heavy elements forged by dead stars, this anomaly is pure primordial gas.",
+      "narration": "When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes.",
       "visual_keywords": [
-        "nebula",
-        "gas cloud",
-        "universe"
+        "chameleon skin",
+        "nature camouflage",
+        "forest wildlife"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a vast translucent gas cloud glowing with soft internal light in deep space, absolutely zero heavy star dust or metallic debris, no text.",
+      "image_prompt": "Cinematic vertical shot of an Australian frog shifting its camouflage against a textured wooden background, crisp detail on amphibian skin cells and texture, moody lighting, 9:16",
       "motion": "zoom_out"
     },
     {
-      "narration": "It is a literal time capsule from the dawn of creation, completely untouched by cosmic history.",
+      "narration": "It is basically nature's ultimate shapeshifter, hiding in plain sight.",
       "visual_keywords": [
-        "time capsule",
-        "ancient space",
-        "cosmic dawn"
+        "shapeshifter",
+        "wildlife wonder",
+        "hidden animal"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a glowing ethereal sphere of pure light suspended in deep space, casting rays across ancient stellar formations, no text.",
-      "motion": "pan_right"
+      "image_prompt": "Stunning vertical cinematic shot of a tiny colorful frog perfectly camouflaged on a mossy branch, surrounded by deep green foliage bokeh, morning mist, 9:16",
+      "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "The Most Pristine Galaxy Ever Discovered Is a Cosmic Time Capsule",
-    "description": "Astronomers have accidentally stumbled upon a galaxy so chemically pristine that it rewrites what we know about the early universe. Discover how this primordial time capsule gives us a window straight back to the Big Bang.\n\nVisuals generated with AI.",
+    "title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
+    "description": "Discover the incredible Australian frog that can shift its colors on demand to evade predators in the wild. A true natural wonder!\n\nVisuals generated with AI.",
     "hashtags": [
-      "Astronomy",
-      "Space",
-      "Science",
-      "Universe",
-      "Curiosity"
+      "#AnimalFacts",
+      "#Nature",
+      "#Science",
+      "#Wildlife",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "They found a galaxy that shouldn't even exist! 🌌✨ #space #astronomy #science #cosmos #mindblown (Visuals generated with AI.)",
+    "caption": "This Australian frog has a mind-blowing color-shifting superpower! 🐸✨ #nature #animals #science #wildlife #didyouknow (Visuals generated with AI.)",
     "hashtags": [
-      "space",
-      "astronomy",
-      "science",
-      "cosmos",
-      "curiosity"
+      "#nature",
+      "#animals",
+      "#science",
+      "#wildlife",
+      "#didyouknow"
     ]
   }
 }
