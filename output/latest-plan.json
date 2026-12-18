@@ -1,67 +1,70 @@
 {
-  "picked_trend": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-  "why_viral": "The combination of a bizarre colloquial name, deep evolutionary mystery, and the dawn of animal life creates an immediate double-take effect that drives high engagement and curiosity.",
-  "core_idea": "Fossilized ancient priapulid worms—colloquially known as penis worms—are revealing surprising genetic blueprints from the very origin of animal life.",
-  "video_title": "The Bizarre Ancient Worms Holding Earth's Oldest Secrets",
-  "script": "Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms. Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself. Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved. It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.",
+  "picked_trend": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+  "why_viral": "It taps into the awe of the deep universe, offering a rare window back in time to the absolute dawn of creation, entirely untouched by the chemical evolution of subsequent star generations.",
+  "core_idea": "Astronomers stumbled upon an ancient galaxy that is almost entirely devoid of heavy elements, acting like a pristine cosmic time capsule from the early universe.",
+  "video_title": "Astronomers Accidentally Found a Time Capsule Galaxy",
+  "script": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved. They discovered the most chemically pristine galaxy ever seen. While almost every corner of the cosmos is rich in heavy elements forged by generations of dead stars, this mysterious anomaly is practically pure primordial gas. It is a literal time capsule from the dawn of creation, completely untouched by cosmic history. Looking at it is like peering straight back to the edge of the Big Bang.",
   "scenes": [
     {
-      "narration": "Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms.",
+      "narration": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved.",
       "visual_keywords": [
-        "ancient fossil",
-        "prehistoric ocean"
+        "astronomers",
+        "telescope",
+        "deep space"
       ],
-      "image_prompt": "Cinematic 3D vertical view of an ancient fossilized worm embedded in dark prehistoric rock strata, illuminated by a dramatic moody blue light, hyper-detailed textures, photorealistic, 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of modern high-tech observatory dome under a starry night sky, brilliant glowing nebulae swirling above, realistic lighting, highly detailed, no text.",
       "motion": "zoom_in"
     },
     {
-      "narration": "Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself.",
+      "narration": "They discovered the most chemically pristine galaxy ever seen, floating silently in the dark void.",
       "visual_keywords": [
-        "evolution",
-        "underwater prehistoric"
+        "galaxy",
+        "cosmos",
+        "stars"
       ],
-      "image_prompt": "Cinematic 3D vertical view of a strange primitive worm-like creature swimming in a murky, ancient prehistoric ocean filled with dramatic volumetric lighting, highly detailed, 9:16",
-      "pan_direction": "pan_left",
+      "image_prompt": "Cinematic vertical 9:16 shot of a faint, ethereal, pale blue spiral galaxy glowing against the pitch-black void of deep space, distant stars twinkling softly, no text.",
       "motion": "pan_left"
     },
     {
-      "narration": "Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved.",
+      "narration": "While almost every corner of the cosmos is rich in heavy elements forged by dead stars, this anomaly is pure primordial gas.",
       "visual_keywords": [
-        "scientific laboratory",
-        "DNA genetics"
+        "nebula",
+        "gas cloud",
+        "universe"
       ],
-      "image_prompt": "Cinematic 3D vertical view of modern scientific laboratory equipment analyzing glowing biological strands and ancient fossil fragments, neon blue and gold glow, high tech, 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a vast translucent gas cloud glowing with soft internal light in deep space, absolutely zero heavy star dust or metallic debris, no text.",
       "motion": "zoom_out"
     },
     {
-      "narration": "It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.",
+      "narration": "It is a literal time capsule from the dawn of creation, completely untouched by cosmic history.",
       "visual_keywords": [
-        "glowing blueprint",
-        "evolutionary tree"
+        "time capsule",
+        "ancient space",
+        "cosmic dawn"
       ],
-      "image_prompt": "Cinematic 3D vertical view of an abstract glowing evolutionary network branching out from ancient sea fossils into complex life forms, dark background, vivid colors, 9:16",
-      "motion": "shake"
+      "image_prompt": "Cinematic vertical 9:16 shot of a glowing ethereal sphere of pure light suspended in deep space, casting rays across ancient stellar formations, no text.",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The Bizarre Ancient Worms Holding Earth's Oldest Secrets",
-    "description": "Discover how ancient fossilized 'penis worms' are helping scientists unlock the deepest genetic secrets from the dawn of animal life on Earth.\n\nVisuals generated with AI.",
+    "title": "The Most Pristine Galaxy Ever Discovered Is a Cosmic Time Capsule",
+    "description": "Astronomers have accidentally stumbled upon a galaxy so chemically pristine that it rewrites what we know about the early universe. Discover how this primordial time capsule gives us a window straight back to the Big Bang.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Science",
-      "#Paleontology",
-      "#Evolution",
-      "#History",
-      "#Shorts"
+      "Astronomy",
+      "Space",
+      "Science",
+      "Universe",
+      "Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "These bizarre ancient creatures hold the secret blueprints of animal life! 🪱✨ #science #evolution #history #mindblown #learnontiktok (Visuals generated with AI.)",
+    "caption": "They found a galaxy that shouldn't even exist! 🌌✨ #space #astronomy #science #cosmos #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#evolution",
-      "#history",
-      "#mindblown",
-      "#learnontiktok"
+      "space",
+      "astronomy",
+      "science",
+      "cosmos",
+      "curiosity"
     ]
   }
 }

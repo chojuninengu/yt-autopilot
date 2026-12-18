@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+  "why_viral": "It taps into the awe of the deep universe, offering a rare window back in time to the absolute dawn of creation, entirely untouched by the chemical evolution of subsequent star generations.",
+  "core_idea": "Astronomers stumbled upon an ancient galaxy that is almost entirely devoid of heavy elements, acting like a pristine cosmic time capsule from the early universe.",
+  "video_title": "Astronomers Accidentally Found a Time Capsule Galaxy",
+  "script": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved. They discovered the most chemically pristine galaxy ever seen. While almost every corner of the cosmos is rich in heavy elements forged by generations of dead stars, this mysterious anomaly is practically pure primordial gas. It is a literal time capsule from the dawn of creation, completely untouched by cosmic history. Looking at it is like peering straight back to the edge of the Big Bang.",
+  "scenes": [
+    {
+      "narration": "Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved.",
+      "visual_keywords": [
+        "astronomers",
+        "telescope",
+        "deep space"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of modern high-tech observatory dome under a starry night sky, brilliant glowing nebulae swirling above, realistic lighting, highly detailed, no text.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "They discovered the most chemically pristine galaxy ever seen, floating silently in the dark void.",
+      "visual_keywords": [
+        "galaxy",
+        "cosmos",
+        "stars"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a faint, ethereal, pale blue spiral galaxy glowing against the pitch-black void of deep space, distant stars twinkling softly, no text.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "While almost every corner of the cosmos is rich in heavy elements forged by dead stars, this anomaly is pure primordial gas.",
+      "visual_keywords": [
+        "nebula",
+        "gas cloud",
+        "universe"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a vast translucent gas cloud glowing with soft internal light in deep space, absolutely zero heavy star dust or metallic debris, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is a literal time capsule from the dawn of creation, completely untouched by cosmic history.",
+      "visual_keywords": [
+        "time capsule",
+        "ancient space",
+        "cosmic dawn"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a glowing ethereal sphere of pure light suspended in deep space, casting rays across ancient stellar formations, no text.",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Most Pristine Galaxy Ever Discovered Is a Cosmic Time Capsule",
+    "description": "Astronomers have accidentally stumbled upon a galaxy so chemically pristine that it rewrites what we know about the early universe. Discover how this primordial time capsule gives us a window straight back to the Big Bang.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Astronomy",
+      "Space",
+      "Science",
+      "Universe",
+      "Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "They found a galaxy that shouldn't even exist! 🌌✨ #space #astronomy #science #cosmos #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "space",
+      "astronomy",
+      "science",
+      "cosmos",
+      "curiosity"
+    ]
+  }
+}

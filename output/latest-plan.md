@@ -1,34 +1,34 @@
-# The Bizarre Ancient Worms Holding Earth's Oldest Secrets
+# Astronomers Accidentally Found a Time Capsule Galaxy
 
-**Trend:** Ancient “penis worms” hold genetic secrets from the dawn of animal life
+**Trend:** Astronomers accidentally discover the most chemically pristine galaxy ever seen
 
-**Why it's viral:** The combination of a bizarre colloquial name, deep evolutionary mystery, and the dawn of animal life creates an immediate double-take effect that drives high engagement and curiosity.
+**Why it's viral:** It taps into the awe of the deep universe, offering a rare window back in time to the absolute dawn of creation, entirely untouched by the chemical evolution of subsequent star generations.
 
-**Core idea:** Fossilized ancient priapulid worms—colloquially known as penis worms—are revealing surprising genetic blueprints from the very origin of animal life.
+**Core idea:** Astronomers stumbled upon an ancient galaxy that is almost entirely devoid of heavy elements, acting like a pristine cosmic time capsule from the early universe.
 
 ## Script
-Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms. Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself. Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved. It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.
+Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved. They discovered the most chemically pristine galaxy ever seen. While almost every corner of the cosmos is rich in heavy elements forged by generations of dead stars, this mysterious anomaly is practically pure primordial gas. It is a literal time capsule from the dawn of creation, completely untouched by cosmic history. Looking at it is like peering straight back to the edge of the Big Bang.
 
 ## Scenes
-1. Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms.  
-   _visuals: ancient fossil, prehistoric ocean_
-2. Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself.  
-   _visuals: evolution, underwater prehistoric_
-3. Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved.  
-   _visuals: scientific laboratory, DNA genetics_
-4. It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.  
-   _visuals: glowing blueprint, evolutionary tree_
+1. Astronomers just accidentally found something floating in deep space that breaks our understanding of how the universe evolved.  
+   _visuals: astronomers, telescope, deep space_
+2. They discovered the most chemically pristine galaxy ever seen, floating silently in the dark void.  
+   _visuals: galaxy, cosmos, stars_
+3. While almost every corner of the cosmos is rich in heavy elements forged by dead stars, this anomaly is pure primordial gas.  
+   _visuals: nebula, gas cloud, universe_
+4. It is a literal time capsule from the dawn of creation, completely untouched by cosmic history.  
+   _visuals: time capsule, ancient space, cosmic dawn_
 
 ## YouTube
-The Bizarre Ancient Worms Holding Earth's Oldest Secrets
+The Most Pristine Galaxy Ever Discovered Is a Cosmic Time Capsule
 
-Discover how ancient fossilized 'penis worms' are helping scientists unlock the deepest genetic secrets from the dawn of animal life on Earth.
+Astronomers have accidentally stumbled upon a galaxy so chemically pristine that it rewrites what we know about the early universe. Discover how this primordial time capsule gives us a window straight back to the Big Bang.
 
 Visuals generated with AI.
 
-#Science #Paleontology #Evolution #History #Shorts
+#Astronomy #Space #Science #Universe #Curiosity
 
 ## TikTok
-These bizarre ancient creatures hold the secret blueprints of animal life! 🪱✨ #science #evolution #history #mindblown #learnontiktok (Visuals generated with AI.)
+They found a galaxy that shouldn't even exist! 🌌✨ #space #astronomy #science #cosmos #mindblown (Visuals generated with AI.)
 
-#science #evolution #history #mindblown #learnontiktok
+#space #astronomy #science #cosmos #curiosity
