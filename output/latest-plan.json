@@ -1,70 +1,67 @@
 {
-  "picked_trend": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-  "why_viral": "It introduces a bizarre real-life creature that blurs the lines between plant and animal biology, offering a jaw-dropping evolutionary twist and a potential secret weapon against climate change.",
-  "core_idea": "An extraordinary newly discovered Arctic microbe hunts and eats like an animal while capturing carbon dioxide like a plant, defying traditional biological classification.",
-  "video_title": "The Bizarre Arctic Microbe That Breaks Biology",
-  "script": "Deep in the freezing Arctic, scientists just found a microscopic lifeform that completely breaks the rules of biology. It does something no living creature should be able to do at the same time. It hunts and eats other organisms like an animal, but it also sucks carbon out of the air like a plant. Researchers are calling it a metabolic hybrid, a living paradox hidden in ice that could completely change how we look at evolution and climate defense.",
+  "picked_trend": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+  "why_viral": "The combination of a bizarre colloquial name, deep evolutionary mystery, and the dawn of animal life creates an immediate double-take effect that drives high engagement and curiosity.",
+  "core_idea": "Fossilized ancient priapulid worms—colloquially known as penis worms—are revealing surprising genetic blueprints from the very origin of animal life.",
+  "video_title": "The Bizarre Ancient Worms Holding Earth's Oldest Secrets",
+  "script": "Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms. Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself. Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved. It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.",
   "scenes": [
     {
-      "narration": "Deep in the freezing Arctic, scientists just found a microscopic lifeform that completely breaks the rules of biology.",
+      "narration": "Deep beneath the ocean floor lie the bizarre fossils of creatures colloquially known as penis worms.",
       "visual_keywords": [
-        "arctic ice",
-        "frozen landscape",
-        "underwater microscope"
+        "ancient fossil",
+        "prehistoric ocean"
       ],
-      "image_prompt": "Extreme close-up 3D cinematic shot of a vast frozen Arctic landscape at twilight, dramatic blue ice textures, cinematic lighting, vertical 9:16, highly detailed, no text.",
+      "image_prompt": "Cinematic 3D vertical view of an ancient fossilized worm embedded in dark prehistoric rock strata, illuminated by a dramatic moody blue light, hyper-detailed textures, photorealistic, 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "It does something no living creature should be able to do at the same time.",
+      "narration": "Far from being a weird footnote, these ancient animals date back to the dawn of animal life itself.",
       "visual_keywords": [
-        "microscopic organism",
-        "glowing cells",
-        "scientific laboratory"
+        "evolution",
+        "underwater prehistoric"
       ],
-      "image_prompt": "A stunning 3D cinematic microscopic view of a bizarre glowing single-celled organism with complex structures, dark background with subtle bioluminescent particles, vertical 9:16, no text.",
+      "image_prompt": "Cinematic 3D vertical view of a strange primitive worm-like creature swimming in a murky, ancient prehistoric ocean filled with dramatic volumetric lighting, highly detailed, 9:16",
+      "pan_direction": "pan_left",
       "motion": "pan_left"
     },
     {
-      "narration": "It hunts and eats other organisms like an animal, but it also sucks carbon out of the air like a plant.",
+      "narration": "Scientists are now uncovering their hidden genetic secrets, revealing how the earliest complex creatures on Earth survived and evolved.",
       "visual_keywords": [
-        "carbon capture",
-        "cellular feeding",
-        "nature mystery"
+        "scientific laboratory",
+        "DNA genetics"
       ],
-      "image_prompt": "A cinematic 3D macro visualization of microscopic tendrils capturing glowing carbon dioxide molecules in a freezing water environment, vivid colors, vertical 9:16, no text.",
+      "image_prompt": "Cinematic 3D vertical view of modern scientific laboratory equipment analyzing glowing biological strands and ancient fossil fragments, neon blue and gold glow, high tech, 9:16",
       "motion": "zoom_out"
     },
     {
-      "narration": "Researchers are calling it a living paradox hidden in ice that could completely change how we look at evolution.",
+      "narration": "It turns out these bizarre survivors hold the blueprint for how complex bodies first formed.",
       "visual_keywords": [
-        "ice core sample",
-        "scientist analyzing",
-        "evolutionary biology"
+        "glowing blueprint",
+        "evolutionary tree"
       ],
-      "image_prompt": "A glowing ice core sample resting on a high-tech laboratory table, illuminated by cool blue and amber light, highly detailed 3D cinematic render, vertical 9:16, no text.",
+      "image_prompt": "Cinematic 3D vertical view of an abstract glowing evolutionary network branching out from ancient sea fossils into complex life forms, dark background, vivid colors, 9:16",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Bizarre Arctic Microbe That Breaks Biology",
-    "description": "Scientists in the Arctic have discovered a strange new microbe that eats like an animal and captures carbon like a plant. This living paradox is rewriting biology textbooks.\n\nVisuals generated with AI.",
+    "title": "The Bizarre Ancient Worms Holding Earth's Oldest Secrets",
+    "description": "Discover how ancient fossilized 'penis worms' are helping scientists unlock the deepest genetic secrets from the dawn of animal life on Earth.\n\nVisuals generated with AI.",
     "hashtags": [
-      "science",
-      "biology",
-      "arctic",
-      "microbe",
-      "nature"
+      "#Science",
+      "#Paleontology",
+      "#Evolution",
+      "#History",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "This bizarre Arctic microbe hunts like an animal AND captures carbon like a plant 🧊🧬 #science #biology #arctic #microscope #didyouknow (Visuals generated with AI.)",
+    "caption": "These bizarre ancient creatures hold the secret blueprints of animal life! 🪱✨ #science #evolution #history #mindblown #learnontiktok (Visuals generated with AI.)",
     "hashtags": [
-      "science",
-      "biology",
-      "arctic",
-      "microbe",
-      "nature"
+      "#science",
+      "#evolution",
+      "#history",
+      "#mindblown",
+      "#learnontiktok"
     ]
   }
 }
