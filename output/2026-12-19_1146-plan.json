@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Honeybee semen contains a secret weapon against a deadly parasite",
+  "why_viral": "It combines high-stakes biology, a shocking counter-intuitive premise (honeybee reproduction hiding a deadly weapon), and high fascination value for nature-loving audiences.",
+  "core_idea": "Scientists discovered that honeybee semen isn't just for reproduction; it actively contains a specialized chemical weapon that defends against one of the world's most devastating bee parasites.",
+  "video_title": "The Secret Weapon Hiding Inside Honeybees",
+  "script": "Inside every hive, a microscopic chemical war is happening. Scientists just discovered that honeybee semen contains a secret defense weapon. It doesn't just fertilize; it actively destroys one of the deadliest bee parasites on Earth. Nature's most complex security system was hiding right under our noses all along.",
+  "scenes": [
+    {
+      "narration": "Inside every hive, a microscopic chemical war is happening.",
+      "visual_keywords": [
+        "honeybees",
+        "hive",
+        "macro"
+      ],
+      "image_prompt": "Cinematic macro shot of honeybees clustered tightly inside a wooden hive illuminated by warm golden sunlight, highly detailed wings and texture, photorealistic 9:16 vertical",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just discovered that honeybee semen contains a secret defense weapon.",
+      "visual_keywords": [
+        "laboratory",
+        "science",
+        "microscope"
+      ],
+      "image_prompt": "High-tech scientific laboratory with glowing blue microscope equipment and digital data displays in the background, cinematic lighting, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "It doesn't just fertilize; it actively destroys one of the deadliest bee parasites on Earth.",
+      "visual_keywords": [
+        "parasite",
+        "biology",
+        "nature"
+      ],
+      "image_prompt": "Dramatic macro visualization of microscopic biological defense mechanisms and organic structures interacting in stunning detail, bioluminescent glow, 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Nature's most complex security system was hiding right under our noses all along.",
+      "visual_keywords": [
+        "honeycomb",
+        "golden",
+        "nature"
+      ],
+      "image_prompt": "Breathtaking macro view of a golden honeycomb glowing under soft natural light, intricate geometric wax patterns, 9:16 vertical format",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Secret Weapon Hiding Inside Honeybees",
+    "description": "Scientists made an incredible discovery: honeybee semen contains a built-in defense mechanism that targets deadly parasites. Learn how nature protects its own.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Biology",
+      "#Nature",
+      "#Shorts",
+      "#Discovery"
+    ]
+  },
+  "tiktok": {
+    "caption": "You won't believe what's hiding inside honeybee biology! 🐝🔬 (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#biology",
+      "#honeybees",
+      "#didyouknow",
+      "#nature"
+    ]
+  }
+}
