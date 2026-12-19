@@ -1,0 +1,72 @@
+{
+  "picked_trend": "Brilliant computer chip Diné weaving",
+  "why_viral": "It bridges advanced modern technology and ancient indigenous art forms in a way that feels completely unexpected and mind-blowing, captivating design and tech lovers alike.",
+  "core_idea": "Navajo weavers masterfully translated complex microprocessor circuit layouts into traditional, hand-woven textile patterns.",
+  "video_title": "The Microchip Woven Into Ancient Navajo Art",
+  "script": "Imagine holding a piece of advanced computer technology, but instead of silicon and glass, it is made entirely of wool. In a stunning blend of ancient heritage and modern tech, traditional Diné weavers achieved the impossible. They hand-wove the intricate, microscopic layout of a legendary computer chip into a textile masterpiece. Every logic gate and transistor pathway was mapped out using generations-old weaving geometry. It proves that human ingenuity transcends mediums, merging ancient tradition with the digital age.",
+  "scenes": [
+    {
+      "narration": "Imagine holding a piece of advanced computer technology, but instead of silicon and glass, it is made entirely of wool.",
+      "visual_keywords": [
+        "wool textile",
+        "computer chip",
+        "ancient loom"
+      ],
+      "image_prompt": "A close up cinematic shot of a traditional hand-woven textile made from rich colored wool, featuring intricate geometric patterns, vertical 9:16, highly detailed textures, dramatic lighting",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "In a stunning blend of ancient heritage and modern tech, traditional Diné weavers achieved the impossible.",
+      "visual_keywords": [
+        "weaving loom",
+        "indigenous art",
+        "intricate patterns"
+      ],
+      "image_prompt": "An artistic overhead shot of a wooden loom with colorful yarn strings stretched tightly, traditional weaving in progress, sunlit rustic studio, vertical 9:16, highly detailed",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "They hand-wove the intricate, microscopic layout of a legendary computer chip into a textile masterpiece.",
+      "visual_keywords": [
+        "microprocessor",
+        "circuit board",
+        "woven rug"
+      ],
+      "image_prompt": "A macro cinematic shot showing fine wool threads forming geometric pathways that look like complex microscopic computer circuits, vertical 9:16, dramatic shadows and highlights",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Every logic gate and transistor pathway was mapped out using generations-old weaving geometry. It proves that human ingenuity transcends mediums.",
+      "visual_keywords": [
+        "geometry",
+        "handicraft",
+        "digital age"
+      ],
+      "image_prompt": "A beautiful cinematic portrait of a traditional textile blanket hanging against a textured wall, glowing under warm museum lighting, vertical 9:16, masterpiece composition",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "When Ancient Weavers Rebuilt a Computer Chip",
+    "description": "Discover how traditional Diné weavers turned the intricate circuit layout of a computer microprocessor into a stunning, hand-woven masterpiece.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Technology",
+      "Art",
+      "History",
+      "Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "They turned a computer chip into a woven masterpiece! 🤯🧵 #technology #art #history #weaving (Visuals generated with AI.)",
+    "hashtags": [
+      "technology",
+      "art",
+      "history",
+      "mindblowing"
+    ]
+  }
+}
