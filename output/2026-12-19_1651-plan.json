@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+  "why_viral": "It tackles a massive global desire (saying goodbye to plastic) with a mind-bending, futuristic-sounding material science breakthrough that sounds like science fiction but is totally real.",
+  "core_idea": "Scientists have grown a revolutionary new organic supermaterial that matches the strength of metal while potentially replacing conventional plastics.",
+  "video_title": "Scientists Just Grew a Supermaterial That Beats Metal",
+  "script": "What if the plastic pollution crisis could be solved by a material stronger than metal, yet grown entirely in a lab? Scientists have just engineered a brand-new supermaterial that shatters traditional limits. By rethinking how biological structures bind together at a microscopic level, they have unlocked a matrix that defies normal physics. It is flexible, incredibly lightweight, and boasts a tensile strength that rivals structural steel. This could completely eliminate our reliance on petroleum-based plastics forever.",
+  "scenes": [
+    {
+      "narration": "What if the plastic pollution crisis could be solved by a material stronger than metal, yet grown entirely in a lab?",
+      "visual_keywords": [
+        "futuristic laboratory",
+        "glowing green material",
+        "science breakthrough"
+      ],
+      "image_prompt": "A dimly lit high-tech laboratory with glowing blue and green bio-reactors, cinematic vertical 9:16 lighting, hyper-detailed",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists have just engineered a brand-new supermaterial that shatters traditional limits.",
+      "visual_keywords": [
+        "molecular structure",
+        "microscopic view",
+        "advanced chemistry"
+      ],
+      "image_prompt": "An intricate microscopic visualization of self-assembling organic polymer chains glowing with vibrant neon light, 3D cinematic render, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "By rethinking how biological structures bind together at a microscopic level, they have unlocked a matrix that defies normal physics.",
+      "visual_keywords": [
+        "futuristic alloy",
+        "nanotechnology",
+        "glowing matrix"
+      ],
+      "image_prompt": "A futuristic geometric lattice structure bending under intense pressure without breaking, cinematic studio lighting, vertical 9:16",
+      "motion": "shake",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is flexible, incredibly lightweight, and boasts a tensile strength that rivals structural steel. This could completely eliminate our reliance on petroleum-based plastics forever.",
+      "visual_keywords": [
+        "clean technology",
+        "sustainable future",
+        "eco friendly"
+      ],
+      "image_prompt": "A pristine futuristic cityscape integrated with glowing biophilic architecture under a clear blue sky, hyper-realistic, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Scientists Just Grew a Supermaterial That Beats Metal",
+    "description": "Researchers have grown a revolutionary organic supermaterial that matches the strength of metal and could spell the end of plastic. Discover how this incredible science breakthrough works!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Technology",
+      "#Innovation",
+      "#Future",
+      "#Materials"
+    ]
+  },
+  "tiktok": {
+    "caption": "Goodbye plastic? Scientists just grew a supermaterial stronger than metal! 🤯🧪 #science #innovation #tech #learning #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#innovation",
+      "#tech",
+      "#learning",
+      "#mindblown"
+    ]
+  }
+}

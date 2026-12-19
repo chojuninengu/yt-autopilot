@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Honeybee semen contains a secret weapon against a deadly parasite",
-  "why_viral": "It combines high-stakes biology, a shocking counter-intuitive premise (honeybee reproduction hiding a deadly weapon), and high fascination value for nature-loving audiences.",
-  "core_idea": "Scientists discovered that honeybee semen isn't just for reproduction; it actively contains a specialized chemical weapon that defends against one of the world's most devastating bee parasites.",
-  "video_title": "The Secret Weapon Hiding Inside Honeybees",
-  "script": "Inside every hive, a microscopic chemical war is happening. Scientists just discovered that honeybee semen contains a secret defense weapon. It doesn't just fertilize; it actively destroys one of the deadliest bee parasites on Earth. Nature's most complex security system was hiding right under our noses all along.",
+  "picked_trend": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+  "why_viral": "It tackles a massive global desire (saying goodbye to plastic) with a mind-bending, futuristic-sounding material science breakthrough that sounds like science fiction but is totally real.",
+  "core_idea": "Scientists have grown a revolutionary new organic supermaterial that matches the strength of metal while potentially replacing conventional plastics.",
+  "video_title": "Scientists Just Grew a Supermaterial That Beats Metal",
+  "script": "What if the plastic pollution crisis could be solved by a material stronger than metal, yet grown entirely in a lab? Scientists have just engineered a brand-new supermaterial that shatters traditional limits. By rethinking how biological structures bind together at a microscopic level, they have unlocked a matrix that defies normal physics. It is flexible, incredibly lightweight, and boasts a tensile strength that rivals structural steel. This could completely eliminate our reliance on petroleum-based plastics forever.",
   "scenes": [
     {
-      "narration": "Inside every hive, a microscopic chemical war is happening.",
+      "narration": "What if the plastic pollution crisis could be solved by a material stronger than metal, yet grown entirely in a lab?",
       "visual_keywords": [
-        "honeybees",
-        "hive",
-        "macro"
+        "futuristic laboratory",
+        "glowing green material",
+        "science breakthrough"
       ],
-      "image_prompt": "Cinematic macro shot of honeybees clustered tightly inside a wooden hive illuminated by warm golden sunlight, highly detailed wings and texture, photorealistic 9:16 vertical",
+      "image_prompt": "A dimly lit high-tech laboratory with glowing blue and green bio-reactors, cinematic vertical 9:16 lighting, hyper-detailed",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just discovered that honeybee semen contains a secret defense weapon.",
+      "narration": "Scientists have just engineered a brand-new supermaterial that shatters traditional limits.",
       "visual_keywords": [
-        "laboratory",
-        "science",
-        "microscope"
+        "molecular structure",
+        "microscopic view",
+        "advanced chemistry"
       ],
-      "image_prompt": "High-tech scientific laboratory with glowing blue microscope equipment and digital data displays in the background, cinematic lighting, vertical 9:16",
-      "motion": "pan_left"
+      "image_prompt": "An intricate microscopic visualization of self-assembling organic polymer chains glowing with vibrant neon light, 3D cinematic render, vertical 9:16",
+      "motion": "pan_right"
     },
     {
-      "narration": "It doesn't just fertilize; it actively destroys one of the deadliest bee parasites on Earth.",
+      "narration": "By rethinking how biological structures bind together at a microscopic level, they have unlocked a matrix that defies normal physics.",
       "visual_keywords": [
-        "parasite",
-        "biology",
-        "nature"
+        "futuristic alloy",
+        "nanotechnology",
+        "glowing matrix"
       ],
-      "image_prompt": "Dramatic macro visualization of microscopic biological defense mechanisms and organic structures interacting in stunning detail, bioluminescent glow, 9:16",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "Nature's most complex security system was hiding right under our noses all along.",
-      "visual_keywords": [
-        "honeycomb",
-        "golden",
-        "nature"
-      ],
-      "image_prompt": "Breathtaking macro view of a golden honeycomb glowing under soft natural light, intricate geometric wax patterns, 9:16 vertical format",
+      "image_prompt": "A futuristic geometric lattice structure bending under intense pressure without breaking, cinematic studio lighting, vertical 9:16",
       "motion": "shake"
+    },
+    {
+      "narration": "It is flexible, incredibly lightweight, and boasts a tensile strength that rivals structural steel. This could completely eliminate our reliance on petroleum-based plastics forever.",
+      "visual_keywords": [
+        "clean technology",
+        "sustainable future",
+        "eco friendly"
+      ],
+      "image_prompt": "A pristine futuristic cityscape integrated with glowing biophilic architecture under a clear blue sky, hyper-realistic, vertical 9:16",
+      "motion": "zoom_out"
     }
   ],
   "youtube": {
-    "title": "The Secret Weapon Hiding Inside Honeybees",
-    "description": "Scientists made an incredible discovery: honeybee semen contains a built-in defense mechanism that targets deadly parasites. Learn how nature protects its own.\n\nVisuals generated with AI.",
+    "title": "Scientists Just Grew a Supermaterial That Beats Metal",
+    "description": "Researchers have grown a revolutionary organic supermaterial that matches the strength of metal and could spell the end of plastic. Discover how this incredible science breakthrough works!\n\nVisuals generated with AI.",
     "hashtags": [
       "#Science",
-      "#Biology",
-      "#Nature",
-      "#Shorts",
-      "#Discovery"
+      "#Technology",
+      "#Innovation",
+      "#Future",
+      "#Materials"
     ]
   },
   "tiktok": {
-    "caption": "You won't believe what's hiding inside honeybee biology! 🐝🔬 (Visuals generated with AI.)",
+    "caption": "Goodbye plastic? Scientists just grew a supermaterial stronger than metal! 🤯🧪 #science #innovation #tech #learning #mindblown (Visuals generated with AI.)",
     "hashtags": [
       "#science",
-      "#biology",
-      "#honeybees",
-      "#didyouknow",
-      "#nature"
+      "#innovation",
+      "#tech",
+      "#learning",
+      "#mindblown"
     ]
   }
 }
