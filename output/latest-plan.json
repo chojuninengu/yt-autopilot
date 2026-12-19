@@ -1,70 +1,70 @@
 {
-  "picked_trend": "This australian frog has a hidden color-shifting superpower",
-  "why_viral": "It combines an adorable animal with an astonishing, almost magical biological superpower that sounds like science fiction yet is 100% real.",
-  "core_idea": "An Australian frog that can dramatically shift its colors on demand to hide from predators using a newly discovered physiological mechanism.",
-  "video_title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
-  "script": "Meet the Australian frog that can completely change its body color right before your eyes. Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand. When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes. It is basically nature's ultimate shapeshifter, hiding in plain sight.",
+  "picked_trend": "Foxfire is the key to this wooden necklace's green glow",
+  "why_viral": "It blends ancient folklore with a mesmerizing real-world biological phenomenon—glowing wood—creating a fairytale aesthetic that looks pure magic but is entirely natural science.",
+  "core_idea": "Exploring 'foxfire', the bioluminescent phenomenon found in rotting wood caused by fungi, and how ancient humans and nature use this eerie green glow.",
+  "video_title": "Why This Ancient Wood Glows in the Dark",
+  "script": "If you walked through a dark forest centuries ago and saw this glowing green wood, you would think it was magic. But it is pure biology. This eerie green light is called foxfire, and it is caused by a fungus that literally eats wood and emits light as a byproduct. Long before electricity, people used strips of glowing timber to light their way through pitch-black tunnels and mines. It is nature's own eerie neon light show, hidden right inside ordinary logs.",
   "scenes": [
     {
-      "narration": "Meet the Australian frog that can completely change its body color right before your eyes.",
+      "narration": "If you walked through a dark forest centuries ago and saw this glowing green wood, you would think it was magic.",
       "visual_keywords": [
-        "australian frog",
-        "color changing",
-        "amphibian"
+        "glowing wood",
+        "dark forest",
+        "bioluminescence"
       ],
-      "image_prompt": "Macro 3D cinematic shot of a vibrant Australian tree frog sitting on a lush green leaf, transitioning its skin color from bright green to mottled brown, dramatic natural forest lighting, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark mystical forest floor at night, featuring a fallen log emitting a vibrant eerie green bioluminescent glow, mossy bark, atmospheric fog, hyper-detailed nature photography",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists discovered this master of disguise uses a hidden physiological superpower to shift hues on demand.",
+      "narration": "This eerie green light is called foxfire, and it is caused by a fungus that literally eats wood and emits light as a byproduct.",
       "visual_keywords": [
-        "scientific discovery",
-        "bioluminescence",
-        "wildlife"
+        "fungus glow",
+        "microscopic view",
+        "glowing fibers"
       ],
-      "image_prompt": "Close up cinematic shot of a unique frog resting on wet tree bark in an Australian rainforest at dusk, glowing with shifting microscopic pigment patterns across its skin, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 close-up of decaying wooden fibers interwoven with glowing neon green fungal mycelium strands in a dark woodland setting, macro photography, highly detailed",
       "motion": "pan_right"
     },
     {
-      "narration": "When threatened by predators, it doesn't just blend in. It actively alters its skin pigments in minutes.",
+      "narration": "Long before electricity, people used strips of glowing timber to light their way through pitch-black tunnels and mines.",
       "visual_keywords": [
-        "chameleon skin",
-        "nature camouflage",
-        "forest wildlife"
+        "ancient miners",
+        "torches",
+        "dark cave"
       ],
-      "image_prompt": "Cinematic vertical shot of an Australian frog shifting its camouflage against a textured wooden background, crisp detail on amphibian skin cells and texture, moody lighting, 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot inside a dark historical stone mine tunnel illuminated only by the soft eerie green glow of a wooden block held in a person's hand, dramatic lighting, moody atmosphere",
       "motion": "zoom_out"
     },
     {
-      "narration": "It is basically nature's ultimate shapeshifter, hiding in plain sight.",
+      "narration": "It is nature's own eerie neon light show, hidden right inside ordinary logs.",
       "visual_keywords": [
-        "shapeshifter",
-        "wildlife wonder",
-        "hidden animal"
+        "glowing log",
+        "magical nature",
+        "forest night"
       ],
-      "image_prompt": "Stunning vertical cinematic shot of a tiny colorful frog perfectly camouflaged on a mossy branch, surrounded by deep green foliage bokeh, morning mist, 9:16",
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a deep enchanted forest at night where multiple fallen tree branches radiate a soft, mesmerizing green light, beautiful natural wonder",
       "motion": "pan_left"
     }
   ],
   "youtube": {
-    "title": "The Australian Frog With a Real-Life Color-Shifting Superpower",
-    "description": "Discover the incredible Australian frog that can shift its colors on demand to evade predators in the wild. A true natural wonder!\n\nVisuals generated with AI.",
+    "title": "Why This Ancient Wood Glows in the Dark",
+    "description": "Discover the bizarre biological phenomenon of 'foxfire'—glowing wood powered by fungi that lit the way for ancient people long before electricity.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#AnimalFacts",
-      "#Nature",
-      "#Science",
-      "#Wildlife",
-      "#Shorts"
+      "science",
+      "nature",
+      "biology",
+      "curiosity",
+      "mysteries"
     ]
   },
   "tiktok": {
-    "caption": "This Australian frog has a mind-blowing color-shifting superpower! 🐸✨ #nature #animals #science #wildlife #didyouknow (Visuals generated with AI.)",
+    "caption": "Nature's original neon light. Would you carry a glowing piece of wood in the dark? #science #nature #bioluminescence #curiosity (Visuals generated with AI.)",
     "hashtags": [
-      "#nature",
-      "#animals",
-      "#science",
-      "#wildlife",
-      "#didyouknow"
+      "science",
+      "nature",
+      "bioluminescence",
+      "curiosity",
+      "didyouknow"
     ]
   }
 }

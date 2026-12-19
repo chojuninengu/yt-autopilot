@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Foxfire is the key to this wooden necklace's green glow",
+  "why_viral": "It blends ancient folklore with a mesmerizing real-world biological phenomenon—glowing wood—creating a fairytale aesthetic that looks pure magic but is entirely natural science.",
+  "core_idea": "Exploring 'foxfire', the bioluminescent phenomenon found in rotting wood caused by fungi, and how ancient humans and nature use this eerie green glow.",
+  "video_title": "Why This Ancient Wood Glows in the Dark",
+  "script": "If you walked through a dark forest centuries ago and saw this glowing green wood, you would think it was magic. But it is pure biology. This eerie green light is called foxfire, and it is caused by a fungus that literally eats wood and emits light as a byproduct. Long before electricity, people used strips of glowing timber to light their way through pitch-black tunnels and mines. It is nature's own eerie neon light show, hidden right inside ordinary logs.",
+  "scenes": [
+    {
+      "narration": "If you walked through a dark forest centuries ago and saw this glowing green wood, you would think it was magic.",
+      "visual_keywords": [
+        "glowing wood",
+        "dark forest",
+        "bioluminescence"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark mystical forest floor at night, featuring a fallen log emitting a vibrant eerie green bioluminescent glow, mossy bark, atmospheric fog, hyper-detailed nature photography",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "This eerie green light is called foxfire, and it is caused by a fungus that literally eats wood and emits light as a byproduct.",
+      "visual_keywords": [
+        "fungus glow",
+        "microscopic view",
+        "glowing fibers"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 close-up of decaying wooden fibers interwoven with glowing neon green fungal mycelium strands in a dark woodland setting, macro photography, highly detailed",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Long before electricity, people used strips of glowing timber to light their way through pitch-black tunnels and mines.",
+      "visual_keywords": [
+        "ancient miners",
+        "torches",
+        "dark cave"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot inside a dark historical stone mine tunnel illuminated only by the soft eerie green glow of a wooden block held in a person's hand, dramatic lighting, moody atmosphere",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is nature's own eerie neon light show, hidden right inside ordinary logs.",
+      "visual_keywords": [
+        "glowing log",
+        "magical nature",
+        "forest night"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a deep enchanted forest at night where multiple fallen tree branches radiate a soft, mesmerizing green light, beautiful natural wonder",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Why This Ancient Wood Glows in the Dark",
+    "description": "Discover the bizarre biological phenomenon of 'foxfire'—glowing wood powered by fungi that lit the way for ancient people long before electricity.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "nature",
+      "biology",
+      "curiosity",
+      "mysteries"
+    ]
+  },
+  "tiktok": {
+    "caption": "Nature's original neon light. Would you carry a glowing piece of wood in the dark? #science #nature #bioluminescence #curiosity (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "nature",
+      "bioluminescence",
+      "curiosity",
+      "didyouknow"
+    ]
+  }
+}
