@@ -1,0 +1,74 @@
+{
+  "picked_trend": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+  "why_viral": "It taps into the ultimate sci-fi question: could life exist on Mars? By revealing that a microscopic creature already on Earth possesses the bizarre superpower to endure Martian conditions for a millennium, it triggers deep curiosity about alien survival and extremophiles.",
+  "core_idea": "Tardigrades, Earth's indestructible water bears, can enter a cryptobiotic state that allows them to withstand radiation, absolute zero, and the harsh vacuum of Mars for over a thousand years.",
+  "video_title": "The Earth Creature That Can Survive Mars for 1,000 Years",
+  "script": "Meet Earth's ultimate immortal. While we search the cosmos for alien life, one microscopic creature living right under our feet could easily conquer Mars. Water bears, or tardigrades, are practically indestructible. When conditions turn deadly, they enter a bizarre state called cryptobiosis, shutting down their metabolism almost completely. Scientists discovered that in this frozen-animation state, tardigrades can withstand blistering radiation, the vacuum of space, and the brutal freezing temperatures of the Martian surface. Astrobiologists calculate they could survive there for over one thousand years. They aren't just surviving Earth. They're built for the stars.",
+  "scenes": [
+    {
+      "narration": "Meet Earth's ultimate immortal. While we search the cosmos for alien life, one microscopic creature living right under our feet could easily conquer Mars.",
+      "visual_keywords": [
+        "microscopic tardigrade",
+        "alien landscape",
+        "red planet"
+      ],
+      "image_prompt": "Cinematic 3D macro view of a microscopic tardigrade water bear standing on a dusty red Martian soil surface, glowing red planet horizon in the background, hyper-detailed texture, dramatic lighting, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Water bears, or tardigrades, are practically indestructible. When conditions turn deadly, they enter a bizarre state called cryptobiosis, shutting down their metabolism almost completely.",
+      "visual_keywords": [
+        "frozen animation",
+        "glowing cells",
+        "microscopic science"
+      ],
+      "image_prompt": "Futuristic scientific microscopic visualization of a water bear shutting down its cellular activity, glowing bioluminescent internal structures, dark blue and gold sci-fi lab aesthetic, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists discovered that in this frozen-animation state, tardigrades can withstand blistering radiation, the vacuum of space, and the brutal freezing temperatures of the Martian surface.",
+      "visual_keywords": [
+        "space radiation",
+        "harsh vacuum",
+        "stark planet"
+      ],
+      "image_prompt": "Stunning cinematic 3D shot of cosmic radiation rays hitting a desolate alien red landscape under a dark starry sky, ultra-realistic textures, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Astrobiologists calculate they could survive there for over one thousand years. They aren't just surviving Earth. They're built for the stars.",
+      "visual_keywords": [
+        "future Mars",
+        "starry cosmos",
+        "endurance"
+      ],
+      "image_prompt": "Breathtaking wide view of the red planet Mars shining brightly under a majestic galaxy of stars, futuristic sci-fi atmosphere, dramatic lighting, vertical 9:16",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Indestructible Creature That Can Survive Mars for 1,000 Years",
+    "description": "Discover the mind-bending biology of tardigrades—Earth's ultimate extremophiles that can enter cryptobiosis and survive the harsh conditions of Mars for a millennium.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Mars",
+      "#Tardigrade",
+      "#Space",
+      "#Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "This microscopic animal can survive on Mars for 1,000 years 🤯 #science #mars #tardigrade #space #learnontiktok (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#mars",
+      "#tardigrade",
+      "#space",
+      "#curiosity"
+    ]
+  }
+}
