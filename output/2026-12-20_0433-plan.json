@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "why_viral": "It touches upon human hibernation and rare medical phenomena that sound like science fiction yet are completely true, triggering instant fascination about human biology and survival.",
+  "core_idea": "A woman whose body naturally enters a profound hibernation-like metabolic slowdown every single winter for over three decades.",
+  "video_title": "The Woman Who Hibernated Every Winter",
+  "script": "Imagine your body shutting down its internal engine every single winter, just like a bear. For over thirty years, one woman experienced a profound hibernation-like state when the temperature dropped. Doctors discovered her metabolism and vital functions plunged into deep freeze mode. It challenges everything we thought we knew about human biology.",
+  "scenes": [
+    {
+      "narration": "Imagine your body shutting down its internal engine every single winter, just like a bear.",
+      "visual_keywords": [
+        "winter forest",
+        "hibernating bear",
+        "snowy landscape"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a snowy winter forest at twilight, cold blue tones, frost-covered trees, highly detailed 3D rendering, no text, no watermarks",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "For over thirty years, one woman experienced a profound hibernation-like state when the temperature dropped.",
+      "visual_keywords": [
+        "cozy bedroom",
+        "sleeping woman",
+        "winter frost"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a cozy bedroom lit by soft moonlight and a frost-covered window pane, warm blanket, quiet atmosphere, highly detailed 3D, no text, no watermarks",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Doctors discovered her metabolism and vital functions plunged into deep freeze mode.",
+      "visual_keywords": [
+        "medical lab",
+        "science monitors",
+        "metabolism scan"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech medical laboratory glowing with soft blue displays and biometric monitoring screens, mysterious and scientific mood, highly detailed 3D, no text, no watermarks",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It challenges everything we thought we knew about human biology.",
+      "visual_keywords": [
+        "human DNA",
+        "glowing mystery",
+        "medical breakthrough"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 abstract shot of glowing human biological pathways and cellular structures in deep focus, dark background with vibrant bioluminescent teal and gold highlights, no text, no watermarks",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Woman Who Hibernated Every Winter For 30 Years",
+    "description": "Discover the incredible true story of a woman whose body naturally entered a hibernation-like metabolic state every winter for over three decades.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "biology",
+      "curiosity",
+      "medicalmystery",
+      "shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "Human hibernation is real? Meet the woman who did it for 30 years! 🐻❄️ #science #biology #medicalmystery #curiosity #learnontiktok (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "biology",
+      "medicalmystery",
+      "curiosity",
+      "foryou"
+    ]
+  }
+}

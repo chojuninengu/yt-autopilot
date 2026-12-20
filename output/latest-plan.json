@@ -1,68 +1,70 @@
 {
-  "picked_trend": "Brilliant computer chip Diné weaving",
-  "why_viral": "It bridges advanced modern technology and ancient indigenous art forms in a way that feels completely unexpected and mind-blowing, captivating design and tech lovers alike.",
-  "core_idea": "Navajo weavers masterfully translated complex microprocessor circuit layouts into traditional, hand-woven textile patterns.",
-  "video_title": "The Microchip Woven Into Ancient Navajo Art",
-  "script": "Imagine holding a piece of advanced computer technology, but instead of silicon and glass, it is made entirely of wool. In a stunning blend of ancient heritage and modern tech, traditional Diné weavers achieved the impossible. They hand-wove the intricate, microscopic layout of a legendary computer chip into a textile masterpiece. Every logic gate and transistor pathway was mapped out using generations-old weaving geometry. It proves that human ingenuity transcends mediums, merging ancient tradition with the digital age.",
+  "picked_trend": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "why_viral": "It touches upon human hibernation and rare medical phenomena that sound like science fiction yet are completely true, triggering instant fascination about human biology and survival.",
+  "core_idea": "A woman whose body naturally enters a profound hibernation-like metabolic slowdown every single winter for over three decades.",
+  "video_title": "The Woman Who Hibernated Every Winter",
+  "script": "Imagine your body shutting down its internal engine every single winter, just like a bear. For over thirty years, one woman experienced a profound hibernation-like state when the temperature dropped. Doctors discovered her metabolism and vital functions plunged into deep freeze mode. It challenges everything we thought we knew about human biology.",
   "scenes": [
     {
-      "narration": "Imagine holding a piece of advanced computer technology, but instead of silicon and glass, it is made entirely of wool.",
+      "narration": "Imagine your body shutting down its internal engine every single winter, just like a bear.",
       "visual_keywords": [
-        "wool textile",
-        "computer chip",
-        "ancient loom"
+        "winter forest",
+        "hibernating bear",
+        "snowy landscape"
       ],
-      "image_prompt": "A close up cinematic shot of a traditional hand-woven textile made from rich colored wool, featuring intricate geometric patterns, vertical 9:16, highly detailed textures, dramatic lighting",
+      "image_prompt": "Cinematic vertical 9:16 shot of a snowy winter forest at twilight, cold blue tones, frost-covered trees, highly detailed 3D rendering, no text, no watermarks",
       "motion": "zoom_in"
     },
     {
-      "narration": "In a stunning blend of ancient heritage and modern tech, traditional Diné weavers achieved the impossible.",
+      "narration": "For over thirty years, one woman experienced a profound hibernation-like state when the temperature dropped.",
       "visual_keywords": [
-        "weaving loom",
-        "indigenous art",
-        "intricate patterns"
+        "cozy bedroom",
+        "sleeping woman",
+        "winter frost"
       ],
-      "image_prompt": "An artistic overhead shot of a wooden loom with colorful yarn strings stretched tightly, traditional weaving in progress, sunlit rustic studio, vertical 9:16, highly detailed",
+      "image_prompt": "Cinematic vertical 9:16 shot of a cozy bedroom lit by soft moonlight and a frost-covered window pane, warm blanket, quiet atmosphere, highly detailed 3D, no text, no watermarks",
       "motion": "pan_left"
     },
     {
-      "narration": "They hand-wove the intricate, microscopic layout of a legendary computer chip into a textile masterpiece.",
+      "narration": "Doctors discovered her metabolism and vital functions plunged into deep freeze mode.",
       "visual_keywords": [
-        "microprocessor",
-        "circuit board",
-        "woven rug"
+        "medical lab",
+        "science monitors",
+        "metabolism scan"
       ],
-      "image_prompt": "A macro cinematic shot showing fine wool threads forming geometric pathways that look like complex microscopic computer circuits, vertical 9:16, dramatic shadows and highlights",
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech medical laboratory glowing with soft blue displays and biometric monitoring screens, mysterious and scientific mood, highly detailed 3D, no text, no watermarks",
       "motion": "zoom_out"
     },
     {
-      "narration": "Every logic gate and transistor pathway was mapped out using generations-old weaving geometry. It proves that human ingenuity transcends mediums.",
+      "narration": "It challenges everything we thought we knew about human biology.",
       "visual_keywords": [
-        "geometry",
-        "handicraft",
-        "digital age"
+        "human DNA",
+        "glowing mystery",
+        "medical breakthrough"
       ],
-      "image_prompt": "A beautiful cinematic portrait of a traditional textile blanket hanging against a textured wall, glowing under warm museum lighting, vertical 9:16, masterpiece composition",
-      "motion": "pan_right"
+      "image_prompt": "Cinematic vertical 9:16 abstract shot of glowing human biological pathways and cellular structures in deep focus, dark background with vibrant bioluminescent teal and gold highlights, no text, no watermarks",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "When Ancient Weavers Rebuilt a Computer Chip",
-    "description": "Discover how traditional Diné weavers turned the intricate circuit layout of a computer microprocessor into a stunning, hand-woven masterpiece.\n\nVisuals generated with AI.",
+    "title": "The Woman Who Hibernated Every Winter For 30 Years",
+    "description": "Discover the incredible true story of a woman whose body naturally entered a hibernation-like metabolic state every winter for over three decades.\n\nVisuals generated with AI.",
     "hashtags": [
-      "Technology",
-      "Art",
-      "History",
-      "Shorts"
+      "science",
+      "biology",
+      "curiosity",
+      "medicalmystery",
+      "shorts"
     ]
   },
   "tiktok": {
-    "caption": "They turned a computer chip into a woven masterpiece! 🤯🧵 #technology #art #history #weaving (Visuals generated with AI.)",
+    "caption": "Human hibernation is real? Meet the woman who did it for 30 years! 🐻❄️ #science #biology #medicalmystery #curiosity #learnontiktok (Visuals generated with AI.)",
     "hashtags": [
-      "technology",
-      "art",
-      "history",
-      "mindblowing"
+      "science",
+      "biology",
+      "medicalmystery",
+      "curiosity",
+      "foryou"
     ]
   }
 }
