@@ -1,70 +1,80 @@
 {
-  "picked_trend": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-  "why_viral": "It taps into the ultimate sci-fi question: could life exist on Mars? By revealing that a microscopic creature already on Earth possesses the bizarre superpower to endure Martian conditions for a millennium, it triggers deep curiosity about alien survival and extremophiles.",
-  "core_idea": "Tardigrades, Earth's indestructible water bears, can enter a cryptobiotic state that allows them to withstand radiation, absolute zero, and the harsh vacuum of Mars for over a thousand years.",
-  "video_title": "The Earth Creature That Can Survive Mars for 1,000 Years",
-  "script": "Meet Earth's ultimate immortal. While we search the cosmos for alien life, one microscopic creature living right under our feet could easily conquer Mars. Water bears, or tardigrades, are practically indestructible. When conditions turn deadly, they enter a bizarre state called cryptobiosis, shutting down their metabolism almost completely. Scientists discovered that in this frozen-animation state, tardigrades can withstand blistering radiation, the vacuum of space, and the brutal freezing temperatures of the Martian surface. Astrobiologists calculate they could survive there for over one thousand years. They aren't just surviving Earth. They're built for the stars.",
+  "picked_trend": "Chemists turn carbon dioxide from the air into recyclable plastic",
+  "why_viral": "It tackles two massive global anxieties simultaneously—air pollution and the plastic crisis—by offering an unbelievable alchemy twist: pulling literal thin air to manufacture durable, recyclable materials.",
+  "core_idea": "Scientists have found a way to literally suck greenhouse gases right out of the sky and transform them into high-performance, endlessly recyclable plastic.",
+  "video_title": "Turning Thin Air Into Plastic",
+  "script": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day? Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic. Instead of drilling for fossil fuels, future factories could mine the sky itself. The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains. It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
   "scenes": [
     {
-      "narration": "Meet Earth's ultimate immortal. While we search the cosmos for alien life, one microscopic creature living right under our feet could easily conquer Mars.",
+      "narration": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day?",
       "visual_keywords": [
-        "microscopic tardigrade",
-        "alien landscape",
-        "red planet"
+        "sky clouds",
+        "atmosphere",
+        "greenhouse gas"
       ],
-      "image_prompt": "Cinematic 3D macro view of a microscopic tardigrade water bear standing on a dusty red Martian soil surface, glowing red planet horizon in the background, hyper-detailed texture, dramatic lighting, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive swirling cloud of carbon dioxide hovering over a vast futuristic landscape, glowing with ethereal amber and blue light, hyper-realistic, photorealistic, no text, no watermarks",
       "motion": "zoom_in"
     },
     {
-      "narration": "Water bears, or tardigrades, are practically indestructible. When conditions turn deadly, they enter a bizarre state called cryptobiosis, shutting down their metabolism almost completely.",
+      "narration": "Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic.",
       "visual_keywords": [
-        "frozen animation",
-        "glowing cells",
-        "microscopic science"
+        "chemistry lab",
+        "flask",
+        "catalyst"
       ],
-      "image_prompt": "Futuristic scientific microscopic visualization of a water bear shutting down its cellular activity, glowing bioluminescent internal structures, dark blue and gold sci-fi lab aesthetic, vertical 9:16",
-      "motion": "pan_right"
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech chemistry laboratory with glowing neon blue tubes and glassware reacting, capturing gas molecules turning into solid glowing polymers, photorealistic, no text, no watermarks",
+      "motion": "pan_left"
     },
     {
-      "narration": "Scientists discovered that in this frozen-animation state, tardigrades can withstand blistering radiation, the vacuum of space, and the brutal freezing temperatures of the Martian surface.",
+      "narration": "Instead of drilling for fossil fuels, future factories could mine the sky itself.",
       "visual_keywords": [
-        "space radiation",
-        "harsh vacuum",
-        "stark planet"
+        "industrial plant",
+        "clean energy",
+        "futuristic factory"
       ],
-      "image_prompt": "Stunning cinematic 3D shot of cosmic radiation rays hitting a desolate alien red landscape under a dark starry sky, ultra-realistic textures, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a sleek, eco-friendly futuristic capture facility pulling invisible gases from the clear blue sky into polished metallic domes, photorealistic, no text, no watermarks",
       "motion": "zoom_out"
     },
     {
-      "narration": "Astrobiologists calculate they could survive there for over one thousand years. They aren't just surviving Earth. They're built for the stars.",
+      "narration": "The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains.",
       "visual_keywords": [
-        "future Mars",
-        "starry cosmos",
-        "endurance"
+        "molecular structure",
+        "science",
+        "microscopic view"
       ],
-      "image_prompt": "Breathtaking wide view of the red planet Mars shining brightly under a majestic galaxy of stars, futuristic sci-fi atmosphere, dramatic lighting, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 microscopic macro view of glowing molecular carbon and oxygen atoms linking together in a precise geometric lattice to form solid chains, photorealistic, no text, no watermarks",
+      "motion": "pan_right"
+    },
+    {
+      "narration": "It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
+      "visual_keywords": [
+        "recyclable material",
+        "sustainable future",
+        "glowing plastic"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of transparent, beautifully shaped recyclable plastic objects glowing under clean studio light, symbolizing a clean circular loop, photorealistic, no text, no watermarks",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Indestructible Creature That Can Survive Mars for 1,000 Years",
-    "description": "Discover the mind-bending biology of tardigrades—Earth's ultimate extremophiles that can enter cryptobiosis and survive the harsh conditions of Mars for a millennium.\n\nVisuals generated with AI.",
+    "title": "Scientists Are Turning Air Into Plastic?! 🤯",
+    "description": "Discover how groundbreaking chemistry is pulling carbon dioxide straight out of the atmosphere to create fully recyclable materials, changing manufacturing forever.\n\nVisuals generated with AI.",
     "hashtags": [
       "#Science",
-      "#Mars",
-      "#Tardigrade",
-      "#Space",
-      "#Curiosity"
+      "#ClimateTech",
+      "#Chemistry",
+      "#Innovation",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "This microscopic animal can survive on Mars for 1,000 years 🤯 #science #mars #tardigrade #space #learnontiktok (Visuals generated with AI.)",
+    "caption": "We can literally make plastic out of thin air now 🤯 #science #tech #climate #innovation #chemistry (Visuals generated with AI.)",
     "hashtags": [
       "#science",
-      "#mars",
-      "#tardigrade",
-      "#space",
-      "#curiosity"
+      "#tech",
+      "#climate",
+      "#innovation",
+      "#chemistry"
     ]
   }
 }

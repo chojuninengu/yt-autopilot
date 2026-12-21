@@ -1,0 +1,85 @@
+{
+  "picked_trend": "Chemists turn carbon dioxide from the air into recyclable plastic",
+  "why_viral": "It tackles two massive global anxieties simultaneously—air pollution and the plastic crisis—by offering an unbelievable alchemy twist: pulling literal thin air to manufacture durable, recyclable materials.",
+  "core_idea": "Scientists have found a way to literally suck greenhouse gases right out of the sky and transform them into high-performance, endlessly recyclable plastic.",
+  "video_title": "Turning Thin Air Into Plastic",
+  "script": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day? Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic. Instead of drilling for fossil fuels, future factories could mine the sky itself. The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains. It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
+  "scenes": [
+    {
+      "narration": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day?",
+      "visual_keywords": [
+        "sky clouds",
+        "atmosphere",
+        "greenhouse gas"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive swirling cloud of carbon dioxide hovering over a vast futuristic landscape, glowing with ethereal amber and blue light, hyper-realistic, photorealistic, no text, no watermarks",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic.",
+      "visual_keywords": [
+        "chemistry lab",
+        "flask",
+        "catalyst"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech chemistry laboratory with glowing neon blue tubes and glassware reacting, capturing gas molecules turning into solid glowing polymers, photorealistic, no text, no watermarks",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of drilling for fossil fuels, future factories could mine the sky itself.",
+      "visual_keywords": [
+        "industrial plant",
+        "clean energy",
+        "futuristic factory"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a sleek, eco-friendly futuristic capture facility pulling invisible gases from the clear blue sky into polished metallic domes, photorealistic, no text, no watermarks",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains.",
+      "visual_keywords": [
+        "molecular structure",
+        "science",
+        "microscopic view"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 microscopic macro view of glowing molecular carbon and oxygen atoms linking together in a precise geometric lattice to form solid chains, photorealistic, no text, no watermarks",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
+      "visual_keywords": [
+        "recyclable material",
+        "sustainable future",
+        "glowing plastic"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of transparent, beautifully shaped recyclable plastic objects glowing under clean studio light, symbolizing a clean circular loop, photorealistic, no text, no watermarks",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Scientists Are Turning Air Into Plastic?! 🤯",
+    "description": "Discover how groundbreaking chemistry is pulling carbon dioxide straight out of the atmosphere to create fully recyclable materials, changing manufacturing forever.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#ClimateTech",
+      "#Chemistry",
+      "#Innovation",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "We can literally make plastic out of thin air now 🤯 #science #tech #climate #innovation #chemistry (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#tech",
+      "#climate",
+      "#innovation",
+      "#chemistry"
+    ]
+  }
+}

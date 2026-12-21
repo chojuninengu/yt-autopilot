@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Goodbye, Anthropic",
+      "score": 714,
+      "url": "https://verne.sh/goodbye-anthropic/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "score": 353,
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    {
+      "source": "hackernews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "score": 113,
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+      "source": "hackernews",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "score": 40,
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+    },
+    {
+      "source": "hackernews",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "score": 580,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "source": "hackernews",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "score": 105,
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "score": 247,
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "score": 444,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Mistral 5 Architecture Notes",
+      "score": 386,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "score": 333,
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+    },
+    {
+      "source": "hackernews",
+      "title": "MIT IAP 2027",
+      "score": 15,
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The rise and fall of hallucinated citations",
+      "score": 24,
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+    },
+    {
+      "source": "hackernews",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "score": 29,
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mixture-of-Loops Transformer",
+      "score": 67,
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "score": 106,
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923"
+    },
+    {
+      "source": "science_daily",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "baba miller",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "prescott historic nfl touchdown milestone",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pascal siakam",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "seattle kraken vs colorado avalanche",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "tommy lee jones",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bears schedule 2026",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "lions record",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "trump administration name change website",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "charlie sheen",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bears record",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
