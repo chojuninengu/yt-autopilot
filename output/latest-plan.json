@@ -1,80 +1,80 @@
 {
-  "picked_trend": "Chemists turn carbon dioxide from the air into recyclable plastic",
-  "why_viral": "It tackles two massive global anxieties simultaneously—air pollution and the plastic crisis—by offering an unbelievable alchemy twist: pulling literal thin air to manufacture durable, recyclable materials.",
-  "core_idea": "Scientists have found a way to literally suck greenhouse gases right out of the sky and transform them into high-performance, endlessly recyclable plastic.",
-  "video_title": "Turning Thin Air Into Plastic",
-  "script": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day? Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic. Instead of drilling for fossil fuels, future factories could mine the sky itself. The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains. It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
+  "picked_trend": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "why_viral": "It touches on human augmentation, neuroplasticity, and science fiction becoming reality in a matter of seconds, driving high natural curiosity.",
+  "core_idea": "Humans can strap on a wearable robotic third thumb and train their brains to control it almost instantly, proving our neural architecture is primed for extra body parts.",
+  "video_title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
+  "script": "What if you could grow a third thumb just by wearing it? A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly. Researchers gave participants a motorized third thumb controlled by their toes. Shockingly, within just minutes, people started effortlessly integrating the extra finger into everyday tasks, like tying shoes or building blocks. Brain scans showed a rapid shift in how the brain maps the hand, proving our neural hardware is far more flexible than we ever imagined. Would you wear a robotic extra finger?",
   "scenes": [
     {
-      "narration": "What if the biggest climate threat in our atmosphere could be turned into the very material we use every day?",
+      "narration": "What if you could grow a third thumb just by wearing it?",
       "visual_keywords": [
-        "sky clouds",
-        "atmosphere",
-        "greenhouse gas"
+        "robotic thumb",
+        "futuristic device",
+        "human hand"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a massive swirling cloud of carbon dioxide hovering over a vast futuristic landscape, glowing with ethereal amber and blue light, hyper-realistic, photorealistic, no text, no watermarks",
+      "image_prompt": "A close up cinematic 3D render of a sleek wearable robotic thumb attached to a human hand, glowing neon accents, dark moody lighting, vertical 9:16, photorealistic",
       "motion": "zoom_in"
     },
     {
-      "narration": "Chemists have just unlocked a mind-bending chemical process that pulls carbon dioxide straight out of thin air and transforms it into recyclable plastic.",
+      "narration": "A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly.",
       "visual_keywords": [
-        "chemistry lab",
-        "flask",
-        "catalyst"
+        "neuroscience lab",
+        "brain scan",
+        "scientific research"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a high-tech chemistry laboratory with glowing neon blue tubes and glassware reacting, capturing gas molecules turning into solid glowing polymers, photorealistic, no text, no watermarks",
+      "image_prompt": "A high-tech neuroscience laboratory glowing with blue light, digital brain activity patterns floating in the air, vertical 9:16, cinematic lighting",
       "motion": "pan_left"
     },
     {
-      "narration": "Instead of drilling for fossil fuels, future factories could mine the sky itself.",
+      "narration": "Researchers gave participants a motorized third thumb controlled discreetly by their feet.",
       "visual_keywords": [
-        "industrial plant",
-        "clean energy",
-        "futuristic factory"
+        "foot sensor",
+        "motorized finger",
+        "device testing"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a sleek, eco-friendly futuristic capture facility pulling invisible gases from the clear blue sky into polished metallic domes, photorealistic, no text, no watermarks",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "The secret lies in a specialized catalyst that forces stubborn CO2 molecules to bond into polymer chains.",
-      "visual_keywords": [
-        "molecular structure",
-        "science",
-        "microscopic view"
-      ],
-      "image_prompt": "Cinematic vertical 9:16 microscopic macro view of glowing molecular carbon and oxygen atoms linking together in a precise geometric lattice to form solid chains, photorealistic, no text, no watermarks",
+      "image_prompt": "Close up of a person's foot stepping on a wireless sensor pad controlling a mechanical hand with a robotic third thumb, clean modern testing room, vertical 9:16",
       "motion": "pan_right"
     },
     {
-      "narration": "It is chemical alchemy at its finest, offering a completely circular economy where our worst emissions become our building blocks.",
+      "narration": "Within minutes, people effortlessly integrated the extra finger into complex daily tasks.",
       "visual_keywords": [
-        "recyclable material",
-        "sustainable future",
-        "glowing plastic"
+        "building blocks",
+        "dexterity test",
+        "human coordination"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of transparent, beautifully shaped recyclable plastic objects glowing under clean studio light, symbolizing a clean circular loop, photorealistic, no text, no watermarks",
+      "image_prompt": "A person using a robotic third thumb to deftly stack small wooden blocks on a workbench, warm soft studio light, vertical 9:16, photorealistic",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "Brain scans showed a rapid shift in how our neural map works. Would you wear one?",
+      "visual_keywords": [
+        "neural pathways",
+        "brain map",
+        "future tech"
+      ],
+      "image_prompt": "A stunning visual representation of glowing neural pathways reorganizing themselves in a human brain, dark background, vertical 9:16, cinematic style",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Scientists Are Turning Air Into Plastic?! 🤯",
-    "description": "Discover how groundbreaking chemistry is pulling carbon dioxide straight out of the atmosphere to create fully recyclable materials, changing manufacturing forever.\n\nVisuals generated with AI.",
+    "title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
+    "description": "Discover how a wearable robotic third thumb proves our brains are instantly wired for superhuman body augmentation. Incredible neuroscience in under 40 seconds!\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Science",
-      "#ClimateTech",
-      "#Chemistry",
-      "#Innovation",
-      "#Shorts"
+      "science",
+      "neuroscience",
+      "robotics",
+      "tech",
+      "curiosity"
     ]
   },
   "tiktok": {
-    "caption": "We can literally make plastic out of thin air now 🤯 #science #tech #climate #innovation #chemistry (Visuals generated with AI.)",
+    "caption": "Your brain can adapt to a robotic third thumb in minutes! Would you wear one? 🤖🧠 (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#tech",
-      "#climate",
-      "#innovation",
-      "#chemistry"
+      "science",
+      "robotics",
+      "brain",
+      "technology",
+      "mindblown"
     ]
   }
 }

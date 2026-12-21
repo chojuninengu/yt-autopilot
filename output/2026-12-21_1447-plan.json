@@ -1,0 +1,85 @@
+{
+  "picked_trend": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "why_viral": "It touches on human augmentation, neuroplasticity, and science fiction becoming reality in a matter of seconds, driving high natural curiosity.",
+  "core_idea": "Humans can strap on a wearable robotic third thumb and train their brains to control it almost instantly, proving our neural architecture is primed for extra body parts.",
+  "video_title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
+  "script": "What if you could grow a third thumb just by wearing it? A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly. Researchers gave participants a motorized third thumb controlled by their toes. Shockingly, within just minutes, people started effortlessly integrating the extra finger into everyday tasks, like tying shoes or building blocks. Brain scans showed a rapid shift in how the brain maps the hand, proving our neural hardware is far more flexible than we ever imagined. Would you wear a robotic extra finger?",
+  "scenes": [
+    {
+      "narration": "What if you could grow a third thumb just by wearing it?",
+      "visual_keywords": [
+        "robotic thumb",
+        "futuristic device",
+        "human hand"
+      ],
+      "image_prompt": "A close up cinematic 3D render of a sleek wearable robotic thumb attached to a human hand, glowing neon accents, dark moody lighting, vertical 9:16, photorealistic",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly.",
+      "visual_keywords": [
+        "neuroscience lab",
+        "brain scan",
+        "scientific research"
+      ],
+      "image_prompt": "A high-tech neuroscience laboratory glowing with blue light, digital brain activity patterns floating in the air, vertical 9:16, cinematic lighting",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Researchers gave participants a motorized third thumb controlled discreetly by their feet.",
+      "visual_keywords": [
+        "foot sensor",
+        "motorized finger",
+        "device testing"
+      ],
+      "image_prompt": "Close up of a person's foot stepping on a wireless sensor pad controlling a mechanical hand with a robotic third thumb, clean modern testing room, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Within minutes, people effortlessly integrated the extra finger into complex daily tasks.",
+      "visual_keywords": [
+        "building blocks",
+        "dexterity test",
+        "human coordination"
+      ],
+      "image_prompt": "A person using a robotic third thumb to deftly stack small wooden blocks on a workbench, warm soft studio light, vertical 9:16, photorealistic",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Brain scans showed a rapid shift in how our neural map works. Would you wear one?",
+      "visual_keywords": [
+        "neural pathways",
+        "brain map",
+        "future tech"
+      ],
+      "image_prompt": "A stunning visual representation of glowing neural pathways reorganizing themselves in a human brain, dark background, vertical 9:16, cinematic style",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
+    "description": "Discover how a wearable robotic third thumb proves our brains are instantly wired for superhuman body augmentation. Incredible neuroscience in under 40 seconds!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "neuroscience",
+      "robotics",
+      "tech",
+      "curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Your brain can adapt to a robotic third thumb in minutes! Would you wear one? 🤖🧠 (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "robotics",
+      "brain",
+      "technology",
+      "mindblown"
+    ]
+  }
+}
