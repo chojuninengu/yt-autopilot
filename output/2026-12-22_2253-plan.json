@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "why_viral": "It taps into the enduring allure of the Apollo missions, space mysteries, and hidden secrets locked away for decades that are only now being unlocked by modern science.",
+  "core_idea": "Sealed lunar samples from 1972 have just been analyzed using modern tech, revealing a bizarre chemical signature that matches nothing on Earth.",
+  "video_title": "The 1972 Moon Rock Secret",
+  "script": "For over fifty years, a pristine piece of the Moon sat locked away in a vault. When scientists finally opened it, they found something impossible. Sealed since the Apollo 17 mission in 1972, this lunar soil carries a chemical signature that doesn't match Earth or anything else in our solar system. It forces us to rethink everything we thought we knew about how the Moon was born.",
+  "scenes": [
+    {
+      "narration": "For over fifty years, a pristine piece of the Moon sat locked away in a high-security vault.",
+      "visual_keywords": [
+        "vault",
+        "apollo",
+        "moon rock"
+      ],
+      "image_prompt": "A secure metallic laboratory vault glowing with soft blue light, holding a sealed glass container with a grey lunar rock sample inside, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "When scientists finally opened it using modern technology, they found something completely unexpected.",
+      "visual_keywords": [
+        "laboratory",
+        "microscope",
+        "science"
+      ],
+      "image_prompt": "A close-up of a scientist in a sterile laboratory looking through advanced analytical equipment at glowing elemental particles, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Sealed since the Apollo 17 mission in 1972, this lunar soil carries a strange chemical signature.",
+      "visual_keywords": [
+        "space mission",
+        "astronaut",
+        "chemistry"
+      ],
+      "image_prompt": "A cinematic macro shot of shimmering grey lunar dust grains illuminated by a sharp beam of white light, revealing microscopic crystalline structures, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It doesn't match Earth at all, forcing us to rethink how our cosmic neighbor was truly formed.",
+      "visual_keywords": [
+        "moon surface",
+        "space",
+        "galaxy"
+      ],
+      "image_prompt": "A breathtaking cinematic view of the Moon glowing against the deep black void of space with a colorful cosmic nebula in the background, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Secret Inside 1972 Moon Rocks That Stunned Scientists",
+    "description": "Sealed away for over five decades, Apollo 17 lunar samples have just been analyzed with next-gen technology—revealing a baffling chemical mystery.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Moon",
+      "#Space",
+      "#Science",
+      "#Apollo",
+      "#Mystery"
+    ]
+  },
+  "tiktok": {
+    "caption": "They locked this away in 1972. Now scientists are freaking out over what they found inside. 🌕✨ #space #science #moon #apollo #mystery (Visuals generated with AI.)",
+    "hashtags": [
+      "#space",
+      "#science",
+      "#moon",
+      "#apollo",
+      "#mystery"
+    ]
+  }
+}
