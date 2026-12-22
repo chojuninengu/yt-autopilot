@@ -1,80 +1,82 @@
 {
-  "picked_trend": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-  "why_viral": "It touches on human augmentation, neuroplasticity, and science fiction becoming reality in a matter of seconds, driving high natural curiosity.",
-  "core_idea": "Humans can strap on a wearable robotic third thumb and train their brains to control it almost instantly, proving our neural architecture is primed for extra body parts.",
-  "video_title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
-  "script": "What if you could grow a third thumb just by wearing it? A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly. Researchers gave participants a motorized third thumb controlled by their toes. Shockingly, within just minutes, people started effortlessly integrating the extra finger into everyday tasks, like tying shoes or building blocks. Brain scans showed a rapid shift in how the brain maps the hand, proving our neural hardware is far more flexible than we ever imagined. Would you wear a robotic extra finger?",
+  "picked_trend": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+  "why_viral": "It touches on bizarre biology, shocking genetic anomalies, and deep scientific mysteries that sound like science fiction but are completely real.",
+  "core_idea": "A newly discovered worm deliberately destroys over half of its own genetic code during its life cycle, rewriting the rules of biology.",
+  "video_title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
+  "script": "Imagine waking up and throwing away over half of your body's instructions. That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows. Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece. Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive. It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
   "scenes": [
     {
-      "narration": "What if you could grow a third thumb just by wearing it?",
+      "narration": "Imagine waking up and throwing away over half of your body's instructions.",
       "visual_keywords": [
-        "robotic thumb",
-        "futuristic device",
-        "human hand"
+        "microscopic organism",
+        "glowing dna",
+        "scientific laboratory"
       ],
-      "image_prompt": "A close up cinematic 3D render of a sleek wearable robotic thumb attached to a human hand, glowing neon accents, dark moody lighting, vertical 9:16, photorealistic",
+      "image_prompt": "Cinematic vertical 9:16 macro shot of a strange microscopic worm glowing under ultraviolet laboratory light, surrounded by floating digital genetic strands of DNA, dark moody atmosphere, highly detailed.",
       "motion": "zoom_in"
     },
     {
-      "narration": "A breakthrough study reveals your brain can adapt to a robotic extra digit almost instantly.",
+      "narration": "That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows.",
       "visual_keywords": [
-        "neuroscience lab",
-        "brain scan",
-        "scientific research"
+        "dna strand",
+        "genetic code",
+        "cell division"
       ],
-      "image_prompt": "A high-tech neuroscience laboratory glowing with blue light, digital brain activity patterns floating in the air, vertical 9:16, cinematic lighting",
-      "motion": "pan_left"
-    },
-    {
-      "narration": "Researchers gave participants a motorized third thumb controlled discreetly by their feet.",
-      "visual_keywords": [
-        "foot sensor",
-        "motorized finger",
-        "device testing"
-      ],
-      "image_prompt": "Close up of a person's foot stepping on a wireless sensor pad controlling a mechanical hand with a robotic third thumb, clean modern testing room, vertical 9:16",
+      "image_prompt": "Vertical 9:16 3D animation showing a glowing double helix DNA strand splitting apart and shedding glowing fragments into the dark cellular fluid, crisp focus, vibrant bioluminescent colors.",
       "motion": "pan_right"
     },
     {
-      "narration": "Within minutes, people effortlessly integrated the extra finger into complex daily tasks.",
+      "narration": "Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece.",
       "visual_keywords": [
-        "building blocks",
-        "dexterity test",
-        "human coordination"
+        "minimalist",
+        "blueprints",
+        "biochemistry"
       ],
-      "image_prompt": "A person using a robotic third thumb to deftly stack small wooden blocks on a workbench, warm soft studio light, vertical 9:16, photorealistic",
+      "image_prompt": "Vertical 9:16 cinematic shot of glowing biochemical pathways and cellular structures shifting and reorganizing themselves inside a strange marine organism, deep sea aesthetic, dark background.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Brain scans showed a rapid shift in how our neural map works. Would you wear one?",
+      "narration": "Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive.",
       "visual_keywords": [
-        "neural pathways",
-        "brain map",
-        "future tech"
+        "deep sea",
+        "biologist",
+        "discovery"
       ],
-      "image_prompt": "A stunning visual representation of glowing neural pathways reorganizing themselves in a human brain, dark background, vertical 9:16, cinematic style",
+      "image_prompt": "Vertical 9:16 cinematic shot of a researcher looking intently into a high-tech electron microscope in a dimly lit laboratory, soft blue glow reflecting on their face, highly detailed environment.",
+      "motion": "pan_left"
+    },
+    {
+      "narration": "It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
+      "visual_keywords": [
+        "evolution",
+        "nature",
+        "glowing worm"
+      ],
+      "image_prompt": "Vertical 9:16 macro view of an iridescent segmented worm crawling over deep-sea hydrothermal mineral rocks, glowing softly in the pitch-black abyss, cinematic lighting, sharp details.",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Your Brain Can Learn to Use a Robotic Third Thumb Instantly",
-    "description": "Discover how a wearable robotic third thumb proves our brains are instantly wired for superhuman body augmentation. Incredible neuroscience in under 40 seconds!\n\nVisuals generated with AI.",
+    "title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
+    "description": "Meet the ultimate genetic minimalist. Scientists have discovered a bizarre worm that deliberately chops out and deletes 61% of its own DNA as it grows. How does it survive? Watch to find out how this organism rewrites the rules of biology.\n\nVisuals generated with AI.",
     "hashtags": [
       "science",
-      "neuroscience",
-      "robotics",
-      "tech",
-      "curiosity"
+      "biology",
+      "nature",
+      "discovery",
+      "mindblown",
+      "shorts"
     ]
   },
   "tiktok": {
-    "caption": "Your brain can adapt to a robotic third thumb in minutes! Would you wear one? 🤖🧠 (Visuals generated with AI.)",
+    "caption": "This worm deletes 61% of its own DNA and somehow survives! 🪱🧬 #science #biology #nature #mindblown #didyouknow #fyp (Visuals generated with AI.)",
     "hashtags": [
       "science",
-      "robotics",
-      "brain",
-      "technology",
-      "mindblown"
+      "biology",
+      "nature",
+      "mindblown",
+      "didyouknow",
+      "fyp"
     ]
   }
 }

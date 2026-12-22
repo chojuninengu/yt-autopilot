@@ -1,0 +1,87 @@
+{
+  "picked_trend": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+  "why_viral": "It touches on bizarre biology, shocking genetic anomalies, and deep scientific mysteries that sound like science fiction but are completely real.",
+  "core_idea": "A newly discovered worm deliberately destroys over half of its own genetic code during its life cycle, rewriting the rules of biology.",
+  "video_title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
+  "script": "Imagine waking up and throwing away over half of your body's instructions. That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows. Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece. Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive. It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
+  "scenes": [
+    {
+      "narration": "Imagine waking up and throwing away over half of your body's instructions.",
+      "visual_keywords": [
+        "microscopic organism",
+        "glowing dna",
+        "scientific laboratory"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 macro shot of a strange microscopic worm glowing under ultraviolet laboratory light, surrounded by floating digital genetic strands of DNA, dark moody atmosphere, highly detailed.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows.",
+      "visual_keywords": [
+        "dna strand",
+        "genetic code",
+        "cell division"
+      ],
+      "image_prompt": "Vertical 9:16 3D animation showing a glowing double helix DNA strand splitting apart and shedding glowing fragments into the dark cellular fluid, crisp focus, vibrant bioluminescent colors.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece.",
+      "visual_keywords": [
+        "minimalist",
+        "blueprints",
+        "biochemistry"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic shot of glowing biochemical pathways and cellular structures shifting and reorganizing themselves inside a strange marine organism, deep sea aesthetic, dark background.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive.",
+      "visual_keywords": [
+        "deep sea",
+        "biologist",
+        "discovery"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic shot of a researcher looking intently into a high-tech electron microscope in a dimly lit laboratory, soft blue glow reflecting on their face, highly detailed environment.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
+      "visual_keywords": [
+        "evolution",
+        "nature",
+        "glowing worm"
+      ],
+      "image_prompt": "Vertical 9:16 macro view of an iridescent segmented worm crawling over deep-sea hydrothermal mineral rocks, glowing softly in the pitch-black abyss, cinematic lighting, sharp details.",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
+    "description": "Meet the ultimate genetic minimalist. Scientists have discovered a bizarre worm that deliberately chops out and deletes 61% of its own DNA as it grows. How does it survive? Watch to find out how this organism rewrites the rules of biology.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "science",
+      "biology",
+      "nature",
+      "discovery",
+      "mindblown",
+      "shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "This worm deletes 61% of its own DNA and somehow survives! 🪱🧬 #science #biology #nature #mindblown #didyouknow #fyp (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "biology",
+      "nature",
+      "mindblown",
+      "didyouknow",
+      "fyp"
+    ]
+  }
+}
