@@ -1,82 +1,70 @@
 {
-  "picked_trend": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-  "why_viral": "It touches on bizarre biology, shocking genetic anomalies, and deep scientific mysteries that sound like science fiction but are completely real.",
-  "core_idea": "A newly discovered worm deliberately destroys over half of its own genetic code during its life cycle, rewriting the rules of biology.",
-  "video_title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
-  "script": "Imagine waking up and throwing away over half of your body's instructions. That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows. Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece. Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive. It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
+  "picked_trend": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+  "why_viral": "Unearths a hidden, apocalyptic-level warning from a secret military installation buried deep beneath the ice sheet, combining Cold War mystery with ancient climate history.",
+  "core_idea": "A secret US military base buried under Greenland ice during the Cold War accidentally preserved a 416,000-year-old ice core containing frozen soil and plants, proving Greenland was once a green landscape and warning of future sea level rises.",
+  "video_title": "The 416,000-Year-Old Secret Frozen Beneath Greenland's Ice",
+  "script": "Deep beneath the ice of Greenland, a secret Cold War military base accidentally preserved an ancient nightmare. Hidden inside a forgotten freezer for decades, scientists just analyzed a lost ice core that reveals a terrifying warning about our planet's future. Long before humans walked the earth, Greenland wasn't an frozen wasteland. It was covered in lush forests and green valleys. But when researchers looked closer at the soil trapped deep under two miles of ice, they found a chilling reality. The ancient ice proved that global temperatures can spike dramatically, melting the entire ice sheet and threatening catastrophic sea level rises worldwide. The past isn't just history. It is a timer ticking right beneath our feet.",
   "scenes": [
     {
-      "narration": "Imagine waking up and throwing away over half of your body's instructions.",
+      "narration": "Deep beneath the ice of Greenland, a secret Cold War military base accidentally preserved an ancient nightmare.",
       "visual_keywords": [
-        "microscopic organism",
-        "glowing dna",
-        "scientific laboratory"
+        "secret ice base",
+        "arctic tunnel",
+        "frozen cavern"
       ],
-      "image_prompt": "Cinematic vertical 9:16 macro shot of a strange microscopic worm glowing under ultraviolet laboratory light, surrounded by floating digital genetic strands of DNA, dark moody atmosphere, highly detailed.",
+      "image_prompt": "Cinematic vertical 9:16 view of a dark, eerie abandoned Cold War tunnel carved deep inside thick blue glacial ice, lit by dim overhead work lights, moody and mysterious.",
       "motion": "zoom_in"
     },
     {
-      "narration": "That is exactly what a newly discovered worm does. Scientists found that this bizarre creature deliberately chops out and deletes sixty-one percent of its own DNA as it grows.",
+      "narration": "Hidden inside a forgotten freezer for decades, scientists just analyzed a lost ice core that reveals a terrifying warning about our planet's future.",
       "visual_keywords": [
-        "dna strand",
-        "genetic code",
-        "cell division"
+        "ice core sample",
+        "frozen dirt",
+        "arctic laboratory"
       ],
-      "image_prompt": "Vertical 9:16 3D animation showing a glowing double helix DNA strand splitting apart and shedding glowing fragments into the dark cellular fluid, crisp focus, vibrant bioluminescent colors.",
-      "motion": "pan_right"
-    },
-    {
-      "narration": "Instead of passing down a complete genetic blueprint, it meticulously edits its own genome into a minimalist masterpiece.",
-      "visual_keywords": [
-        "minimalist",
-        "blueprints",
-        "biochemistry"
-      ],
-      "image_prompt": "Vertical 9:16 cinematic shot of glowing biochemical pathways and cellular structures shifting and reorganizing themselves inside a strange marine organism, deep sea aesthetic, dark background.",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "Biologists are baffled because this massive genetic deletion doesn't kill the worm. It actually helps it survive.",
-      "visual_keywords": [
-        "deep sea",
-        "biologist",
-        "discovery"
-      ],
-      "image_prompt": "Vertical 9:16 cinematic shot of a researcher looking intently into a high-tech electron microscope in a dimly lit laboratory, soft blue glow reflecting on their face, highly detailed environment.",
+      "image_prompt": "Cinematic vertical 9:16 shot of scientists in polar gear examining a long, cylindrical ice core sample containing dark streaks of ancient soil and trapped organic material, high detail, dramatic lighting.",
       "motion": "pan_left"
     },
     {
-      "narration": "It turns out that stripping away the extra code lets the organism adapt in ways we never thought possible, proving that sometimes, less is infinitely more.",
+      "narration": "Long before humans walked the earth, Greenland wasn't a frozen wasteland. It was covered in lush forests and green valleys.",
       "visual_keywords": [
-        "evolution",
-        "nature",
-        "glowing worm"
+        "green prehistoric valley",
+        "ancient forest",
+        "lush arctic"
       ],
-      "image_prompt": "Vertical 9:16 macro view of an iridescent segmented worm crawling over deep-sea hydrothermal mineral rocks, glowing softly in the pitch-black abyss, cinematic lighting, sharp details.",
+      "image_prompt": "Cinematic vertical 9:16 fantasy-like landscape showing Greenland as a lush, green prehistoric valley filled with pine trees, moss, and winding rivers under a warm sun, vibrant colors.",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "The ancient ice proved that global temperatures can spike dramatically, melting the entire ice sheet and threatening catastrophic sea level rises worldwide.",
+      "visual_keywords": [
+        "melting glacier",
+        "rising ocean",
+        "climate warning"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of massive glacier chunks crashing dramatically into deep blue ocean water, giant waves surging, powerful and apocalyptic atmosphere.",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Bizarre Worm That Deletes 61% of Its Own DNA",
-    "description": "Meet the ultimate genetic minimalist. Scientists have discovered a bizarre worm that deliberately chops out and deletes 61% of its own DNA as it grows. How does it survive? Watch to find out how this organism rewrites the rules of biology.\n\nVisuals generated with AI.",
+    "title": "The 416,000-Year-Old Secret Frozen Beneath Greenland's Ice",
+    "description": "Buried beneath a secret Cold War base in Greenland, scientists discovered a forgotten ice core that reveals what the island looked like 416,000 years ago—and the terrifying warning it holds for our future.\n\nVisuals generated with AI.",
     "hashtags": [
-      "science",
-      "biology",
-      "nature",
-      "discovery",
-      "mindblown",
-      "shorts"
+      "Greenland",
+      "Science",
+      "Climate",
+      "Mystery",
+      "History"
     ]
   },
   "tiktok": {
-    "caption": "This worm deletes 61% of its own DNA and somehow survives! 🪱🧬 #science #biology #nature #mindblown #didyouknow #fyp (Visuals generated with AI.)",
+    "caption": "A secret Cold War project accidentally found a 416,000-year-old warning hidden under the ice... 🧊🌍 #science #greenland #mystery #history #coldwar (Visuals generated with AI.)",
     "hashtags": [
       "science",
-      "biology",
-      "nature",
-      "mindblown",
-      "didyouknow",
-      "fyp"
+      "greenland",
+      "mystery",
+      "history",
+      "coldwar"
     ]
   }
 }

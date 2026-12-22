@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "score": 1015,
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "score": 81,
+      "url": "https://developer.bosch-homecomfortgroup.com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 620,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "\"I can't give you that tokenizer\"",
+      "score": 2399,
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    },
+    {
+      "source": "hackernews",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 869,
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "score": 694,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "score": 635,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Kimi K3.2 Flash",
+      "score": 734,
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "source": "hackernews",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "score": 1224,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "score": 564,
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Simulated Violin",
+      "score": 81,
+      "url": "https://www.virtu.is/p/simulated-violin"
+    },
+    {
+      "source": "hackernews",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "score": 147,
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks"
+    },
+    {
+      "source": "hackernews",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 837,
+      "url": "https://commontraces.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "score": 32,
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "score": 609,
+      "url": ""
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "sl vs ind",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mpox",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nvidia one year stock projection",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jab",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "child",
+      "traffic": "100+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "nancy mace",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "angel reese",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jay clayton",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mcentee",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bill gates",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

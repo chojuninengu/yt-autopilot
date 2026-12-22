@@ -1,0 +1,74 @@
+{
+  "picked_trend": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+  "why_viral": "Unearths a hidden, apocalyptic-level warning from a secret military installation buried deep beneath the ice sheet, combining Cold War mystery with ancient climate history.",
+  "core_idea": "A secret US military base buried under Greenland ice during the Cold War accidentally preserved a 416,000-year-old ice core containing frozen soil and plants, proving Greenland was once a green landscape and warning of future sea level rises.",
+  "video_title": "The 416,000-Year-Old Secret Frozen Beneath Greenland's Ice",
+  "script": "Deep beneath the ice of Greenland, a secret Cold War military base accidentally preserved an ancient nightmare. Hidden inside a forgotten freezer for decades, scientists just analyzed a lost ice core that reveals a terrifying warning about our planet's future. Long before humans walked the earth, Greenland wasn't an frozen wasteland. It was covered in lush forests and green valleys. But when researchers looked closer at the soil trapped deep under two miles of ice, they found a chilling reality. The ancient ice proved that global temperatures can spike dramatically, melting the entire ice sheet and threatening catastrophic sea level rises worldwide. The past isn't just history. It is a timer ticking right beneath our feet.",
+  "scenes": [
+    {
+      "narration": "Deep beneath the ice of Greenland, a secret Cold War military base accidentally preserved an ancient nightmare.",
+      "visual_keywords": [
+        "secret ice base",
+        "arctic tunnel",
+        "frozen cavern"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of a dark, eerie abandoned Cold War tunnel carved deep inside thick blue glacial ice, lit by dim overhead work lights, moody and mysterious.",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Hidden inside a forgotten freezer for decades, scientists just analyzed a lost ice core that reveals a terrifying warning about our planet's future.",
+      "visual_keywords": [
+        "ice core sample",
+        "frozen dirt",
+        "arctic laboratory"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of scientists in polar gear examining a long, cylindrical ice core sample containing dark streaks of ancient soil and trapped organic material, high detail, dramatic lighting.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Long before humans walked the earth, Greenland wasn't a frozen wasteland. It was covered in lush forests and green valleys.",
+      "visual_keywords": [
+        "green prehistoric valley",
+        "ancient forest",
+        "lush arctic"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 fantasy-like landscape showing Greenland as a lush, green prehistoric valley filled with pine trees, moss, and winding rivers under a warm sun, vibrant colors.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "The ancient ice proved that global temperatures can spike dramatically, melting the entire ice sheet and threatening catastrophic sea level rises worldwide.",
+      "visual_keywords": [
+        "melting glacier",
+        "rising ocean",
+        "climate warning"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of massive glacier chunks crashing dramatically into deep blue ocean water, giant waves surging, powerful and apocalyptic atmosphere.",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The 416,000-Year-Old Secret Frozen Beneath Greenland's Ice",
+    "description": "Buried beneath a secret Cold War base in Greenland, scientists discovered a forgotten ice core that reveals what the island looked like 416,000 years ago—and the terrifying warning it holds for our future.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Greenland",
+      "Science",
+      "Climate",
+      "Mystery",
+      "History"
+    ]
+  },
+  "tiktok": {
+    "caption": "A secret Cold War project accidentally found a 416,000-year-old warning hidden under the ice... 🧊🌍 #science #greenland #mystery #history #coldwar (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "greenland",
+      "mystery",
+      "history",
+      "coldwar"
+    ]
+  }
+}
