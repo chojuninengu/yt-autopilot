@@ -1,34 +1,34 @@
-# The Terrifying Truth Behind Webb's Little Red Dots
+# The Ocean Has a Transmissible Cancer That Hunts Fish
 
-**Trend:** James Webb’s mysterious Little Red Dots may not be what we thought
+**Trend:** A bizarre contagious cancer is spreading from fish to fish
 
-**Why it's viral:** It completely upends our current understanding of the early universe, challenging long-held astronomical models and teasing a massive hidden cosmic secret.
+**Why it's viral:** It combines eerie marine biology with a real-life supernatural-sounding horror trope: a cancer that actually leaps between completely separate living animals in the wild.
 
-**Core idea:** James Webb Space Telescope's enigmatic 'Little Red Dots' turn out to be something radically different from ancient massive galaxies, rewriting our timeline of the cosmos.
+**Core idea:** Explore the terrifying real-world phenomenon of transmissible cancers in marine life, where mutated cells break free from a host and actively hunt new victims.
 
 ## Script
-Deep in the early universe, astronomers found strange glowing red dots that broke every rule of physics. We thought they were ancient super-galaxies packed with impossible numbers of stars. But new data reveals the shocking truth. They aren't galaxies at all. They are colossal, feeding supermassive black holes shrouded in thick cosmic dust. These monsters are growing so fast they are tearing holes right through the fabric of the early universe, forcing scientists to completely rewrite how the cosmos began.
+Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host. In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish. Instead of dying with the original host, these rogue mutant cells break free into the water column. They survive in the open ocean like microscopic predators, seeking out new victims. When they bump into a healthy fish, the foreign cells invade, take over, and trigger an entirely new tumor. It is a real-life horror story playing out silently beneath the waves, proving that the strangest biology on Earth is hidden in the deep blue.
 
 ## Scenes
-1. Deep in the early universe, astronomers found strange glowing red dots that broke every rule of physics.  
-   _visuals: space telescope, red glowing dots, deep cosmos_
-2. We thought they were ancient super-galaxies packed with impossible numbers of stars.  
-   _visuals: galaxy cluster, stars spinning, astronomy lab_
-3. But new data reveals the shocking truth. They aren't galaxies at all. They are colossal, feeding supermassive black holes.  
-   _visuals: black hole, accretion disk, cosmic dust_
-4. These monsters are growing so fast they are tearing holes right through the fabric of the early universe.  
-   _visuals: universe expanding, energy blast, space anomaly_
+1. Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host.  
+   _visuals: deep ocean, mysterious water, dark sea_
+2. In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish.  
+   _visuals: marine life, glowing fish, underwater glowing cells_
+3. Instead of dying with the original host, these rogue mutant cells break free into the water column and survive in the open ocean like microscopic predators.  
+   _visuals: microscopic cells, glowing organisms, cellular biology_
+4. When they bump into a healthy fish, the foreign cells invade and trigger a tumor, proving the strangest biology on Earth is hidden in the deep blue.  
+   _visuals: deep sea fish, ocean mystery, underwater glow_
 
 ## YouTube
-The Terrifying Truth Behind Webb's Little Red Dots
+The Ocean's Most Terrifying Contagious Cancer #Shorts
 
-James Webb's mysterious Little Red Dots have finally been explained, and the reality is far stranger than anyone expected. Discover how these cosmic monsters are rewriting the history of our universe.
+Discover the bizarre phenomenon of transmissible cancers in the deep ocean, where rogue mutant cells break free from a host and hunt for new victims. Dive into this mind-bending marine biology mystery!
 
 Visuals generated with AI.
 
-#Space #Astronomy #JamesWebb #BlackHole #Science
+#MarineBiology #Science #OceanSecrets #Nature #Shorts
 
 ## TikTok
-We were completely wrong about the universe's oldest objects... 🌌🔭 (Visuals generated with AI.)
+A cancer that hunts in the open ocean? This marine biology mystery is terrifying. 🌊🧬 #science #ocean #nature #mysteries #biology (Visuals generated with AI.)
 
-#space #astronomy #jameswebb #blackhole #curiosity
+#marinebiology #science #ocean #nature #bizarre

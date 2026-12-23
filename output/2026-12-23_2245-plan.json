@@ -1,0 +1,74 @@
+{
+  "picked_trend": "A bizarre contagious cancer is spreading from fish to fish",
+  "why_viral": "It combines eerie marine biology with a real-life supernatural-sounding horror trope: a cancer that actually leaps between completely separate living animals in the wild.",
+  "core_idea": "Explore the terrifying real-world phenomenon of transmissible cancers in marine life, where mutated cells break free from a host and actively hunt new victims.",
+  "video_title": "The Ocean Has a Transmissible Cancer That Hunts Fish",
+  "script": "Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host. In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish. Instead of dying with the original host, these rogue mutant cells break free into the water column. They survive in the open ocean like microscopic predators, seeking out new victims. When they bump into a healthy fish, the foreign cells invade, take over, and trigger an entirely new tumor. It is a real-life horror story playing out silently beneath the waves, proving that the strangest biology on Earth is hidden in the deep blue.",
+  "scenes": [
+    {
+      "narration": "Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host.",
+      "visual_keywords": [
+        "deep ocean",
+        "mysterious water",
+        "dark sea"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark, murky deep-sea environment with dim ethereal light filtering down, mysterious shadows moving in the water, highly detailed photorealistic rendering.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish.",
+      "visual_keywords": [
+        "marine life",
+        "glowing fish",
+        "underwater glowing cells"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of a solitary fish swimming through dark ocean waters surrounded by eerie glowing microscopic biological particles and cellular shapes floating in the water.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of dying with the original host, these rogue mutant cells break free into the water column and survive in the open ocean like microscopic predators.",
+      "visual_keywords": [
+        "microscopic cells",
+        "glowing organisms",
+        "cellular biology"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 macro shot of luminous, aggressive mutant cells floating and drifting in dark blue aquatic fluid, highly detailed scientific visualization with dramatic lighting.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "When they bump into a healthy fish, the foreign cells invade and trigger a tumor, proving the strangest biology on Earth is hidden in the deep blue.",
+      "visual_keywords": [
+        "deep sea fish",
+        "ocean mystery",
+        "underwater glow"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 close-up of a unique deep-sea fish swimming in dark waters with subtle bioluminescent highlights on its scales, cinematic lighting, ultra-realistic.",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Ocean's Most Terrifying Contagious Cancer #Shorts",
+    "description": "Discover the bizarre phenomenon of transmissible cancers in the deep ocean, where rogue mutant cells break free from a host and hunt for new victims. Dive into this mind-bending marine biology mystery!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "MarineBiology",
+      "Science",
+      "OceanSecrets",
+      "Nature",
+      "Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "A cancer that hunts in the open ocean? This marine biology mystery is terrifying. 🌊🧬 #science #ocean #nature #mysteries #biology (Visuals generated with AI.)",
+    "hashtags": [
+      "marinebiology",
+      "science",
+      "ocean",
+      "nature",
+      "bizarre"
+    ]
+  }
+}
