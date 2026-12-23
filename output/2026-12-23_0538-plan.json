@@ -1,0 +1,83 @@
+{
+  "picked_trend": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+  "why_viral": "The sudden emergence of an entirely uncontacted human group from the deep Amazon touches on deep primal curiosity, the mystery of hidden worlds, and the profound ethics of first contact in the modern age.",
+  "core_idea": "An uncontacted Amazonian tribe has unexpectedly emerged from deep jungle isolation, forcing a delicate and complex global debate on first contact and protection.",
+  "video_title": "The Amazon's Last Hidden Tribe Just Stepped Out",
+  "script": "Deep inside the world's most impenetrable jungle, a group of people who have literally never seen the modern world have just stepped out into the open. For centuries, this uncontacted Amazonian tribe lived in total isolation from the rest of humanity, shielded by thousands of miles of dense canopy. But sudden ecological pressures and changing river routes have forced them to the edge of civilization. Now, anthropologists and government agencies face one of the most delicate ethical dilemmas in modern history. How do you protect a vulnerable population that possesses zero immunity to common diseases, while respecting their sovereign choice to remain completely unknown?",
+  "scenes": [
+    {
+      "narration": "Deep inside the world's most impenetrable jungle, a group of people who have literally never seen the modern world have just stepped out into the open.",
+      "visual_keywords": [
+        "amazon rainforest",
+        "dense canopy",
+        "tropical jungle"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 drone shot gliding over a dense, misty Amazon rainforest canopy at sunrise, rays of golden light piercing through thick emerald foliage, highly detailed natural environment, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "For centuries, this uncontacted Amazonian tribe lived in total isolation from the rest of humanity, shielded by thousands of miles of dense canopy.",
+      "visual_keywords": [
+        "river bank",
+        "primitive shelter",
+        "remote wilderness"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a wide, winding brown river cutting through a lush green jungle riverbank, ancient trees hanging over the water, misty atmosphere, realistic photography style, no text",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "But sudden ecological pressures and changing river routes have forced them to the edge of civilization.",
+      "visual_keywords": [
+        "jungle edge",
+        "river current",
+        "wild landscape"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 close-up of rushing river water brushing against muddy riverbanks lined with wild tropical ferns and towering trees under an overcast sky, dramatic lighting, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Now, anthropologists and government agencies face one of the most delicate ethical dilemmas in modern history.",
+      "visual_keywords": [
+        "scientific camp",
+        "jungle research",
+        "map study"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot inside a rustic wooden research outpost deep in the jungle, warm lantern light casting shadows on topographical maps and scientific instruments, highly detailed, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "How do you protect a vulnerable population while respecting their sovereign choice to remain completely unknown?",
+      "visual_keywords": [
+        "misty forest",
+        "nature horizon",
+        "deep woods"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 wide shot of a vast, misty green jungle stretching toward the horizon under a moody twilight sky, evoking a sense of ancient mystery and untouched wilderness, no text",
+      "motion": "zoom_in",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Amazon's Last Hidden Tribe Just Stepped Out",
+    "description": "An uncontacted tribe has unexpectedly emerged from the deep Amazon in Brazil, sparking a profound global debate on first contact, anthropology, and protection. Discover the real story behind this rare event.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Amazon",
+      "#Mystery",
+      "#History",
+      "#Science"
+    ]
+  },
+  "tiktok": {
+    "caption": "They lived completely isolated for centuries... until now. The truth about the Amazon's newly emerged tribe. (Visuals generated with AI.)",
+    "hashtags": [
+      "#amazonrainforest",
+      "#uncontactedtribe",
+      "#history",
+      "#curiosity"
+    ]
+  }
+}
