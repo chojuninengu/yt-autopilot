@@ -1,77 +1,69 @@
 {
-  "picked_trend": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-  "why_viral": "The sudden emergence of an entirely uncontacted human group from the deep Amazon touches on deep primal curiosity, the mystery of hidden worlds, and the profound ethics of first contact in the modern age.",
-  "core_idea": "An uncontacted Amazonian tribe has unexpectedly emerged from deep jungle isolation, forcing a delicate and complex global debate on first contact and protection.",
-  "video_title": "The Amazon's Last Hidden Tribe Just Stepped Out",
-  "script": "Deep inside the world's most impenetrable jungle, a group of people who have literally never seen the modern world have just stepped out into the open. For centuries, this uncontacted Amazonian tribe lived in total isolation from the rest of humanity, shielded by thousands of miles of dense canopy. But sudden ecological pressures and changing river routes have forced them to the edge of civilization. Now, anthropologists and government agencies face one of the most delicate ethical dilemmas in modern history. How do you protect a vulnerable population that possesses zero immunity to common diseases, while respecting their sovereign choice to remain completely unknown?",
+  "picked_trend": "James Webb’s mysterious Little Red Dots may not be what we thought",
+  "why_viral": "It completely upends our current understanding of the early universe, challenging long-held astronomical models and teasing a massive hidden cosmic secret.",
+  "core_idea": "James Webb Space Telescope's enigmatic 'Little Red Dots' turn out to be something radically different from ancient massive galaxies, rewriting our timeline of the cosmos.",
+  "video_title": "The Terrifying Truth Behind Webb's Little Red Dots",
+  "script": "Deep in the early universe, astronomers found strange glowing red dots that broke every rule of physics. We thought they were ancient super-galaxies packed with impossible numbers of stars. But new data reveals the shocking truth. They aren't galaxies at all. They are colossal, feeding supermassive black holes shrouded in thick cosmic dust. These monsters are growing so fast they are tearing holes right through the fabric of the early universe, forcing scientists to completely rewrite how the cosmos began.",
   "scenes": [
     {
-      "narration": "Deep inside the world's most impenetrable jungle, a group of people who have literally never seen the modern world have just stepped out into the open.",
+      "narration": "Deep in the early universe, astronomers found strange glowing red dots that broke every rule of physics.",
       "visual_keywords": [
-        "amazon rainforest",
-        "dense canopy",
-        "tropical jungle"
+        "space telescope",
+        "red glowing dots",
+        "deep cosmos"
       ],
-      "image_prompt": "Cinematic vertical 9:16 drone shot gliding over a dense, misty Amazon rainforest canopy at sunrise, rays of golden light piercing through thick emerald foliage, highly detailed natural environment, no text",
+      "image_prompt": "A stunning 3D cinematic vertical view of the deep universe filled with distant glowing red celestial objects and galaxies, cosmic dust clouds, vibrant colors, photorealistic, 9:16 aspect ratio",
       "motion": "zoom_in"
     },
     {
-      "narration": "For centuries, this uncontacted Amazonian tribe lived in total isolation from the rest of humanity, shielded by thousands of miles of dense canopy.",
+      "narration": "We thought they were ancient super-galaxies packed with impossible numbers of stars.",
       "visual_keywords": [
-        "river bank",
-        "primitive shelter",
-        "remote wilderness"
+        "galaxy cluster",
+        "stars spinning",
+        "astronomy lab"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a wide, winding brown river cutting through a lush green jungle riverbank, ancient trees hanging over the water, misty atmosphere, realistic photography style, no text",
-      "motion": "pan_right"
-    },
-    {
-      "narration": "But sudden ecological pressures and changing river routes have forced them to the edge of civilization.",
-      "visual_keywords": [
-        "jungle edge",
-        "river current",
-        "wild landscape"
-      ],
-      "image_prompt": "Cinematic vertical 9:16 close-up of rushing river water brushing against muddy riverbanks lined with wild tropical ferns and towering trees under an overcast sky, dramatic lighting, no text",
-      "motion": "zoom_out"
-    },
-    {
-      "narration": "Now, anthropologists and government agencies face one of the most delicate ethical dilemmas in modern history.",
-      "visual_keywords": [
-        "scientific camp",
-        "jungle research",
-        "map study"
-      ],
-      "image_prompt": "Cinematic vertical 9:16 shot inside a rustic wooden research outpost deep in the jungle, warm lantern light casting shadows on topographical maps and scientific instruments, highly detailed, no text",
+      "image_prompt": "A vertical cinematic 3D shot of massive ancient spiral galaxies glowing brilliantly against the dark void of space, nebulae and star clusters, highly detailed, 9:16 aspect ratio",
       "motion": "pan_left"
     },
     {
-      "narration": "How do you protect a vulnerable population while respecting their sovereign choice to remain completely unknown?",
+      "narration": "But new data reveals the shocking truth. They aren't galaxies at all. They are colossal, feeding supermassive black holes.",
       "visual_keywords": [
-        "misty forest",
-        "nature horizon",
-        "deep woods"
+        "black hole",
+        "accretion disk",
+        "cosmic dust"
       ],
-      "image_prompt": "Cinematic vertical 9:16 wide shot of a vast, misty green jungle stretching toward the horizon under a moody twilight sky, evoking a sense of ancient mystery and untouched wilderness, no text",
-      "motion": "zoom_in"
+      "image_prompt": "A vertical cinematic 3D view of a massive supermassive black hole with a glowing accretion disk violently pulling in swirling cosmic dust and gas, dramatic lighting, 9:16 aspect ratio",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "These monsters are growing so fast they are tearing holes right through the fabric of the early universe.",
+      "visual_keywords": [
+        "universe expanding",
+        "energy blast",
+        "space anomaly"
+      ],
+      "image_prompt": "A vertical cinematic 3D shot of powerful energy jets erupting from the center of a dense cosmic dust cloud in deep space, breathtaking scale, photorealistic, 9:16 aspect ratio",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Amazon's Last Hidden Tribe Just Stepped Out",
-    "description": "An uncontacted tribe has unexpectedly emerged from the deep Amazon in Brazil, sparking a profound global debate on first contact, anthropology, and protection. Discover the real story behind this rare event.\n\nVisuals generated with AI.",
+    "title": "The Terrifying Truth Behind Webb's Little Red Dots",
+    "description": "James Webb's mysterious Little Red Dots have finally been explained, and the reality is far stranger than anyone expected. Discover how these cosmic monsters are rewriting the history of our universe.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Amazon",
-      "#Mystery",
-      "#History",
-      "#Science"
+      "Space",
+      "Astronomy",
+      "JamesWebb",
+      "BlackHole",
+      "Science"
     ]
   },
   "tiktok": {
-    "caption": "They lived completely isolated for centuries... until now. The truth about the Amazon's newly emerged tribe. (Visuals generated with AI.)",
+    "caption": "We were completely wrong about the universe's oldest objects... 🌌🔭 (Visuals generated with AI.)",
     "hashtags": [
-      "#amazonrainforest",
-      "#uncontactedtribe",
-      "#history",
+      "#space",
+      "#astronomy",
+      "#jameswebb",
+      "#blackhole",
       "#curiosity"
     ]
   }
