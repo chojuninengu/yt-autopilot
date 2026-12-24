@@ -1,0 +1,72 @@
+{
+  "picked_trend": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+  "why_viral": "It highlights an invisible, extreme, and deeply fascinating human reality—a real-life subterranean hero doing a job so harrowing that modern society has completely abandoned it.",
+  "core_idea": "The story of the last human sewer diver who navigates the massive, dangerous subterranean labyrinths beneath a megacity.",
+  "video_title": "The Last Man Who Dives Into Mexico City's Sewers",
+  "script": "Deep beneath a sprawling megacity of over twenty million people, one man does a job that no one else on Earth is willing to touch. For decades, he has descended alone into the pitch-black, toxic labyrinth of Mexico City's primary drainage tunnels. Armed with just a flashlight and raw courage, he unblocks massive clogs by hand in total darkness. But as he reaches retirement age, a terrifying reality sets in. There is no replacement. No one is willing to step down into the abyss after him. When he leaves, the tunnels go dark.",
+  "scenes": [
+    {
+      "narration": "Deep beneath a sprawling megacity of over twenty million people, one man does a job that no one else on Earth is willing to touch.",
+      "visual_keywords": [
+        "subterranean tunnel",
+        "dark sewer",
+        "industrial concrete"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive, damp concrete industrial tunnel deep underground, dim atmospheric lighting reflecting off dark flowing water, highly detailed textures, photorealistic, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "For decades, he has descended alone into the pitch-black, toxic labyrinth of Mexico City's primary drainage tunnels.",
+      "visual_keywords": [
+        "worker underground",
+        "flashlight beam",
+        "drainage pipe"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a solitary worker wearing heavy protective gear and a headlamp standing inside a giant brick drainage pipe, a sharp beam of light cutting through thick mist, photorealistic, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Armed with just a flashlight and raw courage, he unblocks massive clogs by hand in total darkness.",
+      "visual_keywords": [
+        "underground debris",
+        "gloves",
+        "shadows"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 close-up shot of gloved hands clearing heavy debris from a swirling underground water current, dramatic shadows and eerie green-blue reflections, photorealistic, no text",
+      "motion": "shake",
+      "provider": "stock"
+    },
+    {
+      "narration": "But as he reaches retirement age, a terrifying reality sets in. There is no replacement. When he leaves, the tunnels go dark.",
+      "visual_keywords": [
+        "empty tunnel",
+        "fading light",
+        "mysterious depths"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot looking down a long, empty, curving concrete subterranean corridor fading into absolute blackness, a single distant flickering light, melancholic atmosphere, photorealistic, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Last Man Who Dives Into Mexico City's Sewers",
+    "description": "Meet the extraordinary man who spent decades unclogged Mexico City's massive subterranean labyrinth—and why no one will replace him.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Documentary",
+      "#Mystery",
+      "#HumanInterest",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "The most dangerous job in the world has no replacement. 🕳️💧 #subterranean #mexicocity #truestory #documentary (Visuals generated with AI.)",
+    "hashtags": [
+      "#subterranean",
+      "#mexicocity",
+      "#truestory",
+      "#documentary"
+    ]
+  }
+}
