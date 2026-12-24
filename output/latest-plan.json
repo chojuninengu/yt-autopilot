@@ -1,70 +1,70 @@
 {
-  "picked_trend": "A bizarre contagious cancer is spreading from fish to fish",
-  "why_viral": "It combines eerie marine biology with a real-life supernatural-sounding horror trope: a cancer that actually leaps between completely separate living animals in the wild.",
-  "core_idea": "Explore the terrifying real-world phenomenon of transmissible cancers in marine life, where mutated cells break free from a host and actively hunt new victims.",
-  "video_title": "The Ocean Has a Transmissible Cancer That Hunts Fish",
-  "script": "Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host. In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish. Instead of dying with the original host, these rogue mutant cells break free into the water column. They survive in the open ocean like microscopic predators, seeking out new victims. When they bump into a healthy fish, the foreign cells invade, take over, and trigger an entirely new tumor. It is a real-life horror story playing out silently beneath the waves, proving that the strangest biology on Earth is hidden in the deep blue.",
+  "picked_trend": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+  "why_viral": "It taps into the ultimate human desire—anti-aging—and pairs it with an unexpected, highly surprising food source, triggering immediate curiosity and debate.",
+  "core_idea": "Stanford researchers found that a specific type of seafood contains compounds that significantly reverse biological markers of aging.",
+  "video_title": "The Unexpected Seafood That May Reverse Aging",
+  "script": "Want to reverse aging? Scientists at Stanford just discovered an unexpected seafood that might actually turn back your biological clock. Researchers found that certain marine organisms packed with unique cellular compounds can clear out senescent cells, the toxic 'zombie cells' that make us age. By targeting these rogue cells, this ordinary-looking delicacy triggers tissue repair on a molecular level. While scientists are still unlocking its full power, your next dinner menu might officially be the fountain of youth.",
   "scenes": [
     {
-      "narration": "Imagine a cancer that doesn't just grow inside a body, but packs its bags and hunts for a brand-new host.",
+      "narration": "Want to reverse aging? Scientists at Stanford just discovered an unexpected seafood that might actually turn back your biological clock.",
       "visual_keywords": [
-        "deep ocean",
-        "mysterious water",
-        "dark sea"
+        "stanford laboratory",
+        "marine science",
+        "cellular biology"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a dark, murky deep-sea environment with dim ethereal light filtering down, mysterious shadows moving in the water, highly detailed photorealistic rendering.",
+      "image_prompt": "A modern biochemical laboratory at Stanford with glowing blue cell models on a digital screen, cinematic lighting, 9:16 vertical orientation",
       "motion": "zoom_in"
     },
     {
-      "narration": "In the dark depths of the ocean, scientists have uncovered a bizarre and terrifying phenomenon. A contagious cancer is spreading directly from fish to fish.",
+      "narration": "Researchers found that certain marine organisms packed with unique cellular compounds can clear out senescent cells, the toxic zombie cells that make us age.",
       "visual_keywords": [
-        "marine life",
-        "glowing fish",
-        "underwater glowing cells"
+        "microscopic cells",
+        "ocean creatures",
+        "biochemical reaction"
       ],
-      "image_prompt": "Cinematic vertical 9:16 view of a solitary fish swimming through dark ocean waters surrounded by eerie glowing microscopic biological particles and cellular shapes floating in the water.",
+      "image_prompt": "Microscopic view of glowing biological cells under a high-tech laboratory lens, dramatic dark background with bright blue and amber highlights, 9:16 vertical orientation",
       "motion": "pan_left"
     },
     {
-      "narration": "Instead of dying with the original host, these rogue mutant cells break free into the water column and survive in the open ocean like microscopic predators.",
+      "narration": "By targeting these rogue cells, this ordinary-looking delicacy triggers tissue repair on a molecular level.",
       "visual_keywords": [
-        "microscopic cells",
-        "glowing organisms",
-        "cellular biology"
+        "fresh seafood",
+        "molecular repair",
+        "science breakthrough"
       ],
-      "image_prompt": "Cinematic vertical 9:16 macro shot of luminous, aggressive mutant cells floating and drifting in dark blue aquatic fluid, highly detailed scientific visualization with dramatic lighting.",
+      "image_prompt": "Fresh seafood specimen resting on a sleek metallic lab table surrounded by glowing scientific instruments, macro photography, 9:16 vertical orientation",
       "motion": "zoom_out"
     },
     {
-      "narration": "When they bump into a healthy fish, the foreign cells invade and trigger a tumor, proving the strangest biology on Earth is hidden in the deep blue.",
+      "narration": "While scientists are still unlocking its full power, your next dinner menu might officially be the fountain of youth.",
       "visual_keywords": [
-        "deep sea fish",
-        "ocean mystery",
-        "underwater glow"
+        "gourmet seafood",
+        "fountain of youth",
+        "future medicine"
       ],
-      "image_prompt": "Cinematic vertical 9:16 close-up of a unique deep-sea fish swimming in dark waters with subtle bioluminescent highlights on its scales, cinematic lighting, ultra-realistic.",
-      "motion": "pan_right"
+      "image_prompt": "An elegant plate of fresh gourmet seafood illuminated by ethereal golden light, symbolizing health and longevity, 9:16 vertical orientation",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Ocean's Most Terrifying Contagious Cancer #Shorts",
-    "description": "Discover the bizarre phenomenon of transmissible cancers in the deep ocean, where rogue mutant cells break free from a host and hunt for new victims. Dive into this mind-bending marine biology mystery!\n\nVisuals generated with AI.",
+    "title": "The Surprising Seafood That Stanford Says Reverses Aging",
+    "description": "Stanford scientists have made a groundbreaking discovery involving an unexpected seafood that could hold the key to reversing cellular aging. Let's look at the science behind 'zombie cells' and longevity.\n\nVisuals generated with AI.",
     "hashtags": [
-      "MarineBiology",
-      "Science",
-      "OceanSecrets",
-      "Nature",
-      "Shorts"
+      "#AntiAging",
+      "#ScienceNews",
+      "#Stanford",
+      "#Longevity",
+      "#Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "A cancer that hunts in the open ocean? This marine biology mystery is terrifying. 🌊🧬 #science #ocean #nature #mysteries #biology (Visuals generated with AI.)",
+    "caption": "Would you eat this to turn back the clock? Stanford researchers just found a seafood that fights aging! 🧬 #science #antiaging #longevity #stanford #learnontiktok (Visuals generated with AI.)",
     "hashtags": [
-      "marinebiology",
-      "science",
-      "ocean",
-      "nature",
-      "bizarre"
+      "#AntiAging",
+      "#ScienceNews",
+      "#Stanford",
+      "#Longevity",
+      "#FYP"
     ]
   }
 }

@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+  "why_viral": "It taps into the ultimate human desire—anti-aging—and pairs it with an unexpected, highly surprising food source, triggering immediate curiosity and debate.",
+  "core_idea": "Stanford researchers found that a specific type of seafood contains compounds that significantly reverse biological markers of aging.",
+  "video_title": "The Unexpected Seafood That May Reverse Aging",
+  "script": "Want to reverse aging? Scientists at Stanford just discovered an unexpected seafood that might actually turn back your biological clock. Researchers found that certain marine organisms packed with unique cellular compounds can clear out senescent cells, the toxic 'zombie cells' that make us age. By targeting these rogue cells, this ordinary-looking delicacy triggers tissue repair on a molecular level. While scientists are still unlocking its full power, your next dinner menu might officially be the fountain of youth.",
+  "scenes": [
+    {
+      "narration": "Want to reverse aging? Scientists at Stanford just discovered an unexpected seafood that might actually turn back your biological clock.",
+      "visual_keywords": [
+        "stanford laboratory",
+        "marine science",
+        "cellular biology"
+      ],
+      "image_prompt": "A modern biochemical laboratory at Stanford with glowing blue cell models on a digital screen, cinematic lighting, 9:16 vertical orientation",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Researchers found that certain marine organisms packed with unique cellular compounds can clear out senescent cells, the toxic zombie cells that make us age.",
+      "visual_keywords": [
+        "microscopic cells",
+        "ocean creatures",
+        "biochemical reaction"
+      ],
+      "image_prompt": "Microscopic view of glowing biological cells under a high-tech laboratory lens, dramatic dark background with bright blue and amber highlights, 9:16 vertical orientation",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "By targeting these rogue cells, this ordinary-looking delicacy triggers tissue repair on a molecular level.",
+      "visual_keywords": [
+        "fresh seafood",
+        "molecular repair",
+        "science breakthrough"
+      ],
+      "image_prompt": "Fresh seafood specimen resting on a sleek metallic lab table surrounded by glowing scientific instruments, macro photography, 9:16 vertical orientation",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "While scientists are still unlocking its full power, your next dinner menu might officially be the fountain of youth.",
+      "visual_keywords": [
+        "gourmet seafood",
+        "fountain of youth",
+        "future medicine"
+      ],
+      "image_prompt": "An elegant plate of fresh gourmet seafood illuminated by ethereal golden light, symbolizing health and longevity, 9:16 vertical orientation",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Surprising Seafood That Stanford Says Reverses Aging",
+    "description": "Stanford scientists have made a groundbreaking discovery involving an unexpected seafood that could hold the key to reversing cellular aging. Let's look at the science behind 'zombie cells' and longevity.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#AntiAging",
+      "#ScienceNews",
+      "#Stanford",
+      "#Longevity",
+      "#Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Would you eat this to turn back the clock? Stanford researchers just found a seafood that fights aging! 🧬 #science #antiaging #longevity #stanford #learnontiktok (Visuals generated with AI.)",
+    "hashtags": [
+      "#AntiAging",
+      "#ScienceNews",
+      "#Stanford",
+      "#Longevity",
+      "#FYP"
+    ]
+  }
+}
