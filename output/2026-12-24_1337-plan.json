@@ -1,0 +1,72 @@
+{
+  "picked_trend": "Boosting one protein helps the brain clear its own Alzheimer's plaques",
+  "why_viral": "Taps into deep human anxieties about aging and neurodegenerative disease, offering an inspiring biological breakthrough about how the brain naturally heals itself.",
+  "core_idea": "Scientists discovered that boosting a specific protein allows the human brain to autonomously clear toxic Alzheimer's plaques, unlocking a massive clue to reversing cognitive decline.",
+  "video_title": "The Protein That Clears Your Brain's Worst Enemy",
+  "script": "Your brain has a hidden cleaning crew that can wipe away Alzheimer's plaques all by itself. Scientists just discovered that by boosting a single specific protein, the brain's natural defense cells wake up and go to work. Instead of letting toxic build-up take over, these enhanced cells devour the debris. It is a major biological shift that could completely change how we fight cognitive decline.",
+  "scenes": [
+    {
+      "narration": "Your brain has a hidden cleaning crew that can wipe away Alzheimer's plaques all by itself.",
+      "visual_keywords": [
+        "human brain",
+        "neurons",
+        "microscopy"
+      ],
+      "image_prompt": "A stunning macro 3D cinematic view of glowing glowing neurons inside the human brain with microscopic particles floating in a deep dark space, vertical 9:16, photorealistic",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just discovered that by boosting a single specific protein, the brain's natural defense cells wake up and go to work.",
+      "visual_keywords": [
+        "protein structure",
+        "biology lab",
+        "molecules"
+      ],
+      "image_prompt": "A glowing complex biological protein molecule floating in a sleek modern scientific laboratory environment with soft blue and gold lighting, vertical 9:16, photorealistic",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Instead of letting toxic build-up take over, these enhanced cells devour the debris.",
+      "visual_keywords": [
+        "cellular cleanup",
+        "microscopic action",
+        "immune cells"
+      ],
+      "image_prompt": "Microscopic view of luminous immune cells engulfing and clearing away plaque deposits inside neural tissue, highly detailed 3D animation, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is a major biological shift that could completely change how we fight cognitive decline.",
+      "visual_keywords": [
+        "hopeful science",
+        "neurology breakthrough",
+        "future medicine"
+      ],
+      "image_prompt": "An inspiring conceptual image of a glowing human silhouette with a radiant mind surrounded by soft warm light, vertical 9:16, cinematic masterpiece",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Brain's Hidden Cleaning Crew Discovered",
+    "description": "New scientific research reveals that boosting a specific protein enables the brain to clear its own Alzheimer's plaques. Could this be the key to reversing cognitive decline?\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Neuroscience",
+      "ScienceNews",
+      "BrainHealth",
+      "MedicalBreakthrough"
+    ]
+  },
+  "tiktok": {
+    "caption": "Your brain has a secret self-cleaning mode 🧠✨ #science #brainhealth #neuroscience #biology (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "brainhealth",
+      "neuroscience",
+      "medicaldiscovery"
+    ]
+  }
+}
