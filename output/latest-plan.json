@@ -1,68 +1,70 @@
 {
-  "picked_trend": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-  "why_viral": "It highlights an invisible, extreme, and deeply fascinating human reality—a real-life subterranean hero doing a job so harrowing that modern society has completely abandoned it.",
-  "core_idea": "The story of the last human sewer diver who navigates the massive, dangerous subterranean labyrinths beneath a megacity.",
-  "video_title": "The Last Man Who Dives Into Mexico City's Sewers",
-  "script": "Deep beneath a sprawling megacity of over twenty million people, one man does a job that no one else on Earth is willing to touch. For decades, he has descended alone into the pitch-black, toxic labyrinth of Mexico City's primary drainage tunnels. Armed with just a flashlight and raw courage, he unblocks massive clogs by hand in total darkness. But as he reaches retirement age, a terrifying reality sets in. There is no replacement. No one is willing to step down into the abyss after him. When he leaves, the tunnels go dark.",
+  "picked_trend": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+  "why_viral": "It tackles a massive global crisis (bee decline) with an unexpectedly hopeful, almost magical fix that dramatically multiplies colony populations, sparking immediate public wonder.",
+  "core_idea": "Discovering the exact missing nutrients in wild diets that can cause honeybee colonies to multiply up to fifteen-fold, saving global pollinators.",
+  "video_title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
+  "script": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years. But scientists just unlocked a shocking biological cheat code. By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold. It turns out, modern landscapes starved bees of vital compounds. By restoring these precise nutritional building blocks, massive hives undergo an unprecedented population boom. Nature had the recipe all along. We just forgot how to read it.",
   "scenes": [
     {
-      "narration": "Deep beneath a sprawling megacity of over twenty million people, one man does a job that no one else on Earth is willing to touch.",
+      "narration": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years.",
       "visual_keywords": [
-        "subterranean tunnel",
-        "dark sewer",
-        "industrial concrete"
+        "honeybee",
+        "flower",
+        "macro"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a massive, damp concrete industrial tunnel deep underground, dim atmospheric lighting reflecting off dark flowing water, highly detailed textures, photorealistic, no text",
+      "image_prompt": "A cinematic macro shot of a single honeybee resting on a vibrant wildflower covered in morning dew, dramatic lighting, rich textures, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "For decades, he has descended alone into the pitch-black, toxic labyrinth of Mexico City's primary drainage tunnels.",
+      "narration": "But scientists just unlocked a shocking biological cheat code.",
       "visual_keywords": [
-        "worker underground",
-        "flashlight beam",
-        "drainage pipe"
+        "laboratory",
+        "science",
+        "research"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a solitary worker wearing heavy protective gear and a headlamp standing inside a giant brick drainage pipe, a sharp beam of light cutting through thick mist, photorealistic, no text",
+      "image_prompt": "A modern high-tech research laboratory with glowing blue lights and intricate scientific instruments, cinematic depth of field, vertical 9:16",
       "motion": "pan_left"
     },
     {
-      "narration": "Armed with just a flashlight and raw courage, he unblocks massive clogs by hand in total darkness.",
+      "narration": "By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold.",
       "visual_keywords": [
-        "underground debris",
-        "gloves",
-        "shadows"
+        "swarm",
+        "beehive",
+        "nature"
       ],
-      "image_prompt": "Cinematic vertical 9:16 close-up shot of gloved hands clearing heavy debris from a swirling underground water current, dramatic shadows and eerie green-blue reflections, photorealistic, no text",
-      "motion": "shake"
+      "image_prompt": "A thriving, densely populated honeybee hive bursting with activity, golden sunlight filtering through leaves, vertical 9:16",
+      "motion": "zoom_out"
     },
     {
-      "narration": "But as he reaches retirement age, a terrifying reality sets in. There is no replacement. When he leaves, the tunnels go dark.",
+      "narration": "Nature had the recipe all along. We just forgot how to read it.",
       "visual_keywords": [
-        "empty tunnel",
-        "fading light",
-        "mysterious depths"
+        "meadow",
+        "sunset",
+        "flowers"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot looking down a long, empty, curving concrete subterranean corridor fading into absolute blackness, a single distant flickering light, melancholic atmosphere, photorealistic, no text",
-      "motion": "zoom_out"
+      "image_prompt": "A breathtaking wide shot of a vast wildflower meadow glowing in golden hour sunset light, cinematic atmosphere, vertical 9:16",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The Last Man Who Dives Into Mexico City's Sewers",
-    "description": "Meet the extraordinary man who spent decades unclogged Mexico City's massive subterranean labyrinth—and why no one will replace him.\n\nVisuals generated with AI.",
+    "title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
+    "description": "Scientists have made a breakthrough discovery in saving global pollinators by uncovering the exact missing nutrients that can multiply honeybee colonies up to 15 times over.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Documentary",
-      "#Mystery",
-      "#HumanInterest",
-      "#Shorts"
+      "bees",
+      "science",
+      "nature",
+      "discovery",
+      "biology"
     ]
   },
   "tiktok": {
-    "caption": "The most dangerous job in the world has no replacement. 🕳️💧 #subterranean #mexicocity #truestory #documentary (Visuals generated with AI.)",
+    "caption": "The ultimate cheat code to save the bees just dropped. 🐝✨ (Visuals generated with AI.)",
     "hashtags": [
-      "#subterranean",
-      "#mexicocity",
-      "#truestory",
-      "#documentary"
+      "bees",
+      "science",
+      "didyouknow",
+      "nature",
+      "mindblown"
     ]
   }
 }

@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+  "why_viral": "It tackles a massive global crisis (bee decline) with an unexpectedly hopeful, almost magical fix that dramatically multiplies colony populations, sparking immediate public wonder.",
+  "core_idea": "Discovering the exact missing nutrients in wild diets that can cause honeybee colonies to multiply up to fifteen-fold, saving global pollinators.",
+  "video_title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
+  "script": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years. But scientists just unlocked a shocking biological cheat code. By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold. It turns out, modern landscapes starved bees of vital compounds. By restoring these precise nutritional building blocks, massive hives undergo an unprecedented population boom. Nature had the recipe all along. We just forgot how to read it.",
+  "scenes": [
+    {
+      "narration": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years.",
+      "visual_keywords": [
+        "honeybee",
+        "flower",
+        "macro"
+      ],
+      "image_prompt": "A cinematic macro shot of a single honeybee resting on a vibrant wildflower covered in morning dew, dramatic lighting, rich textures, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "But scientists just unlocked a shocking biological cheat code.",
+      "visual_keywords": [
+        "laboratory",
+        "science",
+        "research"
+      ],
+      "image_prompt": "A modern high-tech research laboratory with glowing blue lights and intricate scientific instruments, cinematic depth of field, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold.",
+      "visual_keywords": [
+        "swarm",
+        "beehive",
+        "nature"
+      ],
+      "image_prompt": "A thriving, densely populated honeybee hive bursting with activity, golden sunlight filtering through leaves, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Nature had the recipe all along. We just forgot how to read it.",
+      "visual_keywords": [
+        "meadow",
+        "sunset",
+        "flowers"
+      ],
+      "image_prompt": "A breathtaking wide shot of a vast wildflower meadow glowing in golden hour sunset light, cinematic atmosphere, vertical 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
+    "description": "Scientists have made a breakthrough discovery in saving global pollinators by uncovering the exact missing nutrients that can multiply honeybee colonies up to 15 times over.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "bees",
+      "science",
+      "nature",
+      "discovery",
+      "biology"
+    ]
+  },
+  "tiktok": {
+    "caption": "The ultimate cheat code to save the bees just dropped. 🐝✨ (Visuals generated with AI.)",
+    "hashtags": [
+      "bees",
+      "science",
+      "didyouknow",
+      "nature",
+      "mindblown"
+    ]
+  }
+}
