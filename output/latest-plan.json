@@ -1,68 +1,64 @@
 {
-  "picked_trend": "Scientists discover a surprisingly human trait in baboons",
-  "why_viral": "It taps into the fascination of animal behavior mirroring human society, revealing hidden social dynamics in nature that challenge our perception of intelligence.",
-  "core_idea": "Researchers have discovered that wild baboons exhibit complex social structures and political maneuvering surprisingly similar to human behavior.",
-  "video_title": "Baboons Have Secret Political Systems",
-  "script": "What if wild animals had actual political campaigns? Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife. Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy. It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
+  "picked_trend": "World's largest telescope dome perform its first half-turn",
+  "why_viral": "It features a colossal engineering marvel—the world's largest telescope dome—moving for the first time, tapping into our deep fascination with humanity's windows to the universe and awe-inspiring megastructures.",
+  "core_idea": "The engineering triumph of the world's largest telescope dome executing its historic first half-turn, revealing the sheer scale of modern astronomy.",
+  "video_title": "The World's Largest Telescope Dome Just Moved for the First Time",
+  "script": "Imagine a structure taller than a twenty-story building rotating with absolute precision. This is the moment the world's largest telescope dome performed its very first half-turn. Weighing thousands of tons, this colossal engineering beast had to move without a single millimeter of error. Why? Because it houses an ultra-sensitive optical eye designed to peer deeper into the cosmos than ever before. One tiny miscalculation could compromise billions of dollars in stellar observation. As the massive steel structure finally clicked into place, it marked a historic milestone for humanity's quest to decode deep space secrets.",
   "scenes": [
     {
-      "narration": "What if wild animals had actual political campaigns?",
+      "narration": "Imagine a structure taller than a twenty-story building rotating with absolute precision.",
       "visual_keywords": [
-        "baboon",
-        "savanna",
-        "wildlife"
+        "massive telescope dome",
+        "engineering wonder"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a wild baboon sitting thoughtfully on an African rock savanna during golden hour, highly detailed fur texture, dramatic cinematic lighting, no text.",
+      "image_prompt": "A colossal modern telescope dome under a vast twilight sky, cinematic scale, high detail, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife.",
+      "narration": "This is the moment the world's largest telescope dome performed its very first half-turn.",
       "visual_keywords": [
-        "research",
-        "primate",
-        "behavior"
+        "huge steel structure",
+        "mechanical rotation"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a group of baboons interacting closely in a lush African landscape, showing deep social connection, soft natural lighting, no text.",
-      "motion": "pan_right"
+      "image_prompt": "A massive white observatory dome slowly rotating against a dramatic sunset background, highly detailed architecture, vertical 9:16",
+      "motion": "pan_left"
     },
     {
-      "narration": "Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy.",
+      "narration": "Weighing thousands of tons, this colossal engineering beast had to move without a single millimeter of error.",
       "visual_keywords": [
-        "alliance",
-        "group",
-        "savanna"
+        "heavy machinery",
+        "precision engineering"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of baboons moving strategically across a dusty open plain together as a coordinated troop, dramatic lighting, no text.",
+      "image_prompt": "Close up of heavy mechanical tracks and steel gears supporting a massive rotating observatory dome, vertical 9:16",
       "motion": "zoom_out"
     },
     {
-      "narration": "It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
+      "narration": "As the massive steel structure finally clicked into place, it marked a historic milestone for humanity's quest to decode deep space secrets.",
       "visual_keywords": [
-        "sunset",
-        "nature",
-        "wild"
+        "starry night sky",
+        "advanced astronomy"
       ],
-      "image_prompt": "Cinematic vertical 9:16 sunset over the vast African savanna casting long shadows, mystical atmosphere, highly detailed, no text.",
+      "image_prompt": "A giant telescope dome opening up toward a brilliant Milky Way galaxy filled with glowing stars and nebulae, vertical 9:16",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Surprising Human Trait Found in Wild Baboons",
-    "description": "Discover the incredible recent scientific discovery revealing complex political alliances and social behaviors in wild baboons that mirror human society.\n\nVisuals generated with AI.",
+    "title": "The World's Largest Telescope Dome Just Moved for the First Time",
+    "description": "Watch the historic first half-turn of the world's largest telescope dome, a monumental engineering feat designed to unlock the deepest secrets of the universe.\n\nVisuals generated with AI.",
     "hashtags": [
-      "Science",
-      "Animals",
-      "Nature",
-      "Shorts"
+      "Astronomy",
+      "Space",
+      "Engineering",
+      "Science"
     ]
   },
   "tiktok": {
-    "caption": "Baboons are doing WHAT in the savanna?! 🐒🗳️ #science #animals #nature #wildlife (Visuals generated with AI.)",
+    "caption": "The world's largest telescope dome just made its first historic move! 🔭✨ #science #astronomy #engineering #space (Visuals generated with AI.)",
     "hashtags": [
       "science",
-      "animals",
-      "nature",
-      "wildlife"
+      "astronomy",
+      "engineering",
+      "space"
     ]
   }
 }
