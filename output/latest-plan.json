@@ -1,70 +1,68 @@
 {
-  "picked_trend": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "why_viral": "It tackles a massive global crisis (bee decline) with an unexpectedly hopeful, almost magical fix that dramatically multiplies colony populations, sparking immediate public wonder.",
-  "core_idea": "Discovering the exact missing nutrients in wild diets that can cause honeybee colonies to multiply up to fifteen-fold, saving global pollinators.",
-  "video_title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
-  "script": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years. But scientists just unlocked a shocking biological cheat code. By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold. It turns out, modern landscapes starved bees of vital compounds. By restoring these precise nutritional building blocks, massive hives undergo an unprecedented population boom. Nature had the recipe all along. We just forgot how to read it.",
+  "picked_trend": "Scientists discover a surprisingly human trait in baboons",
+  "why_viral": "It taps into the fascination of animal behavior mirroring human society, revealing hidden social dynamics in nature that challenge our perception of intelligence.",
+  "core_idea": "Researchers have discovered that wild baboons exhibit complex social structures and political maneuvering surprisingly similar to human behavior.",
+  "video_title": "Baboons Have Secret Political Systems",
+  "script": "What if wild animals had actual political campaigns? Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife. Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy. It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
   "scenes": [
     {
-      "narration": "If honeybees completely vanish from Earth, our entire food supply collapses in mere years.",
+      "narration": "What if wild animals had actual political campaigns?",
       "visual_keywords": [
-        "honeybee",
-        "flower",
-        "macro"
+        "baboon",
+        "savanna",
+        "wildlife"
       ],
-      "image_prompt": "A cinematic macro shot of a single honeybee resting on a vibrant wildflower covered in morning dew, dramatic lighting, rich textures, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a wild baboon sitting thoughtfully on an African rock savanna during golden hour, highly detailed fur texture, dramatic cinematic lighting, no text.",
       "motion": "zoom_in"
     },
     {
-      "narration": "But scientists just unlocked a shocking biological cheat code.",
+      "narration": "Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife.",
       "visual_keywords": [
-        "laboratory",
-        "science",
-        "research"
+        "research",
+        "primate",
+        "behavior"
       ],
-      "image_prompt": "A modern high-tech research laboratory with glowing blue lights and intricate scientific instruments, cinematic depth of field, vertical 9:16",
-      "motion": "pan_left"
+      "image_prompt": "Cinematic vertical 9:16 shot of a group of baboons interacting closely in a lush African landscape, showing deep social connection, soft natural lighting, no text.",
+      "motion": "pan_right"
     },
     {
-      "narration": "By identifying the exact missing nutrients in modern floral diets, researchers found a way to boost wild honeybee colonies by up to fifteen-fold.",
+      "narration": "Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy.",
       "visual_keywords": [
-        "swarm",
-        "beehive",
-        "nature"
+        "alliance",
+        "group",
+        "savanna"
       ],
-      "image_prompt": "A thriving, densely populated honeybee hive bursting with activity, golden sunlight filtering through leaves, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of baboons moving strategically across a dusty open plain together as a coordinated troop, dramatic lighting, no text.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Nature had the recipe all along. We just forgot how to read it.",
+      "narration": "It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
       "visual_keywords": [
-        "meadow",
         "sunset",
-        "flowers"
+        "nature",
+        "wild"
       ],
-      "image_prompt": "A breathtaking wide shot of a vast wildflower meadow glowing in golden hour sunset light, cinematic atmosphere, vertical 9:16",
-      "motion": "pan_right"
+      "image_prompt": "Cinematic vertical 9:16 sunset over the vast African savanna casting long shadows, mystical atmosphere, highly detailed, no text.",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Secret Formula That Makes Bee Colonies Explode 15-Fold",
-    "description": "Scientists have made a breakthrough discovery in saving global pollinators by uncovering the exact missing nutrients that can multiply honeybee colonies up to 15 times over.\n\nVisuals generated with AI.",
+    "title": "The Surprising Human Trait Found in Wild Baboons",
+    "description": "Discover the incredible recent scientific discovery revealing complex political alliances and social behaviors in wild baboons that mirror human society.\n\nVisuals generated with AI.",
     "hashtags": [
-      "bees",
-      "science",
-      "nature",
-      "discovery",
-      "biology"
+      "Science",
+      "Animals",
+      "Nature",
+      "Shorts"
     ]
   },
   "tiktok": {
-    "caption": "The ultimate cheat code to save the bees just dropped. 🐝✨ (Visuals generated with AI.)",
+    "caption": "Baboons are doing WHAT in the savanna?! 🐒🗳️ #science #animals #nature #wildlife (Visuals generated with AI.)",
     "hashtags": [
-      "bees",
       "science",
-      "didyouknow",
+      "animals",
       "nature",
-      "mindblown"
+      "wildlife"
     ]
   }
 }

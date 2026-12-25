@@ -1,0 +1,72 @@
+{
+  "picked_trend": "Scientists discover a surprisingly human trait in baboons",
+  "why_viral": "It taps into the fascination of animal behavior mirroring human society, revealing hidden social dynamics in nature that challenge our perception of intelligence.",
+  "core_idea": "Researchers have discovered that wild baboons exhibit complex social structures and political maneuvering surprisingly similar to human behavior.",
+  "video_title": "Baboons Have Secret Political Systems",
+  "script": "What if wild animals had actual political campaigns? Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife. Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy. It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
+  "scenes": [
+    {
+      "narration": "What if wild animals had actual political campaigns?",
+      "visual_keywords": [
+        "baboon",
+        "savanna",
+        "wildlife"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a wild baboon sitting thoughtfully on an African rock savanna during golden hour, highly detailed fur texture, dramatic cinematic lighting, no text.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just uncovered a surprisingly human trait in baboons that will completely change how you view wildlife.",
+      "visual_keywords": [
+        "research",
+        "primate",
+        "behavior"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a group of baboons interacting closely in a lush African landscape, showing deep social connection, soft natural lighting, no text.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Turns out, these primates form complex social alliances, vote on group movements, and even engage in strategic diplomacy.",
+      "visual_keywords": [
+        "alliance",
+        "group",
+        "savanna"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of baboons moving strategically across a dusty open plain together as a coordinated troop, dramatic lighting, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It is basically an election cycle playing out in the savanna. Nature is wilder than we ever imagined.",
+      "visual_keywords": [
+        "sunset",
+        "nature",
+        "wild"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 sunset over the vast African savanna casting long shadows, mystical atmosphere, highly detailed, no text.",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Surprising Human Trait Found in Wild Baboons",
+    "description": "Discover the incredible recent scientific discovery revealing complex political alliances and social behaviors in wild baboons that mirror human society.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Science",
+      "Animals",
+      "Nature",
+      "Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "Baboons are doing WHAT in the savanna?! 🐒🗳️ #science #animals #nature #wildlife (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "animals",
+      "nature",
+      "wildlife"
+    ]
+  }
+}
