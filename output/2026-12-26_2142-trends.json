@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 572,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "source": "hackernews",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "score": 46,
+      "url": "https://ukpirateradio.co.uk/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "score": 178,
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "score": 991,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "score": 101,
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    },
+    {
+      "source": "hackernews",
+      "title": "C/C++: Faster Than Light Compiler",
+      "score": 26,
+      "url": "https://rysana.com/ftlc"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "score": 113,
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    },
+    {
+      "source": "hackernews",
+      "title": "We Built the Saturn V",
+      "score": 61,
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "score": 174,
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+    },
+    {
+      "source": "hackernews",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "score": 139,
+      "url": "https://roughlyhere.com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "score": 284,
+      "url": "https://namios.dev/#"
+    },
+    {
+      "source": "hackernews",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "score": 52,
+      "url": "https://arxiv.org/abs/1507.05724"
+    },
+    {
+      "source": "hackernews",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "score": 71,
+      "url": "https://github.com/bazelbuild/bazel/issues/32824"
+    },
+    {
+      "source": "hackernews",
+      "title": "Moonotype: A font that runs Lua",
+      "score": 54,
+      "url": "https://moonotype.jross.dev/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Logic Theorist",
+      "score": 63,
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist"
+    },
+    {
+      "source": "science_daily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "anthony richardson",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "the rookie north",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "louis riddick",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "cincinnati bengals game today",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mike gesicki",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "delta burke",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "pacers vs jazz",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "free weekend games december 2026",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "principal financial restores account access",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ethan hawke",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
