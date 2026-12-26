@@ -1,0 +1,74 @@
+{
+  "picked_trend": "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "why_viral": "It combines an imminent natural disaster warning from a major global organization with a massive, popular body of water, sparking intense existential curiosity and fear of the unknown.",
+  "core_idea": "UNESCO has issued a stark warning that a major tsunami in the Mediterranean is not just a possibility, but practically inevitable given historical patterns and shifting tectonic faults.",
+  "video_title": "The Mediterranean Tsunami Warning",
+  "script": "A massive mega-tsunami in the Mediterranean isn't a matter of if, but when. UNESCO just issued a chilling warning that a wave over one meter high is practically inevitable in the coming years. Nearly 130 million people live along these crowded coasts. Historical records show the basin has experienced devastating monster waves before, triggered by hidden underwater faults. Experts warn that preparation is the only defense left.",
+  "scenes": [
+    {
+      "narration": "A massive mega-tsunami in the Mediterranean isn't a matter of if, but when.",
+      "visual_keywords": [
+        "ocean wave",
+        "mediterranean sea",
+        "coastal city"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive, towering ocean wave rising menacingly over a sunlit historic Mediterranean coastal town with ancient stone buildings, dramatic lighting, highly detailed, photorealistic.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "UNESCO just issued a chilling warning that a wave over one meter high is practically inevitable in the coming years.",
+      "visual_keywords": [
+        "warning sign",
+        "global map",
+        "ocean depth"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a glowing digital relief map of the Mediterranean sea basin overlaid with pulsing red seismic alert markers, dark moody atmosphere, highly detailed scientific visualization.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Nearly 130 million people live along these crowded coasts.",
+      "visual_keywords": [
+        "crowded beach",
+        "coastal city",
+        "aerial view"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 aerial drone shot of densely populated European coastal cities stretching along bright turquoise waters, vibrant daylight, stunning architecture, photorealistic.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Historical records show the basin has experienced devastating monster waves before, triggered by hidden underwater faults.",
+      "visual_keywords": [
+        "underwater fault",
+        "tectonic plates",
+        "ancient ruins"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 underwater shot of a massive jagged tectonic fault line cutting through dark, deep blue ocean depths, with ancient sunken ruins nearby, cinematic volumetric lighting.",
+      "motion": "pan_left",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Why a Mediterranean Tsunami Is Inevitable",
+    "description": "UNESCO warns that a major tsunami in the Mediterranean basin is virtually guaranteed. Discover the science and history behind this looming coastal threat.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Mediterranean",
+      "Tsunami",
+      "ScienceNews",
+      "Earthquake",
+      "Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "UNESCO’s chilling warning about the Mediterranean... 🌊 #science #tsunami #earthquake #didyouknow #geology (Visuals generated with AI.)",
+    "hashtags": [
+      "mediterranean",
+      "tsunami",
+      "science",
+      "warning",
+      "geology"
+    ]
+  }
+}

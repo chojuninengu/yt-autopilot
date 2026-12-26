@@ -1,32 +1,34 @@
-# Why 1972 Moon Rocks Are Shocking Scientists Today
+# The Mediterranean Tsunami Warning
 
-**Trend:** Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth
+**Trend:** UNESCO warns that a Mediterranean tsunami is inevitable
 
-**Why it's viral:** It taps into deep space mystery, the nostalgia and ultimate mystery of Apollo-era lunar exploration, and a shocking revelation about materials that sat untouched for over 50 years.
+**Why it's viral:** It combines an imminent natural disaster warning from a major global organization with a massive, popular body of water, sparking intense existential curiosity and fear of the unknown.
 
-**Core idea:** Unopened lunar samples from Apollo 17 have finally been analyzed, revealing a completely alien chemical signature that forces scientists to rethink how the Moon and Earth were formed.
+**Core idea:** UNESCO has issued a stark warning that a major tsunami in the Mediterranean is not just a possibility, but practically inevitable given historical patterns and shifting tectonic faults.
 
 ## Script
-For over fifty years, these pristine moon rocks sat locked away in a high-security vault, completely untouched. When scientists finally cracked them open, they discovered a chemical signature that doesn't match anything on Earth. It turns out the Moon is hiding a deeply bizarre secret about our solar system's violent birth.
+A massive mega-tsunami in the Mediterranean isn't a matter of if, but when. UNESCO just issued a chilling warning that a wave over one meter high is practically inevitable in the coming years. Nearly 130 million people live along these crowded coasts. Historical records show the basin has experienced devastating monster waves before, triggered by hidden underwater faults. Experts warn that preparation is the only defense left.
 
 ## Scenes
-1. For over fifty years, these pristine moon rocks sat locked away in a high-security vault, completely untouched.  
-   _visuals: lunar sample vault, apollo canister, scientific laboratory_
-2. When scientists finally cracked them open, they discovered a chemical signature that doesn't match anything on Earth.  
-   _visuals: moon rock, microscope analysis, glowing minerals_
-3. It turns out the Moon is hiding a deeply bizarre secret about our solar system's violent birth.  
-   _visuals: lunar surface, space explosion, ancient cosmos_
+1. A massive mega-tsunami in the Mediterranean isn't a matter of if, but when.  
+   _visuals: ocean wave, mediterranean sea, coastal city_
+2. UNESCO just issued a chilling warning that a wave over one meter high is practically inevitable in the coming years.  
+   _visuals: warning sign, global map, ocean depth_
+3. Nearly 130 million people live along these crowded coasts.  
+   _visuals: crowded beach, coastal city, aerial view_
+4. Historical records show the basin has experienced devastating monster waves before, triggered by hidden underwater faults.  
+   _visuals: underwater fault, tectonic plates, ancient ruins_
 
 ## YouTube
-Why 1972 Moon Rocks Are Shocking Scientists Today
+Why a Mediterranean Tsunami Is Inevitable
 
-Sealed away since the Apollo 17 mission, untouched moon rocks have finally been analyzed—and their strange chemical makeup is rewriting what we know about our solar system.
+UNESCO warns that a major tsunami in the Mediterranean basin is virtually guaranteed. Discover the science and history behind this looming coastal threat.
 
 Visuals generated with AI.
 
-#Space #MoonRocks #Science #Astronomy #Curiosity
+#Mediterranean #Tsunami #ScienceNews #Earthquake #Curiosity
 
 ## TikTok
-They kept these moon rocks locked up for 50 years for a reason... 🌕🤯 #space #science #moon #mystery #curiosity (Visuals generated with AI.)
+UNESCO’s chilling warning about the Mediterranean... 🌊 #science #tsunami #earthquake #didyouknow #geology (Visuals generated with AI.)
 
-#space #science #moon #mystery #viral
+#mediterranean #tsunami #science #warning #geology
