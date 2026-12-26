@@ -1,64 +1,60 @@
 {
-  "picked_trend": "World's largest telescope dome perform its first half-turn",
-  "why_viral": "It features a colossal engineering marvel—the world's largest telescope dome—moving for the first time, tapping into our deep fascination with humanity's windows to the universe and awe-inspiring megastructures.",
-  "core_idea": "The engineering triumph of the world's largest telescope dome executing its historic first half-turn, revealing the sheer scale of modern astronomy.",
-  "video_title": "The World's Largest Telescope Dome Just Moved for the First Time",
-  "script": "Imagine a structure taller than a twenty-story building rotating with absolute precision. This is the moment the world's largest telescope dome performed its very first half-turn. Weighing thousands of tons, this colossal engineering beast had to move without a single millimeter of error. Why? Because it houses an ultra-sensitive optical eye designed to peer deeper into the cosmos than ever before. One tiny miscalculation could compromise billions of dollars in stellar observation. As the massive steel structure finally clicked into place, it marked a historic milestone for humanity's quest to decode deep space secrets.",
+  "picked_trend": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "why_viral": "It taps into deep space mystery, the nostalgia and ultimate mystery of Apollo-era lunar exploration, and a shocking revelation about materials that sat untouched for over 50 years.",
+  "core_idea": "Unopened lunar samples from Apollo 17 have finally been analyzed, revealing a completely alien chemical signature that forces scientists to rethink how the Moon and Earth were formed.",
+  "video_title": "Why 1972 Moon Rocks Are Shocking Scientists Today",
+  "script": "For over fifty years, these pristine moon rocks sat locked away in a high-security vault, completely untouched. When scientists finally cracked them open, they discovered a chemical signature that doesn't match anything on Earth. It turns out the Moon is hiding a deeply bizarre secret about our solar system's violent birth.",
   "scenes": [
     {
-      "narration": "Imagine a structure taller than a twenty-story building rotating with absolute precision.",
+      "narration": "For over fifty years, these pristine moon rocks sat locked away in a high-security vault, completely untouched.",
       "visual_keywords": [
-        "massive telescope dome",
-        "engineering wonder"
+        "lunar sample vault",
+        "apollo canister",
+        "scientific laboratory"
       ],
-      "image_prompt": "A colossal modern telescope dome under a vast twilight sky, cinematic scale, high detail, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a glowing metallic storage vault inside a high-tech science laboratory, holding a vintage Apollo-era metal sample container illuminated by dramatic blue light, highly detailed textures, photorealistic.",
       "motion": "zoom_in"
     },
     {
-      "narration": "This is the moment the world's largest telescope dome performed its very first half-turn.",
+      "narration": "When scientists finally cracked them open, they discovered a chemical signature that doesn't match anything on Earth.",
       "visual_keywords": [
-        "huge steel structure",
-        "mechanical rotation"
+        "moon rock",
+        "microscope analysis",
+        "glowing minerals"
       ],
-      "image_prompt": "A massive white observatory dome slowly rotating against a dramatic sunset background, highly detailed architecture, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 shot of a dark gray jagged moon rock fragment under a high-magnification laboratory laser microscope, sparkling with strange unknown crystalline mineral veins of gold and violet, dramatic dark background, photorealistic.",
       "motion": "pan_left"
     },
     {
-      "narration": "Weighing thousands of tons, this colossal engineering beast had to move without a single millimeter of error.",
+      "narration": "It turns out the Moon is hiding a deeply bizarre secret about our solar system's violent birth.",
       "visual_keywords": [
-        "heavy machinery",
-        "precision engineering"
+        "lunar surface",
+        "space explosion",
+        "ancient cosmos"
       ],
-      "image_prompt": "Close up of heavy mechanical tracks and steel gears supporting a massive rotating observatory dome, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 wide shot of the cratered lunar surface in deep space with a massive fiery cosmic impact event visible in the distant background, starry nebula, vibrant colors, cinematic lighting, photorealistic.",
       "motion": "zoom_out"
-    },
-    {
-      "narration": "As the massive steel structure finally clicked into place, it marked a historic milestone for humanity's quest to decode deep space secrets.",
-      "visual_keywords": [
-        "starry night sky",
-        "advanced astronomy"
-      ],
-      "image_prompt": "A giant telescope dome opening up toward a brilliant Milky Way galaxy filled with glowing stars and nebulae, vertical 9:16",
-      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The World's Largest Telescope Dome Just Moved for the First Time",
-    "description": "Watch the historic first half-turn of the world's largest telescope dome, a monumental engineering feat designed to unlock the deepest secrets of the universe.\n\nVisuals generated with AI.",
+    "title": "Why 1972 Moon Rocks Are Shocking Scientists Today",
+    "description": "Sealed away since the Apollo 17 mission, untouched moon rocks have finally been analyzed—and their strange chemical makeup is rewriting what we know about our solar system.\n\nVisuals generated with AI.",
     "hashtags": [
-      "Astronomy",
-      "Space",
-      "Engineering",
-      "Science"
+      "#Space",
+      "#MoonRocks",
+      "#Science",
+      "#Astronomy",
+      "#Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "The world's largest telescope dome just made its first historic move! 🔭✨ #science #astronomy #engineering #space (Visuals generated with AI.)",
+    "caption": "They kept these moon rocks locked up for 50 years for a reason... 🌕🤯 #space #science #moon #mystery #curiosity (Visuals generated with AI.)",
     "hashtags": [
-      "science",
-      "astronomy",
-      "engineering",
-      "space"
+      "#space",
+      "#science",
+      "#moon",
+      "#mystery",
+      "#viral"
     ]
   }
 }
