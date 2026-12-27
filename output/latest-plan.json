@@ -1,70 +1,68 @@
 {
-  "picked_trend": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-  "why_viral": "It bridges mesmerizing mathematical algorithms with hypnotic visual design, showing how a computer can neatly pack complex natural geometry into any custom shape without overlapping.",
-  "core_idea": "An MIT project uses advanced math to automatically fill any shape with stunning, perfectly non-overlapping procedural floral patterns.",
-  "video_title": "The Math Secret to Filling Any Shape with Flowers",
-  "script": "Imagine trying to pack endless unique flowers inside a complex shape without a single petal ever touching or overlapping. It sounds impossible. But researchers at MIT just solved it using a brilliant new algorithm. By treating petals as dynamic geometric curves, their system generates intricate, perfectly fitted floral patterns inside any arbitrary outline instantly. Nature's geometry, entirely automated.",
+  "picked_trend": "New Collision Attacks on SHA-512",
+  "why_viral": "It exposes the hidden fragility of digital security, showing that even the heavy-duty cryptographic shields protecting our global infrastructure are vulnerable to new mathematical cracks.",
+  "core_idea": "Researchers have discovered new collision attacks on SHA-512, threatening the mathematical foundation of modern data security.",
+  "video_title": "The Cryptographic Shield Just Cracked",
+  "script": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle. Or so we thought. Researchers have just uncovered brand new collision attacks on SHA-512, one of the most heavy-duty hashing algorithms protecting the digital world. A collision happens when two completely different inputs produce the exact same digital fingerprint. It is like finding two unique human faces with identical DNA. While the internet is not collapsing tomorrow, this breakthrough forces cybersecurity experts to rethink the absolute limits of digital safety before quantum threats even arrive.",
   "scenes": [
     {
-      "narration": "Imagine trying to pack endless unique flowers inside a complex shape without a single petal ever touching or overlapping.",
+      "narration": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle.",
       "visual_keywords": [
-        "geometric flowers",
-        "complex shapes",
-        "digital art"
+        "digital lock",
+        "cyber security",
+        "glowing code"
       ],
-      "image_prompt": "A stunning vertical 9:16 cinematic close-up of vibrant, intricate digital flowers neatly packing inside a glowing geometric star shape, highly detailed, dramatic lighting, clean background, no text, no watermarks",
+      "image_prompt": "Vertical 9:16 cinematic shot of a glowing digital code matrix forming a massive intricate lock, dark moody blue and cyan lighting, hyper-realistic, photorealistic, no text",
       "motion": "zoom_in"
     },
     {
-      "narration": "It sounds impossible. But researchers at MIT just solved it using a brilliant new algorithm.",
+      "narration": "Researchers have just uncovered brand new collision attacks on SHA-512, a core algorithm protecting the digital world.",
       "visual_keywords": [
-        "algorithm code",
-        "computer graphics",
-        "mathematical patterns"
+        "server room",
+        "hacker screen",
+        "cryptography"
       ],
-      "image_prompt": "A vertical 9:16 view of glowing code lines transforming into a complex mosaic of procedural floral patterns on a dark screen, volumetric lighting, hyper-realistic, no text, no watermarks",
-      "motion": "pan_right"
+      "image_prompt": "Vertical 9:16 cinematic view inside a high-tech server room with cascading red warning lights flashing across metallic server racks, dramatic atmosphere, no text",
+      "motion": "pan_left"
     },
     {
-      "narration": "By treating petals as dynamic geometric curves, their system generates intricate, perfectly fitted floral designs inside any arbitrary outline instantly.",
+      "narration": "A collision happens when two completely different inputs produce the exact same digital fingerprint.",
       "visual_keywords": [
-        "floral design",
-        "computer generation",
-        "intricate patterns"
+        "dna strands",
+        "matching patterns",
+        "abstract geometry"
       ],
-      "image_prompt": "A vertical 9:16 cinematic shot of a computer screen showing a bird outline smoothly filling itself with interlocking colorful botanical illustrations, high contrast, clean studio lighting, no text, no watermarks",
+      "image_prompt": "Vertical 9:16 cinematic close-up of two complex glowing geometric patterns fusing together into a single bright flash of light, dark background, no text",
       "motion": "zoom_out"
     },
     {
-      "narration": "Nature's geometry, entirely automated.",
+      "narration": "This breakthrough forces experts to rethink the absolute limits of digital safety.",
       "visual_keywords": [
-        "natural geometry",
-        "stunning visuals",
-        "procedural art"
+        "cyber defense",
+        "futuristic tech",
+        "warning alert"
       ],
-      "image_prompt": "A breathtaking vertical 9:16 macro shot of a complex geometric sculpture covered in blooming procedural flowers, glowing in soft morning light, hyper-detailed, no text, no watermarks",
+      "image_prompt": "Vertical 9:16 cinematic macro shot of a glowing cryptographic key fracturing into tiny digital shards against a dark background, highly detailed, no text",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Algorithm That Fills Any Shape With Flowers",
-    "description": "How MIT researchers created a procedural algorithm to pack intricate, non-overlapping floral patterns into any arbitrary shape. Nature meets advanced mathematics.\n\nVisuals generated with AI.",
+    "title": "The Cryptographic Shield Just Cracked",
+    "description": "New collision attacks on SHA-512 have been discovered, exposing deep vulnerabilities in modern cryptography and data security.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Math",
-      "#Design",
-      "#Science",
-      "#MIT",
-      "#ProceduralArt"
+      "CyberSecurity",
+      "TechNews",
+      "Encryption",
+      "ScienceExplainer"
     ]
   },
   "tiktok": {
-    "caption": "How computers are mastering nature's geometry with zero overlaps! 🌸✨ (Visuals generated with AI.)",
+    "caption": "The math protecting the internet just got broken. 🔓 #cybersecurity #encryption #tech #didyouknow (Visuals generated with AI.)",
     "hashtags": [
-      "#maths",
-      "#flowers",
-      "#algorithm",
-      "#design",
-      "#curiosity"
+      "cybersecurity",
+      "encryption",
+      "tech",
+      "didyouknow"
     ]
   }
 }

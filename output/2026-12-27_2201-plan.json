@@ -1,0 +1,72 @@
+{
+  "picked_trend": "New Collision Attacks on SHA-512",
+  "why_viral": "It exposes the hidden fragility of digital security, showing that even the heavy-duty cryptographic shields protecting our global infrastructure are vulnerable to new mathematical cracks.",
+  "core_idea": "Researchers have discovered new collision attacks on SHA-512, threatening the mathematical foundation of modern data security.",
+  "video_title": "The Cryptographic Shield Just Cracked",
+  "script": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle. Or so we thought. Researchers have just uncovered brand new collision attacks on SHA-512, one of the most heavy-duty hashing algorithms protecting the digital world. A collision happens when two completely different inputs produce the exact same digital fingerprint. It is like finding two unique human faces with identical DNA. While the internet is not collapsing tomorrow, this breakthrough forces cybersecurity experts to rethink the absolute limits of digital safety before quantum threats even arrive.",
+  "scenes": [
+    {
+      "narration": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle.",
+      "visual_keywords": [
+        "digital lock",
+        "cyber security",
+        "glowing code"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic shot of a glowing digital code matrix forming a massive intricate lock, dark moody blue and cyan lighting, hyper-realistic, photorealistic, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Researchers have just uncovered brand new collision attacks on SHA-512, a core algorithm protecting the digital world.",
+      "visual_keywords": [
+        "server room",
+        "hacker screen",
+        "cryptography"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic view inside a high-tech server room with cascading red warning lights flashing across metallic server racks, dramatic atmosphere, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "A collision happens when two completely different inputs produce the exact same digital fingerprint.",
+      "visual_keywords": [
+        "dna strands",
+        "matching patterns",
+        "abstract geometry"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic close-up of two complex glowing geometric patterns fusing together into a single bright flash of light, dark background, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This breakthrough forces experts to rethink the absolute limits of digital safety.",
+      "visual_keywords": [
+        "cyber defense",
+        "futuristic tech",
+        "warning alert"
+      ],
+      "image_prompt": "Vertical 9:16 cinematic macro shot of a glowing cryptographic key fracturing into tiny digital shards against a dark background, highly detailed, no text",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Cryptographic Shield Just Cracked",
+    "description": "New collision attacks on SHA-512 have been discovered, exposing deep vulnerabilities in modern cryptography and data security.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "CyberSecurity",
+      "TechNews",
+      "Encryption",
+      "ScienceExplainer"
+    ]
+  },
+  "tiktok": {
+    "caption": "The math protecting the internet just got broken. 🔓 #cybersecurity #encryption #tech #didyouknow (Visuals generated with AI.)",
+    "hashtags": [
+      "cybersecurity",
+      "encryption",
+      "tech",
+      "didyouknow"
+    ]
+  }
+}
