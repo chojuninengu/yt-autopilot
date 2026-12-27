@@ -1,0 +1,63 @@
+{
+  "picked_trend": "Animal Oddballs",
+  "why_viral": "Nature's weirdest and most bizarre creatures spark instant fascination and curiosity, driving high engagement and shares.",
+  "core_idea": "Highlighting nature's wildest and most bizarre animal adaptations that defy common biology.",
+  "video_title": "Nature’s Most Bizarre Animal Oddballs",
+  "script": "Meet the animal oddballs that defy everything you thought you knew about biology. From creatures that survive total freezing to those with bizarre biological superpowers, nature's blueprint gets wildly creative. Let's look at the strangest survivors on Earth.",
+  "scenes": [
+    {
+      "narration": "Meet the animal oddballs that defy everything you thought you knew about biology.",
+      "visual_keywords": [
+        "bizarre animal",
+        "wildlife close up",
+        "nature mystery"
+      ],
+      "image_prompt": "A close up cinematic shot of a rare exotic creature with iridescent skin in a lush misty jungle, vertical 9:16 aspect ratio, dramatic lighting, high detail, photorealistic.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "From creatures that survive total freezing to those with bizarre biological superpowers, nature's blueprint gets wildly creative.",
+      "visual_keywords": [
+        "frozen animal",
+        "bioluminescence",
+        "extreme survival"
+      ],
+      "image_prompt": "A surreal deep sea creature glowing with vibrant neon patterns in pitch black underwater darkness, vertical 9:16 aspect ratio, cinematic lighting, photorealistic.",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Let's look at the strangest survivors on Earth and see how they pull off the impossible.",
+      "visual_keywords": [
+        "strange creature",
+        "wildlife wonder",
+        "mysterious nature"
+      ],
+      "image_prompt": "A unique nocturnal animal standing alert on an ancient mossy rock under moonlight, vertical 9:16 aspect ratio, cinematic atmosphere, highly detailed.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Nature’s Most Bizarre Animal Oddballs",
+    "description": "Discover the weirdest and most fascinating creatures on Earth that defy standard biology. Explore nature's wildest adaptations in under a minute!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Nature",
+      "#Animals",
+      "#Science",
+      "#Shorts",
+      "#Wildlife"
+    ]
+  },
+  "tiktok": {
+    "caption": "Nature got really creative with these ones! 🤯🌿 #animaloddballs #wildlife #nature #science (Visuals generated with AI.)",
+    "hashtags": [
+      "#animaloddballs",
+      "#wildlife",
+      "#nature",
+      "#science",
+      "#bizarre"
+    ]
+  }
+}
