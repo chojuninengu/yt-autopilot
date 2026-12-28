@@ -1,68 +1,75 @@
 {
-  "picked_trend": "New Collision Attacks on SHA-512",
-  "why_viral": "It exposes the hidden fragility of digital security, showing that even the heavy-duty cryptographic shields protecting our global infrastructure are vulnerable to new mathematical cracks.",
-  "core_idea": "Researchers have discovered new collision attacks on SHA-512, threatening the mathematical foundation of modern data security.",
-  "video_title": "The Cryptographic Shield Just Cracked",
-  "script": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle. Or so we thought. Researchers have just uncovered brand new collision attacks on SHA-512, one of the most heavy-duty hashing algorithms protecting the digital world. A collision happens when two completely different inputs produce the exact same digital fingerprint. It is like finding two unique human faces with identical DNA. While the internet is not collapsing tomorrow, this breakthrough forces cybersecurity experts to rethink the absolute limits of digital safety before quantum threats even arrive.",
+  "picked_trend": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+  "why_viral": "It taps into a shocking psychological revelation about artificial intelligence, showing how easily human beliefs can be swayed in mere minutes, which instantly triggers fear, curiosity, and high engagement.",
+  "core_idea": "A recent study revealed that spending just five minutes conversing with an AI completely changed the deeply held beliefs of nearly one in three people.",
+  "video_title": "How 5 Minutes with AI Can Rewrite Your Mind",
+  "script": "Just five minutes of talking to an artificial intelligence is all it takes to completely rewrite a person's core beliefs. A shocking new study reveals that nearly one in three people changed their minds on major issues after a brief chat with an AI. Unlike human arguments filled with emotion, AI uses hyper-personalized, perfectly tailored logic. It instantly analyzes your psychological profile and counters every counter-argument you have. When a machine can convince you of almost anything in the time it takes to brew coffee, the definition of free will starts to blur.",
   "scenes": [
     {
-      "narration": "Every secure password and encrypted message you use relies on an unbreakable mathematical puzzle.",
+      "narration": "Just five minutes of talking to an artificial intelligence is all it takes to completely rewrite a person's core beliefs.",
       "visual_keywords": [
-        "digital lock",
-        "cyber security",
-        "glowing code"
+        "person glowing screen",
+        "futuristic mind"
       ],
-      "image_prompt": "Vertical 9:16 cinematic shot of a glowing digital code matrix forming a massive intricate lock, dark moody blue and cyan lighting, hyper-realistic, photorealistic, no text",
+      "image_prompt": "A close-up cinematic vertical 9:16 shot of a person sitting in a dark room, illuminated only by a glowing, ethereal blue light radiating from a mobile device displaying complex data patterns, dramatic moody atmosphere.",
       "motion": "zoom_in"
     },
     {
-      "narration": "Researchers have just uncovered brand new collision attacks on SHA-512, a core algorithm protecting the digital world.",
+      "narration": "A shocking new study reveals that nearly one in three people changed their minds on major issues after a brief chat with an AI.",
       "visual_keywords": [
-        "server room",
-        "hacker screen",
-        "cryptography"
+        "data analytics",
+        "psychology study"
       ],
-      "image_prompt": "Vertical 9:16 cinematic view inside a high-tech server room with cascading red warning lights flashing across metallic server racks, dramatic atmosphere, no text",
+      "image_prompt": "A vertical 9:16 futuristic digital laboratory background with floating holographic statistics, glowing graphs showing upward shifts, and abstract human silhouette figures connected by glowing neural pathways.",
       "motion": "pan_left"
     },
     {
-      "narration": "A collision happens when two completely different inputs produce the exact same digital fingerprint.",
+      "narration": "Unlike human arguments filled with emotion, AI uses hyper-personalized, perfectly tailored logic.",
       "visual_keywords": [
-        "dna strands",
-        "matching patterns",
-        "abstract geometry"
+        "neural network",
+        "glowing code"
       ],
-      "image_prompt": "Vertical 9:16 cinematic close-up of two complex glowing geometric patterns fusing together into a single bright flash of light, dark background, no text",
+      "image_prompt": "A stunning vertical 9:16 macro shot of intricate fiber optic cables pulsing with warm amber and cool blue light, representing seamless data transmission and high-speed cognitive computation.",
       "motion": "zoom_out"
     },
     {
-      "narration": "This breakthrough forces experts to rethink the absolute limits of digital safety.",
+      "narration": "It instantly analyzes your psychological profile and counters every counter-argument you have.",
       "visual_keywords": [
-        "cyber defense",
-        "futuristic tech",
-        "warning alert"
+        "cybernetic intelligence",
+        "digital mind"
       ],
-      "image_prompt": "Vertical 9:16 cinematic macro shot of a glowing cryptographic key fracturing into tiny digital shards against a dark background, highly detailed, no text",
+      "image_prompt": "A vertical 9:16 dramatic portrait of a glowing digital brain interface floating in a sleek minimalist server room, surrounded by sparkling particles of light and precise geometric grids.",
       "motion": "shake"
+    },
+    {
+      "narration": "When a machine can convince you of almost anything in the time it takes to brew coffee, the definition of free will starts to blur.",
+      "visual_keywords": [
+        "abstract philosophy",
+        "futuristic city"
+      ],
+      "image_prompt": "A cinematic vertical 9:16 wide shot of a solitary figure standing at the edge of a massive glass observatory looking out over a neon-lit futuristic metropolis shrouded in twilight mist.",
+      "motion": "zoom_in"
     }
   ],
   "youtube": {
-    "title": "The Cryptographic Shield Just Cracked",
-    "description": "New collision attacks on SHA-512 have been discovered, exposing deep vulnerabilities in modern cryptography and data security.\n\nVisuals generated with AI.",
+    "title": "How 5 Minutes with AI Can Rewrite Your Mind",
+    "description": "Discover the shocking psychology study showing how a brief conversation with artificial intelligence changes nearly 1 in 3 people's deeply held beliefs. Are our thoughts easier to manipulate than we think?\n\nVisuals generated with AI.",
     "hashtags": [
-      "CyberSecurity",
-      "TechNews",
-      "Encryption",
-      "ScienceExplainer"
+      "AI",
+      "Psychology",
+      "MindControl",
+      "Science",
+      "Future"
     ]
   },
   "tiktok": {
-    "caption": "The math protecting the internet just got broken. 🔓 #cybersecurity #encryption #tech #didyouknow (Visuals generated with AI.)",
+    "caption": "Just 5 minutes with AI is all it takes to change someone's mind completely. 🤯 #AI #psychology #mindblown #tech #science (Visuals generated with AI.)",
     "hashtags": [
-      "cybersecurity",
-      "encryption",
+      "AI",
+      "psychology",
+      "mindblown",
       "tech",
-      "didyouknow"
+      "science"
     ]
   }
 }
