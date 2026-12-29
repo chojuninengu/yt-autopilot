@@ -1,68 +1,80 @@
 {
-  "picked_trend": "A bizarre contagious cancer is spreading from fish to fish",
-  "why_viral": "It involves a bizarre, almost sci-fi biological phenomenon—a cancer that acts like an infectious disease, jumping between different marine animals—which instantly triggers intense curiosity and dread.",
-  "core_idea": "Explaining the chilling reality of transmissible marine cancers that spread directly through seawater from fish to fish.",
-  "video_title": "The Contagious Cancer Spreading Through the Ocean",
-  "script": "Imagine a cancer that doesn't just stay inside one body, but spreads through the open water like a contagious virus. Scientists have discovered a bizarre phenomenon where a deadly tumor is jumping directly from fish to fish. Instead of standard genetic mutations, these rogue cells act as independent infectious organisms, surviving outside a host and hunting for new victims in the ocean depths. It sounds like science fiction, but it is happening right now beneath the waves.",
+  "picked_trend": "Strange distortions in cosmic light could unmask dark matter",
+  "why_viral": "It tackles one of the biggest mysteries in modern physics—dark matter—using a mind-bending cosmic phenomenon that everyday viewers find fascinating: invisible matter distorting the fabric of light.",
+  "core_idea": "Scientists are utilizing bizarre distortions in ancient cosmic light to hunt down and finally unmask the universe's most elusive invisible substance, dark matter.",
+  "video_title": "How We're Finally Catching Invisible Dark Matter",
+  "script": "What if the light you see from the edge of the universe is actually hiding a ghost? Scientists are tracking bizarre, subtle distortions in cosmic light to finally unmask dark matter. Because dark matter is completely invisible, it usually leaves no trace. But as light travels billions of years across the cosmos, massive clumps of this mysterious substance bend and warp the light rays around them. It is essentially a cosmic hall of mirrors. By mapping these eerie light warps, researchers can finally see the invisible scaffolding holding our universe together.",
   "scenes": [
     {
-      "narration": "Imagine a cancer that doesn't just stay inside one body, but spreads through the open water like a contagious virus.",
+      "narration": "What if the light you see from the edge of the universe is actually hiding a ghost?",
       "visual_keywords": [
-        "ocean",
-        "fish",
-        "underwater"
+        "deep space",
+        "galaxy cluster",
+        "starlight"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of dark moody ocean water with glowing mysterious fish swimming through deep blue shadows, highly detailed photorealistic style, no text",
+      "image_prompt": "A breathtaking 3D cinematic view of a distant deep space galaxy cluster shining with brilliant starlight against a vast dark cosmos, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists have discovered a bizarre phenomenon where a deadly tumor is jumping directly from fish to fish.",
+      "narration": "Scientists are tracking bizarre, subtle distortions in cosmic light to finally unmask dark matter.",
       "visual_keywords": [
-        "marine",
-        "biology",
-        "microscope"
+        "cosmic light",
+        "telescope view",
+        "space anomaly"
       ],
-      "image_prompt": "Cinematic vertical 9:16 shot of a glowing translucent marine organism under scientific examination, surrounded by dark water and bioluminescent particles, no text",
+      "image_prompt": "A stunning visual of glowing cosmic light streams bending and warping through space, creating a surreal optical illusion, vertical 9:16",
+      "motion": "pan_left"
+    },
+    {
+      "narration": "Because dark matter is completely invisible, it usually leaves no trace.",
+      "visual_keywords": [
+        "invisible void",
+        "dark cosmos",
+        "space dust"
+      ],
+      "image_prompt": "A dark, mysterious region of deep space surrounded by faint glowing nebulae and distant stars, suggesting an invisible presence, vertical 9:16",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "As light travels billions of years across the cosmos, massive clumps of this mysterious substance bend and warp the light rays around them like a cosmic hall of mirrors.",
+      "visual_keywords": [
+        "gravitational lensing",
+        "light warping",
+        "universe"
+      ],
+      "image_prompt": "A dramatic 3D cinematic depiction of gravitational lensing where bright starlight is dramatically curved and magnified around an unseen massive object, vertical 9:16",
       "motion": "pan_right"
     },
     {
-      "narration": "Instead of standard genetic mutations, these rogue cells act as independent infectious organisms, surviving outside a host.",
+      "narration": "By mapping these eerie light warps, researchers can finally see the invisible scaffolding holding our universe together.",
       "visual_keywords": [
-        "cells",
-        "glowing",
-        "microscopic"
+        "cosmic web",
+        "astronomy",
+        "mapping space"
       ],
-      "image_prompt": "Cinematic vertical 9:16 close-up of strange bioluminescent cellular structures floating in dark oceanic fluid, dramatic lighting, no text",
-      "motion": "shake"
-    },
-    {
-      "narration": "It sounds like science fiction, but it is happening right now beneath the waves.",
-      "visual_keywords": [
-        "deep sea",
-        "mysterious",
-        "dark water"
-      ],
-      "image_prompt": "Cinematic vertical 9:16 wide shot looking down into the abyssal depths of a vast, mysterious ocean trench, eerie blue light, no text",
-      "motion": "zoom_out"
+      "image_prompt": "A glowing 3D map of the cosmic web showing intricate glowing filaments of matter connecting distant galaxies across the universe, vertical 9:16",
+      "motion": "zoom_in"
     }
   ],
   "youtube": {
-    "title": "The Contagious Cancer Spreading Through the Ocean",
-    "description": "Discover the shocking biological mystery of transmissible marine cancers that spread directly through the water from fish to fish.\n\nVisuals generated with AI.",
+    "title": "How We're Finally Catching Invisible Dark Matter",
+    "description": "Scientists are using bizarre distortions in ancient cosmic light to hunt down dark matter. Discover how this cosmic hall of mirrors is revealing the universe's biggest secret.\n\nVisuals generated with AI.",
     "hashtags": [
-      "science",
-      "ocean",
-      "biology",
-      "nature"
+      "#Space",
+      "#DarkMatter",
+      "#Astronomy",
+      "#Science",
+      "#Cosmos"
     ]
   },
   "tiktok": {
-    "caption": "A cancer that acts like a virus? The ocean is wild 🌊🔬 #science #ocean #marinebiology #curiosity (Visuals generated with AI.)",
+    "caption": "The universe is hiding a giant hall of mirrors... 🌌✨ #darkmatter #space #science #astronomy #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "science",
-      "ocean",
-      "marinebiology",
-      "curiosity"
+      "#darkmatter",
+      "#space",
+      "#science",
+      "#astronomy",
+      "#curiosity"
     ]
   }
 }
