@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "score": 159,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 342,
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "score": 57,
+      "url": "https://github.com/constantterm/gln/tree/main"
+    },
+    {
+      "source": "hackernews",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "score": 71,
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "score": 149,
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "score": 74,
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "source": "hackernews",
+      "title": "Removing a fraud prevention test from Claude",
+      "score": 915,
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "score": 275,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenRouter for Uncensored Models",
+      "score": 522,
+      "url": "https://openuncensored.com"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Mind of a DeepSeek Engineer",
+      "score": 775,
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claymation with Three.js",
+      "score": 919,
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "source": "hackernews",
+      "title": "What will enter the public domain in 2027?",
+      "score": 538,
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "score": 300,
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    },
+    {
+      "source": "hackernews",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "score": 54,
+      "url": "https://github.com/ReBIOS-Project/ReBIOS"
+    },
+    {
+      "source": "hackernews",
+      "title": "Humane",
+      "score": 289,
+      "url": "https://www.yanirnulman.com/humane"
+    },
+    {
+      "source": "science_daily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "rich reese minnesota twins veteran",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "francesca eastwood tribute clint eastwood",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "is drew mestemaker playing in the bowl game",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "car chase",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "today show",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "sitcom",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "today's bowl game matchups",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jonathan haight",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mta",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "h-1b visa",
+      "traffic": "2000+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

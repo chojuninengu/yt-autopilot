@@ -1,0 +1,84 @@
+{
+  "picked_trend": "Those times the US military tried to shoot down the planet Venus",
+  "why_viral": "It combines historical absurdity, a massive celestial body, and the sheer over-the-top nature of Cold War military science into a genuine 'wait, they actually tried that?' moment.",
+  "core_idea": "During the Cold War, the US military seriously considered and attempted to target the planet Venus with experimental weapons.",
+  "video_title": "When the US Military Tried to Shoot Down Venus",
+  "script": "During the Cold War, the US military didn't just look at the stars; they tried to shoot them down. Specifically, the brightest object in our night sky: the planet Venus. Back in the 1960s, top secret projects explored whether experimental missile systems could reach interplanetary targets. Naturally, physics had other plans. Venus is millions of miles away, meaning any missile fired would arrive long after the planet had moved. It remains one of the wildest misfires in military history.",
+  "scenes": [
+    {
+      "narration": "During the Cold War, the US military didn't just look at the stars; they tried to shoot them down.",
+      "visual_keywords": [
+        "military radar",
+        "night sky",
+        "cold war"
+      ],
+      "image_prompt": "Cinematic 3D render of a massive retro Cold War radar dish pointing upward into a dark starry night sky illuminated by a brilliant glowing planet Venus, dramatic lighting, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "stock"
+    },
+    {
+      "narration": "Specifically, the brightest object in our night sky: the planet Venus.",
+      "visual_keywords": [
+        "bright planet",
+        "space view",
+        "astronomy"
+      ],
+      "image_prompt": "Stunning cinematic 3D vertical shot of the planet Venus shining brilliantly in deep space with vibrant swirling clouds and atmospheric glow, cinematic lighting",
+      "motion": "pan_right",
+      "provider": "stock"
+    },
+    {
+      "narration": "Back in the 1960s, top secret projects explored whether experimental missile systems could reach interplanetary targets.",
+      "visual_keywords": [
+        "vintage missile",
+        "launch pad",
+        "secret lab"
+      ],
+      "image_prompt": "Vertical 3D cinematic shot of a vintage 1960s experimental rocket on a launch pad under dramatic sunset skies, fog rolling across the ground, cinematic lighting",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Naturally, physics had other plans. Venus is millions of miles away, meaning any missile fired would arrive long after the planet had moved.",
+      "visual_keywords": [
+        "orbital mechanics",
+        "deep space",
+        "missile trail"
+      ],
+      "image_prompt": "Cinematic 3D vertical view of orbital paths in deep space, showing the vast distance between Earth and a glowing Venus, clean modern scientific visualization style",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "It remains one of the wildest misfires in military history.",
+      "visual_keywords": [
+        "stargazing",
+        "historical archive",
+        "night sky"
+      ],
+      "image_prompt": "Cinematic vertical shot of an old retro control room with glowing green radar screens looking up at a bright starfield through a large observatory window",
+      "motion": "zoom_in",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "When the US Military Tried to Shoot Down Venus",
+    "description": "Discover the bizarre true story of when Cold War military projects seriously targeted the brightest planet in our night sky. Subscribe for more bizarre history and science!\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#history",
+      "#space",
+      "#coldwar",
+      "#science",
+      "#curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "They actually tried to shoot down a planet... 💀 #history #space #coldwar #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "#history",
+      "#space",
+      "#coldwar",
+      "#mindblown"
+    ]
+  }
+}
