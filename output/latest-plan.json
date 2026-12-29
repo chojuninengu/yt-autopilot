@@ -1,79 +1,70 @@
 {
-  "picked_trend": "Those times the US military tried to shoot down the planet Venus",
-  "why_viral": "It combines historical absurdity, a massive celestial body, and the sheer over-the-top nature of Cold War military science into a genuine 'wait, they actually tried that?' moment.",
-  "core_idea": "During the Cold War, the US military seriously considered and attempted to target the planet Venus with experimental weapons.",
-  "video_title": "When the US Military Tried to Shoot Down Venus",
-  "script": "During the Cold War, the US military didn't just look at the stars; they tried to shoot them down. Specifically, the brightest object in our night sky: the planet Venus. Back in the 1960s, top secret projects explored whether experimental missile systems could reach interplanetary targets. Naturally, physics had other plans. Venus is millions of miles away, meaning any missile fired would arrive long after the planet had moved. It remains one of the wildest misfires in military history.",
+  "picked_trend": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+  "why_viral": "It takes a universally known, frustratingly fragile everyday experiment (the classic school egg drop challenge) and shatters our expectations by using a bizarre material science breakthrough—a hydrogel-soaked sponge—to let an egg survive a massive 13-meter plunge unscathed.",
+  "core_idea": "A fragile egg dropped from a dizzying height of 13 meters survives completely intact, thanks to a deceptively simple secret: a sponge soaked in hydrogel.",
+  "video_title": "How a Hydrogel Sponge Saves Eggs from a 13-Meter Drop",
+  "script": "What happens when you drop a raw egg from a terrifying thirteen-meter height onto concrete? It should instantly splatter into oblivion. But scientists discovered a weird material trick that changes everything. By soaking an ordinary sponge in a specialized hydrogel, they created an impact-absorbing shield. When the egg hits, the hydrogel network instantly redistributes the crushing kinetic energy, letting the fragile shell bounce away completely unbroken. Science just broke physics.",
   "scenes": [
     {
-      "narration": "During the Cold War, the US military didn't just look at the stars; they tried to shoot them down.",
+      "narration": "What happens when you drop a raw egg from a terrifying thirteen-meter height onto concrete?",
       "visual_keywords": [
-        "military radar",
-        "night sky",
-        "cold war"
+        "falling egg",
+        "high drop",
+        "concrete ground"
       ],
-      "image_prompt": "Cinematic 3D render of a massive retro Cold War radar dish pointing upward into a dark starry night sky illuminated by a brilliant glowing planet Venus, dramatic lighting, vertical 9:16",
+      "image_prompt": "A close up vertical 9:16 shot of a raw white egg hovering mid-air high above a hard grey concrete surface, dramatic lighting, highly detailed, photorealistic 3D cinematic style.",
       "motion": "zoom_in"
     },
     {
-      "narration": "Specifically, the brightest object in our night sky: the planet Venus.",
+      "narration": "It should instantly splatter into oblivion. But scientists discovered a weird material trick that changes everything.",
       "visual_keywords": [
-        "bright planet",
-        "space view",
-        "astronomy"
+        "cracked egg",
+        "splatter",
+        "science laboratory"
       ],
-      "image_prompt": "Stunning cinematic 3D vertical shot of the planet Venus shining brilliantly in deep space with vibrant swirling clouds and atmospheric glow, cinematic lighting",
+      "image_prompt": "A dramatic 3D cinematic vertical view of a high-tech science laboratory with glowing equipment and a glowing sponge resting on a metallic table.",
       "motion": "pan_right"
     },
     {
-      "narration": "Back in the 1960s, top secret projects explored whether experimental missile systems could reach interplanetary targets.",
+      "narration": "By soaking an ordinary sponge in a specialized hydrogel, they created an impact-absorbing shield.",
       "visual_keywords": [
-        "vintage missile",
-        "launch pad",
-        "secret lab"
+        "sponge",
+        "hydrogel",
+        "liquid absorption"
       ],
-      "image_prompt": "Vertical 3D cinematic shot of a vintage 1960s experimental rocket on a launch pad under dramatic sunset skies, fog rolling across the ground, cinematic lighting",
+      "image_prompt": "A macro 3D cinematic vertical shot of a porous sponge absorbing a shimmering translucent hydrogel liquid under soft blue laboratory lighting.",
       "motion": "zoom_out"
     },
     {
-      "narration": "Naturally, physics had other plans. Venus is millions of miles away, meaning any missile fired would arrive long after the planet had moved.",
+      "narration": "When the egg hits, the hydrogel network instantly redistributes the crushing kinetic energy, letting the fragile shell bounce away completely unbroken.",
       "visual_keywords": [
-        "orbital mechanics",
-        "deep space",
-        "missile trail"
+        "bouncing egg",
+        "impact absorption",
+        "unbroken egg"
       ],
-      "image_prompt": "Cinematic 3D vertical view of orbital paths in deep space, showing the vast distance between Earth and a glowing Venus, clean modern scientific visualization style",
-      "motion": "pan_left"
-    },
-    {
-      "narration": "It remains one of the wildest misfires in military history.",
-      "visual_keywords": [
-        "stargazing",
-        "historical archive",
-        "night sky"
-      ],
-      "image_prompt": "Cinematic vertical shot of an old retro control room with glowing green radar screens looking up at a bright starfield through a large observatory window",
-      "motion": "zoom_in"
+      "image_prompt": "A vibrant 3D cinematic vertical shot of a raw egg bouncing triumphantly off a hydrogel-infused sponge on concrete, completely unbroken, dynamic action capture.",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "When the US Military Tried to Shoot Down Venus",
-    "description": "Discover the bizarre true story of when Cold War military projects seriously targeted the brightest planet in our night sky. Subscribe for more bizarre history and science!\n\nVisuals generated with AI.",
+    "title": "How a Hydrogel Sponge Defeats Gravity",
+    "description": "Watch how a fragile raw egg survives a massive 13-meter drop onto concrete, thanks to an ingenious hydrogel-soaked sponge that absorbs kinetic energy.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#history",
-      "#space",
-      "#coldwar",
-      "#science",
-      "#curiosity"
+      "#Science",
+      "#Physics",
+      "#Experiment",
+      "#MaterialsScience",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "They actually tried to shoot down a planet... 💀 #history #space #coldwar #mindblown (Visuals generated with AI.)",
+    "caption": "Can an egg survive a 13-meter drop? With hydrogel, absolutely. 🤯🥚 #science #physics #experiment #mindblown (Visuals generated with AI.)",
     "hashtags": [
-      "#history",
-      "#space",
-      "#coldwar",
-      "#mindblown"
+      "#science",
+      "#physics",
+      "#experiment",
+      "#mindblown",
+      "#foryou"
     ]
   }
 }

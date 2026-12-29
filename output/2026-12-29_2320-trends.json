@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 497,
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Best short but information dense books?",
+      "score": 168,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "score": 1445,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why is everyone making the same game?",
+      "score": 74,
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Europe's Electricity, Live",
+      "score": 514,
+      "url": "https://380kv.eu/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "score": 99,
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    },
+    {
+      "source": "hackernews",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "score": 113,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "source": "hackernews",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "score": 34,
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    },
+    {
+      "source": "hackernews",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "score": 116,
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    },
+    {
+      "source": "hackernews",
+      "title": "The next wave of software innovation will come from removing layers",
+      "score": 35,
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+    },
+    {
+      "source": "hackernews",
+      "title": "String operations are evil, pick a better data structure instead",
+      "score": 31,
+      "url": "https://boppreh.com/strings"
+    },
+    {
+      "source": "hackernews",
+      "title": "EWM – Emacs Wayland Manager",
+      "score": 83,
+      "url": "https://codeberg.org/ezemtsov/ewm"
+    },
+    {
+      "source": "hackernews",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "score": 414,
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "source": "hackernews",
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "score": 35,
+      "url": "https://blog.magnolia-ca.eu/signer/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "score": 60,
+      "url": "https://pentester.ca/blog/troomi"
+    },
+    {
+      "source": "science_daily",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "magic vs hornets",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "syracuse vs florida state",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "caleb hawkins",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "uk football",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "okstate football",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "usa vs finland world juniors",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "liu vs florida",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "mestemaker",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "iihf world juniors 2027",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "dabo swinney",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
