@@ -1,70 +1,70 @@
 {
-  "picked_trend": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-  "why_viral": "Leverages the massive cultural obsession with 'The Last of Us' and real-world nightmare biology, revealing a freshly uncovered terrifying detail that stuns nature and horror fans alike.",
-  "core_idea": "Researchers have uncovered a brand new, disturbing secret about the real-world zombie fungus that mind-controls insects, showing just how much more terrifying nature's parasitic masterminds really are.",
-  "video_title": "The Real Zombie Fungus Just Got Worse",
-  "script": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined. Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated. When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover that leaves the host completely conscious while trapped inside its own body. This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos. Nature is truly stranger than fiction.",
+  "picked_trend": "Scientists turned fish cells into lasers",
+  "why_viral": "It combines living biology with futuristic physics in a bizarre concept—using actual fish tissue to generate coherent laser light—triggering immediate curiosity and disbelief.",
+  "core_idea": "Researchers successfully engineered living fish cells to emit laser light, opening up bizarre new possibilities for bio-integrated optics and medical imaging.",
+  "video_title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
+  "script": "What happens when you mix living biology with physics? Scientists just managed to turn actual fish cells into working lasers. By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light. It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
   "scenes": [
     {
-      "narration": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined.",
+      "narration": "What happens when you mix living biology with physics?",
       "visual_keywords": [
-        "dark jungle",
-        "creepy spores",
-        "mysterious fungus"
+        "microscope",
+        "fluorescent cells",
+        "laboratory"
       ],
-      "image_prompt": "Macro shot of eerie bioluminescent fungal spores glowing softly in a dark, misty tropical rainforest at night, 3D cinematic, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 macro shot of glowing microscopic biological cells under a high-tech laboratory microscope, vibrant neon cyan and amber fluorescence, highly detailed, photorealistic, no text",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated.",
+      "narration": "Scientists just managed to turn actual fish cells into working lasers.",
       "visual_keywords": [
-        "scientific laboratory",
-        "microscope view",
-        "parasite cells"
+        "zebrafish",
+        "laser beam",
+        "science lab"
       ],
-      "image_prompt": "Close up of high-tech laboratory equipment examining complex fungal filaments under microscopic blue light, dramatic lighting, 3D cinematic, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 view of a translucent zebrafish glowing with intense laser light inside a sleek scientific laboratory dish, dramatic lighting, dark background, photorealistic, no text",
       "motion": "pan_left"
     },
     {
-      "narration": "When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover.",
+      "narration": "By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light.",
       "visual_keywords": [
-        "infected insect",
-        "jungle floor",
-        "macro nature"
+        "bioluminescence",
+        "laser optics",
+        "glowing tissue"
       ],
-      "image_prompt": "Cinematic macro photography of a tiny jungle insect interacting with glowing parasitic growth on a mossy green tree branch, highly detailed, vertical 9:16",
+      "image_prompt": "Cinematic vertical 9:16 abstract close-up of vibrant biological tissue emitting a concentrated beam of coherent laser light, microscopic view, glowing particles, photorealistic, no text",
       "motion": "zoom_out"
     },
     {
-      "narration": "This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos.",
+      "narration": "It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
       "visual_keywords": [
-        "spore towers",
-        "dark forest",
-        "creepy nature"
+        "medical imaging",
+        "futuristic medicine",
+        "cellular scan"
       ],
-      "image_prompt": "A cluster of dramatic, ominous fungal stalks rising from a forest floor, releasing a cloud of fine particles into the air, dark cinematic atmosphere, vertical 9:16",
-      "motion": "shake"
+      "image_prompt": "Cinematic vertical 9:16 high-tech medical scan visualization showing glowing biological cells emitting light beams inside human tissue, futuristic aesthetic, deep blues and purples, no text",
+      "motion": "pan_right"
     }
   ],
   "youtube": {
-    "title": "The Real Zombie Fungus Just Got Worse",
-    "description": "Scientists have uncovered a disturbing new secret about the real-world zombie fungus that inspired The Last of Us. Learn how this terrifying parasite really controls its hosts.\n\nVisuals generated with AI.",
+    "title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
+    "description": "Researchers have successfully transformed living fish cells into biological lasers by harnessing fluorescent proteins. Discover how this bizarre breakthrough could revolutionize medical imaging and biotechnology.\n\nVisuals generated with AI.",
     "hashtags": [
-      "Shorts",
-      "Science",
-      "Biology",
-      "TheLastOfUs",
-      "Nature"
+      "#Science",
+      "#Biotechnology",
+      "#Curiosity",
+      "#Physics",
+      "#Shorts"
     ]
   },
   "tiktok": {
-    "caption": "The real-world zombie fungus just got a whole lot worse. 🍄🐜 #science #biology #thelastofus #nature #creepy (Visuals generated with AI.)",
+    "caption": "They turned LIVING fish cells into actual lasers! 🐟✨ Science is wild. (Visuals generated with AI.)",
     "hashtags": [
-      "science",
-      "biology",
-      "thelastofus",
-      "nature",
-      "creepy"
+      "#science",
+      "#biology",
+      "#physics",
+      "#mindblown",
+      "#learnontiktok"
     ]
   }
 }

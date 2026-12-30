@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Scientists turned fish cells into lasers",
+  "why_viral": "It combines living biology with futuristic physics in a bizarre concept—using actual fish tissue to generate coherent laser light—triggering immediate curiosity and disbelief.",
+  "core_idea": "Researchers successfully engineered living fish cells to emit laser light, opening up bizarre new possibilities for bio-integrated optics and medical imaging.",
+  "video_title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
+  "script": "What happens when you mix living biology with physics? Scientists just managed to turn actual fish cells into working lasers. By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light. It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
+  "scenes": [
+    {
+      "narration": "What happens when you mix living biology with physics?",
+      "visual_keywords": [
+        "microscope",
+        "fluorescent cells",
+        "laboratory"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 macro shot of glowing microscopic biological cells under a high-tech laboratory microscope, vibrant neon cyan and amber fluorescence, highly detailed, photorealistic, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just managed to turn actual fish cells into working lasers.",
+      "visual_keywords": [
+        "zebrafish",
+        "laser beam",
+        "science lab"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 view of a translucent zebrafish glowing with intense laser light inside a sleek scientific laboratory dish, dramatic lighting, dark background, photorealistic, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light.",
+      "visual_keywords": [
+        "bioluminescence",
+        "laser optics",
+        "glowing tissue"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 abstract close-up of vibrant biological tissue emitting a concentrated beam of coherent laser light, microscopic view, glowing particles, photorealistic, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
+      "visual_keywords": [
+        "medical imaging",
+        "futuristic medicine",
+        "cellular scan"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 high-tech medical scan visualization showing glowing biological cells emitting light beams inside human tissue, futuristic aesthetic, deep blues and purples, no text",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
+    "description": "Researchers have successfully transformed living fish cells into biological lasers by harnessing fluorescent proteins. Discover how this bizarre breakthrough could revolutionize medical imaging and biotechnology.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Biotechnology",
+      "#Curiosity",
+      "#Physics",
+      "#Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "They turned LIVING fish cells into actual lasers! 🐟✨ Science is wild. (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#biology",
+      "#physics",
+      "#mindblown",
+      "#learnontiktok"
+    ]
+  }
+}
