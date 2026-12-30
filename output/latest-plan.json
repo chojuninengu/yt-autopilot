@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Scientists turned fish cells into lasers",
-  "why_viral": "It combines living biology with futuristic physics in a bizarre concept—using actual fish tissue to generate coherent laser light—triggering immediate curiosity and disbelief.",
-  "core_idea": "Researchers successfully engineered living fish cells to emit laser light, opening up bizarre new possibilities for bio-integrated optics and medical imaging.",
-  "video_title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
-  "script": "What happens when you mix living biology with physics? Scientists just managed to turn actual fish cells into working lasers. By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light. It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
+  "picked_trend": "Life on Mars could be hiding just millimeters beneath the surface",
+  "why_viral": "It directly tackles humanity's ultimate existential question—are we alone?—by revealing that alien life might not require a deep dig, but could be sitting right under our noses.",
+  "core_idea": "Martian life may not be buried deep underground; scientists discovered it could survive just millimeters beneath the surface, shielded from harsh radiation by specific minerals.",
+  "video_title": "Alien Life Is Hiding Right Under Mars' Skin",
+  "script": "For decades, we thought finding life on Mars meant drilling deep underground. But new science reveals a shocking twist. Hidden just millimeters beneath the dusty Martian surface, alien microbes might actually be thriving. Scientists discovered that thin mineral layers can shield fragile organisms from lethal cosmic radiation while still letting in enough sunlight. That means we might not need a massive deep-core drill to make first contact. The universe's biggest secret could be sitting just a fingernail's depth away.",
   "scenes": [
     {
-      "narration": "What happens when you mix living biology with physics?",
+      "narration": "For decades, we thought finding life on Mars meant drilling deep underground.",
       "visual_keywords": [
-        "microscope",
-        "fluorescent cells",
-        "laboratory"
+        "mars surface",
+        "red dust",
+        "futuristic drill"
       ],
-      "image_prompt": "Cinematic vertical 9:16 macro shot of glowing microscopic biological cells under a high-tech laboratory microscope, vibrant neon cyan and amber fluorescence, highly detailed, photorealistic, no text",
+      "image_prompt": "A desolate red Martian landscape under a dusty amber sky, with a high-tech robotic rover drilling into the rocky ground, cinematic lighting, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just managed to turn actual fish cells into working lasers.",
+      "narration": "But new science reveals a shocking twist. Hidden just millimeters beneath the surface, microbes might be thriving.",
       "visual_keywords": [
-        "zebrafish",
-        "laser beam",
-        "science lab"
+        "microscopic view",
+        "glowing alien cells",
+        "rock layers"
       ],
-      "image_prompt": "Cinematic vertical 9:16 view of a translucent zebrafish glowing with intense laser light inside a sleek scientific laboratory dish, dramatic lighting, dark background, photorealistic, no text",
+      "image_prompt": "A macro close-up view looking just beneath the cracked surface of a Martian rock, revealing microscopic glowing bioluminescent alien microorganisms safely tucked between mineral grains, vertical 9:16",
       "motion": "pan_left"
     },
     {
-      "narration": "By taking fluorescent proteins from zebrafish and integrating them into living cells, they created biological lasers that actually emit light.",
+      "narration": "Scientists discovered that thin mineral layers shield fragile organisms from lethal cosmic radiation.",
       "visual_keywords": [
-        "bioluminescence",
-        "laser optics",
-        "glowing tissue"
+        "cosmic rays",
+        "mineral shield",
+        "glowing particles"
       ],
-      "image_prompt": "Cinematic vertical 9:16 abstract close-up of vibrant biological tissue emitting a concentrated beam of coherent laser light, microscopic view, glowing particles, photorealistic, no text",
+      "image_prompt": "Abstract conceptual visualization of fierce cosmic radiation rays bouncing off a translucent, glowing crystalline mineral shield protecting microscopic life underneath, vertical 9:16",
       "motion": "zoom_out"
     },
     {
-      "narration": "It sounds like science fiction, but this breakthrough could soon allow doctors to track cellular processes deep inside the human body using living light sources.",
+      "narration": "That means the universe's biggest secret could be sitting just a fingernail's depth away.",
       "visual_keywords": [
-        "medical imaging",
-        "futuristic medicine",
-        "cellular scan"
+        "martian sunset",
+        "finger touching sand",
+        "discovery"
       ],
-      "image_prompt": "Cinematic vertical 9:16 high-tech medical scan visualization showing glowing biological cells emitting light beams inside human tissue, futuristic aesthetic, deep blues and purples, no text",
-      "motion": "pan_right"
+      "image_prompt": "An extreme close-up of a robotic space glove gently brushing away a tiny fraction of red Martian topsoil to reveal a strange glowing green mineral underneath, majestic sunset in the background, vertical 9:16",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Scientists Just Turned Living Fish Cells Into Real Lasers",
-    "description": "Researchers have successfully transformed living fish cells into biological lasers by harnessing fluorescent proteins. Discover how this bizarre breakthrough could revolutionize medical imaging and biotechnology.\n\nVisuals generated with AI.",
+    "title": "Alien Life Is Hiding Right Under Mars' Skin",
+    "description": "We always thought we needed to dig deep to find life on Mars. But breakthrough research shows alien microbes could be hiding just millimeters beneath the surface, protected by natural mineral shields. Are we closer to first contact than we think?\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Science",
-      "#Biotechnology",
-      "#Curiosity",
-      "#Physics",
-      "#Shorts"
+      "#Mars",
+      "#SpaceDiscovery",
+      "#Astrobiology",
+      "#ScienceFacts",
+      "#Curiosity"
     ]
   },
   "tiktok": {
-    "caption": "They turned LIVING fish cells into actual lasers! 🐟✨ Science is wild. (Visuals generated with AI.)",
+    "caption": "The search for alien life just got a whole lot closer. 👽🛑 #mars #space #science #astronomy #mindblown (Visuals generated with AI.)",
     "hashtags": [
+      "#mars",
+      "#space",
       "#science",
-      "#biology",
-      "#physics",
-      "#mindblown",
-      "#learnontiktok"
+      "#alien",
+      "#discovery"
     ]
   }
 }
