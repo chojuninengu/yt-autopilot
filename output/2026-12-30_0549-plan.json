@@ -1,0 +1,74 @@
+{
+  "picked_trend": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+  "why_viral": "Leverages the massive cultural obsession with 'The Last of Us' and real-world nightmare biology, revealing a freshly uncovered terrifying detail that stuns nature and horror fans alike.",
+  "core_idea": "Researchers have uncovered a brand new, disturbing secret about the real-world zombie fungus that mind-controls insects, showing just how much more terrifying nature's parasitic masterminds really are.",
+  "video_title": "The Real Zombie Fungus Just Got Worse",
+  "script": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined. Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated. When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover that leaves the host completely conscious while trapped inside its own body. This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos. Nature is truly stranger than fiction.",
+  "scenes": [
+    {
+      "narration": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined.",
+      "visual_keywords": [
+        "dark jungle",
+        "creepy spores",
+        "mysterious fungus"
+      ],
+      "image_prompt": "Macro shot of eerie bioluminescent fungal spores glowing softly in a dark, misty tropical rainforest at night, 3D cinematic, vertical 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated.",
+      "visual_keywords": [
+        "scientific laboratory",
+        "microscope view",
+        "parasite cells"
+      ],
+      "image_prompt": "Close up of high-tech laboratory equipment examining complex fungal filaments under microscopic blue light, dramatic lighting, 3D cinematic, vertical 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover.",
+      "visual_keywords": [
+        "infected insect",
+        "jungle floor",
+        "macro nature"
+      ],
+      "image_prompt": "Cinematic macro photography of a tiny jungle insect interacting with glowing parasitic growth on a mossy green tree branch, highly detailed, vertical 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos.",
+      "visual_keywords": [
+        "spore towers",
+        "dark forest",
+        "creepy nature"
+      ],
+      "image_prompt": "A cluster of dramatic, ominous fungal stalks rising from a forest floor, releasing a cloud of fine particles into the air, dark cinematic atmosphere, vertical 9:16",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Real Zombie Fungus Just Got Worse",
+    "description": "Scientists have uncovered a disturbing new secret about the real-world zombie fungus that inspired The Last of Us. Learn how this terrifying parasite really controls its hosts.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Shorts",
+      "Science",
+      "Biology",
+      "TheLastOfUs",
+      "Nature"
+    ]
+  },
+  "tiktok": {
+    "caption": "The real-world zombie fungus just got a whole lot worse. 🍄🐜 #science #biology #thelastofus #nature #creepy (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "biology",
+      "thelastofus",
+      "nature",
+      "creepy"
+    ]
+  }
+}

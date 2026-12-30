@@ -1,70 +1,70 @@
 {
-  "picked_trend": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-  "why_viral": "It takes a universally known, frustratingly fragile everyday experiment (the classic school egg drop challenge) and shatters our expectations by using a bizarre material science breakthrough—a hydrogel-soaked sponge—to let an egg survive a massive 13-meter plunge unscathed.",
-  "core_idea": "A fragile egg dropped from a dizzying height of 13 meters survives completely intact, thanks to a deceptively simple secret: a sponge soaked in hydrogel.",
-  "video_title": "How a Hydrogel Sponge Saves Eggs from a 13-Meter Drop",
-  "script": "What happens when you drop a raw egg from a terrifying thirteen-meter height onto concrete? It should instantly splatter into oblivion. But scientists discovered a weird material trick that changes everything. By soaking an ordinary sponge in a specialized hydrogel, they created an impact-absorbing shield. When the egg hits, the hydrogel network instantly redistributes the crushing kinetic energy, letting the fragile shell bounce away completely unbroken. Science just broke physics.",
+  "picked_trend": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+  "why_viral": "Leverages the massive cultural obsession with 'The Last of Us' and real-world nightmare biology, revealing a freshly uncovered terrifying detail that stuns nature and horror fans alike.",
+  "core_idea": "Researchers have uncovered a brand new, disturbing secret about the real-world zombie fungus that mind-controls insects, showing just how much more terrifying nature's parasitic masterminds really are.",
+  "video_title": "The Real Zombie Fungus Just Got Worse",
+  "script": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined. Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated. When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover that leaves the host completely conscious while trapped inside its own body. This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos. Nature is truly stranger than fiction.",
   "scenes": [
     {
-      "narration": "What happens when you drop a raw egg from a terrifying thirteen-meter height onto concrete?",
+      "narration": "The terrifying real-world fungus that inspired The Last of Us is hiding an even darker secret than we ever imagined.",
       "visual_keywords": [
-        "falling egg",
-        "high drop",
-        "concrete ground"
+        "dark jungle",
+        "creepy spores",
+        "mysterious fungus"
       ],
-      "image_prompt": "A close up vertical 9:16 shot of a raw white egg hovering mid-air high above a hard grey concrete surface, dramatic lighting, highly detailed, photorealistic 3D cinematic style.",
+      "image_prompt": "Macro shot of eerie bioluminescent fungal spores glowing softly in a dark, misty tropical rainforest at night, 3D cinematic, vertical 9:16",
       "motion": "zoom_in"
     },
     {
-      "narration": "It should instantly splatter into oblivion. But scientists discovered a weird material trick that changes everything.",
+      "narration": "Scientists just uncovered how this parasite truly operates behind the scenes, and it makes its chilling mind-control tactics look even more sophisticated.",
       "visual_keywords": [
-        "cracked egg",
-        "splatter",
-        "science laboratory"
+        "scientific laboratory",
+        "microscope view",
+        "parasite cells"
       ],
-      "image_prompt": "A dramatic 3D cinematic vertical view of a high-tech science laboratory with glowing equipment and a glowing sponge resting on a metallic table.",
-      "motion": "pan_right"
+      "image_prompt": "Close up of high-tech laboratory equipment examining complex fungal filaments under microscopic blue light, dramatic lighting, 3D cinematic, vertical 9:16",
+      "motion": "pan_left"
     },
     {
-      "narration": "By soaking an ordinary sponge in a specialized hydrogel, they created an impact-absorbing shield.",
+      "narration": "When an ant falls victim to the spores, the fungus doesn't just hijack its nervous system. It orchestrates a methodical, slow-motion takeover.",
       "visual_keywords": [
-        "sponge",
-        "hydrogel",
-        "liquid absorption"
+        "infected insect",
+        "jungle floor",
+        "macro nature"
       ],
-      "image_prompt": "A macro 3D cinematic vertical shot of a porous sponge absorbing a shimmering translucent hydrogel liquid under soft blue laboratory lighting.",
+      "image_prompt": "Cinematic macro photography of a tiny jungle insect interacting with glowing parasitic growth on a mossy green tree branch, highly detailed, vertical 9:16",
       "motion": "zoom_out"
     },
     {
-      "narration": "When the egg hits, the hydrogel network instantly redistributes the crushing kinetic energy, letting the fragile shell bounce away completely unbroken.",
+      "narration": "This fresh discovery reveals why zombie-ant corpses linger longer in the wild, acting as lethal spore-launching towers designed to maximize absolute chaos.",
       "visual_keywords": [
-        "bouncing egg",
-        "impact absorption",
-        "unbroken egg"
+        "spore towers",
+        "dark forest",
+        "creepy nature"
       ],
-      "image_prompt": "A vibrant 3D cinematic vertical shot of a raw egg bouncing triumphantly off a hydrogel-infused sponge on concrete, completely unbroken, dynamic action capture.",
+      "image_prompt": "A cluster of dramatic, ominous fungal stalks rising from a forest floor, releasing a cloud of fine particles into the air, dark cinematic atmosphere, vertical 9:16",
       "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "How a Hydrogel Sponge Defeats Gravity",
-    "description": "Watch how a fragile raw egg survives a massive 13-meter drop onto concrete, thanks to an ingenious hydrogel-soaked sponge that absorbs kinetic energy.\n\nVisuals generated with AI.",
+    "title": "The Real Zombie Fungus Just Got Worse",
+    "description": "Scientists have uncovered a disturbing new secret about the real-world zombie fungus that inspired The Last of Us. Learn how this terrifying parasite really controls its hosts.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Science",
-      "#Physics",
-      "#Experiment",
-      "#MaterialsScience",
-      "#Shorts"
+      "Shorts",
+      "Science",
+      "Biology",
+      "TheLastOfUs",
+      "Nature"
     ]
   },
   "tiktok": {
-    "caption": "Can an egg survive a 13-meter drop? With hydrogel, absolutely. 🤯🥚 #science #physics #experiment #mindblown (Visuals generated with AI.)",
+    "caption": "The real-world zombie fungus just got a whole lot worse. 🍄🐜 #science #biology #thelastofus #nature #creepy (Visuals generated with AI.)",
     "hashtags": [
-      "#science",
-      "#physics",
-      "#experiment",
-      "#mindblown",
-      "#foryou"
+      "science",
+      "biology",
+      "thelastofus",
+      "nature",
+      "creepy"
     ]
   }
 }
