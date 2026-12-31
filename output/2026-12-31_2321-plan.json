@@ -1,0 +1,68 @@
+{
+  "picked_trend": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+  "why_viral": "It turns a common food waste product into a powerful, unexpected weapon against a devastating neurodegenerative disease, merging everyday curiosity with a major medical breakthrough.",
+  "core_idea": "Discarded strawberry leaves contain a potent compound that protects brain cells, offering a surprising new path in the fight against Parkinson's disease.",
+  "video_title": "The Parkinson's Breakthrough Hiding in Your Garbage",
+  "script": "What if the cure for a devastating brain disease was hiding in your kitchen trash? Scientists just discovered that discarded strawberry leaves contain a powerful compound with unexpected medical properties. When tested, these humble green leaves revealed molecules capable of protecting vulnerable brain cells from degeneration. It turns out agricultural waste might hold the key to fighting Parkinson's. Nature keeps its best secrets in the strangest places.",
+  "scenes": [
+    {
+      "narration": "What if the cure for a devastating brain disease was hiding in your kitchen trash?",
+      "visual_keywords": [
+        "strawberry leaves",
+        "kitchen waste"
+      ],
+      "image_prompt": "Macro shot of fresh green strawberry leaves resting on a rustic wooden countertop, dramatic cinematic lighting, photorealistic, 9:16",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Scientists just discovered that discarded strawberry leaves contain a powerful compound with unexpected medical properties.",
+      "visual_keywords": [
+        "science laboratory",
+        "research"
+      ],
+      "image_prompt": "A modern scientific laboratory with glowing green beakers and microscope equipment, cinematic lighting, photorealistic, 9:16",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "When tested, these humble green leaves revealed molecules capable of protecting vulnerable brain cells from degeneration.",
+      "visual_keywords": [
+        "brain cells",
+        "neuron protection"
+      ],
+      "image_prompt": "Glowing microscopic view of intricate neuron pathways and neural cells inside the human brain, scientific visualization, 9:16",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It turns out agricultural waste might hold the key to fighting Parkinson's. Nature keeps its best secrets in the strangest places.",
+      "visual_keywords": [
+        "nature mystery",
+        "medical discovery"
+      ],
+      "image_prompt": "A lush strawberry plant glowing softly in a mysterious sunlit forest clearing, magical realism, photorealistic, 9:16",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Parkinson's Breakthrough Hiding in Your Garbage",
+    "description": "Scientists have made an unexpected discovery: discarded strawberry leaves contain powerful compounds that could help fight Parkinson's disease. Learn how agricultural waste is turning into cutting-edge medical research.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "ScienceNews",
+      "MedicalBreakthrough",
+      "Parkinsons",
+      "Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Who knew the secret to fighting Parkinson's was right in your kitchen trash? 🍓🧠 #science #medicalbreakthrough #curiosity #health (Visuals generated with AI.)",
+    "hashtags": [
+      "science",
+      "medicalbreakthrough",
+      "curiosity",
+      "health"
+    ]
+  }
+}
