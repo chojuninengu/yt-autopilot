@@ -1,0 +1,61 @@
+{
+  "picked_trend": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "why_viral": "It taps into deep space mystery, Apollo-era nostalgia, and the mind-blowing realization that we still haven't fully decoded secrets sitting right in our labs for 50 years.",
+  "core_idea": "Unsealed Apollo moon rocks reveal bizarre chemical clues that don't match Earth, pointing to a much stranger lunar origin story.",
+  "video_title": "The Secret Inside 1972 Moon Rocks",
+  "script": "For over fifty years, a pristine lunar sample sat completely sealed in a vault, untouched since the Apollo era. When scientists finally opened it, they discovered a bizarre chemical signature that doesn't exist anywhere on Earth. This alien fingerprint is rewriting what we thought we knew about how our closest celestial neighbor was actually born. Could the Moon be carrying the dust of a totally different solar system collision?",
+  "scenes": [
+    {
+      "narration": "For over fifty years, a pristine lunar sample sat completely sealed in a vault, untouched since the Apollo era.",
+      "visual_keywords": [
+        "moon rock",
+        "laboratory vault",
+        "scientific capsule"
+      ],
+      "image_prompt": "A glowing metallic lunar sample container resting inside a dark high-tech vacuum chamber, cinematic lighting, 9:16 vertical ratio",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "When scientists finally opened it, they discovered a bizarre chemical signature that doesn't exist anywhere on Earth.",
+      "visual_keywords": [
+        "chemical composition",
+        "glowing elements",
+        "microscope lab"
+      ],
+      "image_prompt": "Close up of shimmering crystalline moon dust glowing with strange neon hues under an electron microscope, 9:16 vertical ratio",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "This alien fingerprint is rewriting what we thought we knew about how our closest celestial neighbor was actually born.",
+      "visual_keywords": [
+        "lunar surface",
+        "deep space",
+        "planet collision"
+      ],
+      "image_prompt": "An epic cinematic view of the glowing Moon hovering against deep space with vibrant cosmic dust swirling around it, 9:16 vertical ratio",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Bizarre Secret Locked Inside 1972 Moon Rocks",
+    "description": "For over five decades, a sealed lunar sample sat in storage. When researchers finally analyzed it, they found a chemical signature unlike anything on Earth.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Space",
+      "#Moon",
+      "#Science",
+      "#Mystery"
+    ]
+  },
+  "tiktok": {
+    "caption": "They finally opened a sealed 1972 moon rock and found THIS 🤯 (Visuals generated with AI.)",
+    "hashtags": [
+      "#space",
+      "#moonrocks",
+      "#science",
+      "#curiosity"
+    ]
+  }
+}
