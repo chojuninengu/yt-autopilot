@@ -1,0 +1,63 @@
+{
+  "picked_trend": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+  "why_viral": "It combines a famous pop-culture urban legend with a genuine statistical and scientific inquiry into music history, instantly captivating music lovers and morbidly curious viewers alike.",
+  "core_idea": "Investigating whether real-life rock drummers actually face an abnormally high mortality rate, mirroring the famous Spinal Tap drummer curse.",
+  "video_title": "Do Rock Drummers Actually Face a Higher Death Risk?",
+  "script": "Do rock drummers really face a terrifyingly high risk of early death, just like in the movie Spinal Tap? Statisticians actually analyzed the lifespan and career hazards of legendary drummers across decades of rock history. The results reveal a bizarre mix of extreme physical exhaustion, touring lifestyles, and statistical reality behind the curse.",
+  "scenes": [
+    {
+      "narration": "Do rock drummers really face a terrifyingly high risk of early death, just like in the movie Spinal Tap?",
+      "visual_keywords": [
+        "drummer",
+        "concert",
+        "stage lights"
+      ],
+      "image_prompt": "A dynamic 3D cinematic shot of a rock drummer playing intensely on stage under dramatic purple and blue concert lighting, motion blur on drumsticks, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Statisticians actually analyzed the lifespan and career hazards of legendary drummers across decades of rock history.",
+      "visual_keywords": [
+        "data",
+        "statistics",
+        "analytics"
+      ],
+      "image_prompt": "A moody 3D cinematic shot of vintage vinyl records and a glowing statistical chart floating in a dark studio, cinematic lighting, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "The results reveal a bizarre mix of extreme physical exhaustion, touring lifestyles, and statistical reality behind the curse.",
+      "visual_keywords": [
+        "tour bus",
+        "backstage",
+        "shadows"
+      ],
+      "image_prompt": "A dramatic 3D cinematic shot of a deserted backstage hallway in a grand concert arena, moody shadows, glowing exit sign, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
+      "motion": "zoom_out",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Do Rock Drummers Actually Face a Higher Death Risk?",
+    "description": "We look at the fascinating data and science behind the legendary 'Spinal Tap curse' and whether rock drummers really face higher mortality rates.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "MusicHistory",
+      "Science",
+      "RockAndRoll",
+      "Curiosity",
+      "Shorts"
+    ]
+  },
+  "tiktok": {
+    "caption": "Is the Spinal Tap drummer curse actually real? Scientists looked at the data! 🥁💀 #music #science #curiosity #history #rock (Visuals generated with AI.)",
+    "hashtags": [
+      "music",
+      "science",
+      "curiosity",
+      "history",
+      "rock"
+    ]
+  }
+}

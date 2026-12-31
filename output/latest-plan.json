@@ -1,70 +1,60 @@
 {
-  "picked_trend": "Life on Mars could be hiding just millimeters beneath the surface",
-  "why_viral": "It directly tackles humanity's ultimate existential question—are we alone?—by revealing that alien life might not require a deep dig, but could be sitting right under our noses.",
-  "core_idea": "Martian life may not be buried deep underground; scientists discovered it could survive just millimeters beneath the surface, shielded from harsh radiation by specific minerals.",
-  "video_title": "Alien Life Is Hiding Right Under Mars' Skin",
-  "script": "For decades, we thought finding life on Mars meant drilling deep underground. But new science reveals a shocking twist. Hidden just millimeters beneath the dusty Martian surface, alien microbes might actually be thriving. Scientists discovered that thin mineral layers can shield fragile organisms from lethal cosmic radiation while still letting in enough sunlight. That means we might not need a massive deep-core drill to make first contact. The universe's biggest secret could be sitting just a fingernail's depth away.",
+  "picked_trend": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+  "why_viral": "It combines a famous pop-culture urban legend with a genuine statistical and scientific inquiry into music history, instantly captivating music lovers and morbidly curious viewers alike.",
+  "core_idea": "Investigating whether real-life rock drummers actually face an abnormally high mortality rate, mirroring the famous Spinal Tap drummer curse.",
+  "video_title": "Do Rock Drummers Actually Face a Higher Death Risk?",
+  "script": "Do rock drummers really face a terrifyingly high risk of early death, just like in the movie Spinal Tap? Statisticians actually analyzed the lifespan and career hazards of legendary drummers across decades of rock history. The results reveal a bizarre mix of extreme physical exhaustion, touring lifestyles, and statistical reality behind the curse.",
   "scenes": [
     {
-      "narration": "For decades, we thought finding life on Mars meant drilling deep underground.",
+      "narration": "Do rock drummers really face a terrifyingly high risk of early death, just like in the movie Spinal Tap?",
       "visual_keywords": [
-        "mars surface",
-        "red dust",
-        "futuristic drill"
+        "drummer",
+        "concert",
+        "stage lights"
       ],
-      "image_prompt": "A desolate red Martian landscape under a dusty amber sky, with a high-tech robotic rover drilling into the rocky ground, cinematic lighting, vertical 9:16",
+      "image_prompt": "A dynamic 3D cinematic shot of a rock drummer playing intensely on stage under dramatic purple and blue concert lighting, motion blur on drumsticks, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
       "motion": "zoom_in"
     },
     {
-      "narration": "But new science reveals a shocking twist. Hidden just millimeters beneath the surface, microbes might be thriving.",
+      "narration": "Statisticians actually analyzed the lifespan and career hazards of legendary drummers across decades of rock history.",
       "visual_keywords": [
-        "microscopic view",
-        "glowing alien cells",
-        "rock layers"
+        "data",
+        "statistics",
+        "analytics"
       ],
-      "image_prompt": "A macro close-up view looking just beneath the cracked surface of a Martian rock, revealing microscopic glowing bioluminescent alien microorganisms safely tucked between mineral grains, vertical 9:16",
+      "image_prompt": "A moody 3D cinematic shot of vintage vinyl records and a glowing statistical chart floating in a dark studio, cinematic lighting, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
       "motion": "pan_left"
     },
     {
-      "narration": "Scientists discovered that thin mineral layers shield fragile organisms from lethal cosmic radiation.",
+      "narration": "The results reveal a bizarre mix of extreme physical exhaustion, touring lifestyles, and statistical reality behind the curse.",
       "visual_keywords": [
-        "cosmic rays",
-        "mineral shield",
-        "glowing particles"
+        "tour bus",
+        "backstage",
+        "shadows"
       ],
-      "image_prompt": "Abstract conceptual visualization of fierce cosmic radiation rays bouncing off a translucent, glowing crystalline mineral shield protecting microscopic life underneath, vertical 9:16",
+      "image_prompt": "A dramatic 3D cinematic shot of a deserted backstage hallway in a grand concert arena, moody shadows, glowing exit sign, vertical 9:16 aspect ratio, highly detailed, photorealistic, no text.",
       "motion": "zoom_out"
-    },
-    {
-      "narration": "That means the universe's biggest secret could be sitting just a fingernail's depth away.",
-      "visual_keywords": [
-        "martian sunset",
-        "finger touching sand",
-        "discovery"
-      ],
-      "image_prompt": "An extreme close-up of a robotic space glove gently brushing away a tiny fraction of red Martian topsoil to reveal a strange glowing green mineral underneath, majestic sunset in the background, vertical 9:16",
-      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "Alien Life Is Hiding Right Under Mars' Skin",
-    "description": "We always thought we needed to dig deep to find life on Mars. But breakthrough research shows alien microbes could be hiding just millimeters beneath the surface, protected by natural mineral shields. Are we closer to first contact than we think?\n\nVisuals generated with AI.",
+    "title": "Do Rock Drummers Actually Face a Higher Death Risk?",
+    "description": "We look at the fascinating data and science behind the legendary 'Spinal Tap curse' and whether rock drummers really face higher mortality rates.\n\nVisuals generated with AI.",
     "hashtags": [
-      "#Mars",
-      "#SpaceDiscovery",
-      "#Astrobiology",
-      "#ScienceFacts",
-      "#Curiosity"
+      "MusicHistory",
+      "Science",
+      "RockAndRoll",
+      "Curiosity",
+      "Shorts"
     ]
   },
   "tiktok": {
-    "caption": "The search for alien life just got a whole lot closer. 👽🛑 #mars #space #science #astronomy #mindblown (Visuals generated with AI.)",
+    "caption": "Is the Spinal Tap drummer curse actually real? Scientists looked at the data! 🥁💀 #music #science #curiosity #history #rock (Visuals generated with AI.)",
     "hashtags": [
-      "#mars",
-      "#space",
-      "#science",
-      "#alien",
-      "#discovery"
+      "music",
+      "science",
+      "curiosity",
+      "history",
+      "rock"
     ]
   }
 }

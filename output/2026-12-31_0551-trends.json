@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Request Your Claude Data",
+      "score": 115,
+      "url": "https://declauding.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "score": 464,
+      "url": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "source": "hackernews",
+      "title": "We live in a poorly written sci-fi movie",
+      "score": 48,
+      "url": "https://galshaya.com/sci-fi"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ladybird is now available for Windows",
+      "score": 1043,
+      "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Computer, Please",
+      "score": 111,
+      "url": "https://computerplease.dev/"
+    },
+    {
+      "source": "hackernews",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "score": 895,
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "score": 291,
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "score": 329,
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Down the USB-C rabbit hole",
+      "score": 377,
+      "url": "https://chuck.is/usb-c/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "score": 477,
+      "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+      "source": "hackernews",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "score": 141,
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why I love Julia",
+      "score": 108,
+      "url": "https://blog.ofdisorder.de/blogs/006.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Running Windows NT on a PlayStation 2",
+      "score": 69,
+      "url": "https://rgsilva.com/blog/ps2-nt/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "score": 76,
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+    },
+    {
+      "source": "hackernews",
+      "title": "RSS is the modern web at a more sensible pace",
+      "score": 368,
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+    },
+    {
+      "source": "science_daily",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "is today new year's eve",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "kiribati",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "daredevil",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "warriors",
+      "traffic": "10000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "跨年夜",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "druski",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "alperen şengün",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ball drop",
+      "traffic": "200+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jabari smith jr.",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "marcus smart",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}
