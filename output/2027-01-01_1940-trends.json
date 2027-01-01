@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "TRELLIS.3",
+      "score": 285,
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "score": 111,
+      "url": "https://ooopsie.dev/#program=sum-array"
+    },
+    {
+      "source": "hackernews",
+      "title": "localhost has automatic subdomains",
+      "score": 687,
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "source": "hackernews",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "score": 206,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "score": 78,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "score": 124,
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "score": 131,
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "score": 61,
+      "url": "https://github.com/idlehandsdev/the-bell"
+    },
+    {
+      "source": "hackernews",
+      "title": "Public Domain Day 2027 in Literature",
+      "score": 127,
+      "url": "https://standardebooks.org/blog/public-domain-day-2027"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "score": 171,
+      "url": ""
+    },
+    {
+      "source": "hackernews",
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "score": 1,
+      "url": "https://www.workatastartup.com/jobs/130666"
+    },
+    {
+      "source": "hackernews",
+      "title": "Crusader Kings III and AI Use",
+      "score": 66,
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Functor, Applicative, Monad",
+      "score": 70,
+      "url": "https://vitez.me/functor-applicative-monad"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "score": 50,
+      "url": "https://bigwide.net/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "score": 988,
+      "url": "https://thelastshelf.org/"
+    },
+    {
+      "source": "science_daily",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+    },
+    {
+      "source": "science_daily",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The best cars Ars Technica drove in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+    },
+    {
+      "source": "ars_technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+    },
+    {
+      "source": "techcrunch",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "bbc_world",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "tornado warning near me",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "james garner",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "bruins vs blackhawks",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "the pitt season 3",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "ncaa scores",
+      "traffic": "500+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "iowa vs mi state",
+      "traffic": "2000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "jeff bezos ai workweek predictions",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "leeds vs everton",
+      "traffic": "5000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "brendan dassey",
+      "traffic": "1000+"
+    },
+    {
+      "source": "google_trends_US",
+      "title": "burnley fc",
+      "traffic": "200+"
+    }
+  ],
+  "errors": [
+    "reddit: r/todayilearned: 404 Client Error: Not Found for url: https://www.reddit.com/r/todayilearned/top/.rss?t=day; r/damnthatsinteresting: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/damnthatsinteresting/top/.rss?t=day; r/technology: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/technology/top/.rss?t=day; r/OutOfTheLoop: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=day; r/science: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/science/top/.rss?t=day"
+  ]
+}

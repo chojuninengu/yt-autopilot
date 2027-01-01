@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Exotic quantum vortexes can be modeled with soap bubbles",
+  "why_viral": "It bridges an impossible-sounding, mind-bending concept (quantum physics) with a completely mundane, everyday childhood object (soap bubbles), creating instant visual and intellectual curiosity.",
+  "core_idea": "Physicists discovered that complex, exotic quantum vortexes can be perfectly modeled using ordinary soap bubbles, revealing hidden laws of physics in kitchen science.",
+  "video_title": "Quantum Physics Hidden Inside a Soap Bubble",
+  "script": "Did you know you can hold the secrets of quantum mechanics right in the palm of your hand? Physicists have just discovered that ordinary soap bubbles can model extreme exotic quantum vortexes. By watching how soap films swirl and tear, scientists can simulate subatomic phenomena that happen at absolute zero. It turns out the universe's most complex laws are mirroring themselves in your childhood bubble wand.",
+  "scenes": [
+    {
+      "narration": "Did you know you can hold the secrets of quantum mechanics right in the palm of your hand?",
+      "visual_keywords": [
+        "soap bubble",
+        "glowing physics",
+        "macro shot"
+      ],
+      "image_prompt": "A vibrant, iridescent soap bubble floating against a dark, cosmic background, illuminated by glowing neon blue and purple light capturing swirling color patterns, vertical 9:16, cinematic, photorealistic, no text",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Physicists have just discovered that ordinary soap bubbles can model extreme exotic quantum vortexes.",
+      "visual_keywords": [
+        "science lab",
+        "fluid dynamics",
+        "laser light"
+      ],
+      "image_prompt": "A high-speed macro photograph of a swirling soap film in a dark physics laboratory illuminated by a thin green laser beam revealing intricate vortex patterns, vertical 9:16, photorealistic, no text",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "By watching how soap films swirl and tear, scientists can simulate subatomic phenomena that happen at absolute zero.",
+      "visual_keywords": [
+        "vortex physics",
+        "abstract science",
+        "quantum ripples"
+      ],
+      "image_prompt": "A mesmerizing abstract visualization of a microscopic fluid vortex glowing with golden energy lines representing quantum fields, vertical 9:16, cinematic, photorealistic, no text",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "It turns out the universe's most complex laws are mirroring themselves in your childhood bubble wand.",
+      "visual_keywords": [
+        "childhood bubble",
+        "cosmic connection",
+        "sparkling light"
+      ],
+      "image_prompt": "A glowing soap bubble wand held up against a starry night sky with tiny sparkling light refractions, vertical 9:16, cinematic, photorealistic, no text",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "How Ordinary Soap Bubbles Reveal Quantum Physics",
+    "description": "Scientists have found a mind-bending connection between everyday soap bubbles and extreme quantum vortexes. Discover how fluid dynamics in a simple bubble help us understand subatomic physics.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "#Science",
+      "#Physics",
+      "#Quantum",
+      "#MindBlown",
+      "#Curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Your childhood bubble wand was doing quantum physics all along 🫧🤯 #science #physics #quantum #mindblown #learnontiktok (Visuals generated with AI.)",
+    "hashtags": [
+      "#science",
+      "#physics",
+      "#quantum",
+      "#mindblown",
+      "#curiosity"
+    ]
+  }
+}
