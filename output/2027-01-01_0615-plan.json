@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Squid reveal a different evolutionary route to complex nervous systems",
+  "why_viral": "It challenges everything we know about intelligence by showing that alien-like creatures evolved advanced brains completely differently from humans.",
+  "core_idea": "Squid grew complex nervous systems using an entirely separate evolutionary blueprint, proving intelligence isn't just a mammalian trait.",
+  "video_title": "Squid Brain Evolution",
+  "script": "Squids are hiding an intelligence secret that breaks the rules of evolution. While our brains grew from a traditional vertebrate blueprint, squids took an entirely alien path to complex thought. Scientists discovered their nervous systems evolved using a completely different biological mechanism. This means high-level intelligence can emerge from a totally separate blueprint in nature.",
+  "scenes": [
+    {
+      "narration": "Squids are hiding an intelligence secret that breaks the rules of evolution.",
+      "visual_keywords": [
+        "giant squid",
+        "deep ocean",
+        "bioluminescence"
+      ],
+      "image_prompt": "A majestic giant squid gliding through the deep dark ocean, glowing with subtle bioluminescent patterns, hyper-detailed 3D cinematic render, vertical 9:16, no text, no watermarks",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "While our brains grew from a traditional blueprint, squids took an entirely alien path.",
+      "visual_keywords": [
+        "neuron network",
+        "brain anatomy",
+        "science glowing"
+      ],
+      "image_prompt": "An abstract 3D visualization of glowing neural pathways and complex brain synapses pulsing with cool blue light, vertical 9:16, no text, no watermarks",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Scientists discovered their nervous systems evolved using a completely different biological mechanism.",
+      "visual_keywords": [
+        "laboratory microscope",
+        "marine biology",
+        "cellular structure"
+      ],
+      "image_prompt": "A high-tech marine biology laboratory dimly lit with neon blue accents, showing holographic cellular structures floating in the air, vertical 9:16, no text, no watermarks",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "This means high-level intelligence can emerge from a totally separate blueprint in nature.",
+      "visual_keywords": [
+        "ocean mystery",
+        "tentacles",
+        "deep sea cosmos"
+      ],
+      "image_prompt": "A close-up of a clever squid eye looking directly at the camera with intense curiosity, deep sea background with starry particles, vertical 9:16, no text, no watermarks",
+      "motion": "shake",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "Why Squid Brains Break the Rules of Evolution",
+    "description": "Squids didn't just evolve intelligence—they invented a completely different way to build a complex brain. Discover the alien biology of the deep sea.\n\nVisuals generated with AI.",
+    "hashtags": [
+      "squid",
+      "science",
+      "evolution",
+      "ocean",
+      "curiosity"
+    ]
+  },
+  "tiktok": {
+    "caption": "Squids are literally alien intelligences built on a totally different blueprint 🦑🤯 #science #ocean #evolution #curiosity #mindblown (Visuals generated with AI.)",
+    "hashtags": [
+      "squid",
+      "science",
+      "evolution",
+      "ocean",
+      "mindblown"
+    ]
+  }
+}

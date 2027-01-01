@@ -1,64 +1,70 @@
 {
-  "picked_trend": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-  "why_viral": "It turns a common food waste product into a powerful, unexpected weapon against a devastating neurodegenerative disease, merging everyday curiosity with a major medical breakthrough.",
-  "core_idea": "Discarded strawberry leaves contain a potent compound that protects brain cells, offering a surprising new path in the fight against Parkinson's disease.",
-  "video_title": "The Parkinson's Breakthrough Hiding in Your Garbage",
-  "script": "What if the cure for a devastating brain disease was hiding in your kitchen trash? Scientists just discovered that discarded strawberry leaves contain a powerful compound with unexpected medical properties. When tested, these humble green leaves revealed molecules capable of protecting vulnerable brain cells from degeneration. It turns out agricultural waste might hold the key to fighting Parkinson's. Nature keeps its best secrets in the strangest places.",
+  "picked_trend": "Squid reveal a different evolutionary route to complex nervous systems",
+  "why_viral": "It challenges everything we know about intelligence by showing that alien-like creatures evolved advanced brains completely differently from humans.",
+  "core_idea": "Squid grew complex nervous systems using an entirely separate evolutionary blueprint, proving intelligence isn't just a mammalian trait.",
+  "video_title": "Squid Brain Evolution",
+  "script": "Squids are hiding an intelligence secret that breaks the rules of evolution. While our brains grew from a traditional vertebrate blueprint, squids took an entirely alien path to complex thought. Scientists discovered their nervous systems evolved using a completely different biological mechanism. This means high-level intelligence can emerge from a totally separate blueprint in nature.",
   "scenes": [
     {
-      "narration": "What if the cure for a devastating brain disease was hiding in your kitchen trash?",
+      "narration": "Squids are hiding an intelligence secret that breaks the rules of evolution.",
       "visual_keywords": [
-        "strawberry leaves",
-        "kitchen waste"
+        "giant squid",
+        "deep ocean",
+        "bioluminescence"
       ],
-      "image_prompt": "Macro shot of fresh green strawberry leaves resting on a rustic wooden countertop, dramatic cinematic lighting, photorealistic, 9:16",
+      "image_prompt": "A majestic giant squid gliding through the deep dark ocean, glowing with subtle bioluminescent patterns, hyper-detailed 3D cinematic render, vertical 9:16, no text, no watermarks",
       "motion": "zoom_in"
     },
     {
-      "narration": "Scientists just discovered that discarded strawberry leaves contain a powerful compound with unexpected medical properties.",
+      "narration": "While our brains grew from a traditional blueprint, squids took an entirely alien path.",
       "visual_keywords": [
-        "science laboratory",
-        "research"
+        "neuron network",
+        "brain anatomy",
+        "science glowing"
       ],
-      "image_prompt": "A modern scientific laboratory with glowing green beakers and microscope equipment, cinematic lighting, photorealistic, 9:16",
+      "image_prompt": "An abstract 3D visualization of glowing neural pathways and complex brain synapses pulsing with cool blue light, vertical 9:16, no text, no watermarks",
       "motion": "pan_left"
     },
     {
-      "narration": "When tested, these humble green leaves revealed molecules capable of protecting vulnerable brain cells from degeneration.",
+      "narration": "Scientists discovered their nervous systems evolved using a completely different biological mechanism.",
       "visual_keywords": [
-        "brain cells",
-        "neuron protection"
+        "laboratory microscope",
+        "marine biology",
+        "cellular structure"
       ],
-      "image_prompt": "Glowing microscopic view of intricate neuron pathways and neural cells inside the human brain, scientific visualization, 9:16",
+      "image_prompt": "A high-tech marine biology laboratory dimly lit with neon blue accents, showing holographic cellular structures floating in the air, vertical 9:16, no text, no watermarks",
       "motion": "zoom_out"
     },
     {
-      "narration": "It turns out agricultural waste might hold the key to fighting Parkinson's. Nature keeps its best secrets in the strangest places.",
+      "narration": "This means high-level intelligence can emerge from a totally separate blueprint in nature.",
       "visual_keywords": [
-        "nature mystery",
-        "medical discovery"
+        "ocean mystery",
+        "tentacles",
+        "deep sea cosmos"
       ],
-      "image_prompt": "A lush strawberry plant glowing softly in a mysterious sunlit forest clearing, magical realism, photorealistic, 9:16",
-      "motion": "pan_right"
+      "image_prompt": "A close-up of a clever squid eye looking directly at the camera with intense curiosity, deep sea background with starry particles, vertical 9:16, no text, no watermarks",
+      "motion": "shake"
     }
   ],
   "youtube": {
-    "title": "The Parkinson's Breakthrough Hiding in Your Garbage",
-    "description": "Scientists have made an unexpected discovery: discarded strawberry leaves contain powerful compounds that could help fight Parkinson's disease. Learn how agricultural waste is turning into cutting-edge medical research.\n\nVisuals generated with AI.",
+    "title": "Why Squid Brains Break the Rules of Evolution",
+    "description": "Squids didn't just evolve intelligence—they invented a completely different way to build a complex brain. Discover the alien biology of the deep sea.\n\nVisuals generated with AI.",
     "hashtags": [
-      "ScienceNews",
-      "MedicalBreakthrough",
-      "Parkinsons",
-      "Curiosity"
+      "squid",
+      "science",
+      "evolution",
+      "ocean",
+      "curiosity"
     ]
   },
   "tiktok": {
-    "caption": "Who knew the secret to fighting Parkinson's was right in your kitchen trash? 🍓🧠 #science #medicalbreakthrough #curiosity #health (Visuals generated with AI.)",
+    "caption": "Squids are literally alien intelligences built on a totally different blueprint 🦑🤯 #science #ocean #evolution #curiosity #mindblown (Visuals generated with AI.)",
     "hashtags": [
+      "squid",
       "science",
-      "medicalbreakthrough",
-      "curiosity",
-      "health"
+      "evolution",
+      "ocean",
+      "mindblown"
     ]
   }
 }
