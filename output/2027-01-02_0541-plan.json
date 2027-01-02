@@ -1,0 +1,74 @@
+{
+  "picked_trend": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "why_viral": "It taps into deep prehistoric awe, featuring bizarre, giant apex predators that rewrote the history of Australia's ancient ecosystems in a way most people never learned in school.",
+  "core_idea": "For 50 million years, bizarre land-dwelling, hoof-like or hyper-specialized crocodiles ruled Australia as apex predators before mysteriously vanishing.",
+  "video_title": "The Bizarre Giants That Ruled Australia For 50 Million Years",
+  "script": "For fifty million years, Australia wasn't ruled by mammals. It was ruled by bizarre, land-dwelling crocodiles that would terrify anything alive today. Unlike modern crocs that lurk in rivers, these prehistoric monsters walked upright on long, pillar-like legs, running down prey across open forests and grasslands. Some evolved crushing, blunt teeth to crack open massive prehistoric shells, while others grew to terrifying proportions as absolute apex predators. Yet, despite dominating the continent for eons, they completely vanished. The mystery isn't just why they died out, but how they managed to rule a continent undetected by modern imagination.",
+  "scenes": [
+    {
+      "narration": "For fifty million years, Australia wasn't ruled by mammals. It was ruled by bizarre, land-dwelling crocodiles that would terrify anything alive today.",
+      "visual_keywords": [
+        "prehistoric landscape",
+        "ancient crocodile",
+        "australian outback"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of an ancient, rugged Australian prehistoric landscape at golden hour, featuring a strange, long-legged land crocodile walking through ancient ferns and towering eucalyptus trees, dramatic natural lighting, highly detailed nature documentary style",
+      "motion": "zoom_in",
+      "provider": "pollinations"
+    },
+    {
+      "narration": "Unlike modern crocs that lurk in rivers, these prehistoric monsters walked upright on long, pillar-like legs, running down prey across open forests and grasslands.",
+      "visual_keywords": [
+        "apex predator",
+        "wildlife animation",
+        "ancient forest"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 shot of a massive prehistoric land crocodile striding upright on muscular legs across a sunlit ancient grassland, detailed scales and texture, dramatic shadows, hyper-realistic paleontology visualization",
+      "motion": "pan_left",
+      "provider": "stock"
+    },
+    {
+      "narration": "Some evolved crushing, blunt teeth to crack open massive prehistoric shells, while others grew to terrifying proportions as absolute apex predators.",
+      "visual_keywords": [
+        "fossil skull",
+        "ancient creature",
+        "teeth structure"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 macro-style close up of a massive prehistoric predator skull resting on dusty red earth in an arid Australian canyon, dramatic sunlight highlighting rugged bone textures, photorealistic documentary framing",
+      "motion": "zoom_out",
+      "provider": "stock"
+    },
+    {
+      "narration": "Yet, despite dominating the continent for eons, they completely vanished. The mystery isn't just why they died out, but how they managed to rule a continent.",
+      "visual_keywords": [
+        "mysterious landscape",
+        "sunset outback",
+        "extinction"
+      ],
+      "image_prompt": "Cinematic vertical 9:16 wide angle shot of a vast, misty prehistoric Australian horizon under a dramatic twilight sky, ancient silhouettes fading into shadow, moody atmosphere, high detail",
+      "motion": "pan_right",
+      "provider": "stock"
+    }
+  ],
+  "youtube": {
+    "title": "The Bizarre Crocodiles That Ruled Australia For 50 Million Years",
+    "description": "Long before modern mammals took over, Australia was dominated by bizarre, land-walking crocodiles that hunted on long, pillar-like legs. How did these apex predators live, and why did they vanish?\n\nVisuals generated with AI.",
+    "hashtags": [
+      "Prehistoric",
+      "Dinosaurs",
+      "Science",
+      "History",
+      "Australia"
+    ]
+  },
+  "tiktok": {
+    "caption": "The terrifying truth about Australia's ancient crocodile rulers! 🐊 #science #history #prehistoric #animals #curiosity (Visuals generated with AI.)",
+    "hashtags": [
+      "prehistoric",
+      "science",
+      "history",
+      "animals",
+      "australia"
+    ]
+  }
+}
